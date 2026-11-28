@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import AlunoShell from "../components/AlunoShell";
 import layoutStyles from "../../page.module.css";
 import styles from "./page.module.css";
 import MarkdownContent from "@/app/components/MarkdownContent";
@@ -38,6 +39,8 @@ export default function EnviosAlunoPage() {
   const [loading, setLoading] = useState(true);
   const [envios, setEnvios] = useState([]);
   const [erro, setErro] = useState("");
+  const [nomeCompleto, setNomeCompleto] = useState("");
+  const [turma, setTurma] = useState("");
 
   useEffect(() => {
     async function carregarEnvios() {
@@ -48,6 +51,9 @@ export default function EnviosAlunoPage() {
           router.push("/aluno/login");
           return;
         }
+
+        setNomeCompleto(authData.student?.nome_completo || "");
+        setTurma(authData.student?.turma || "");
 
         const res = await fetch(`${API_BASE}/api/students/envios`, { credentials: "include" });
         const data = await res.json();
@@ -64,7 +70,7 @@ export default function EnviosAlunoPage() {
   }, [router]);
 
   return (
-    <div className={layoutStyles.page}>
+    <AlunoShell titulo="Meus envios" nomeCompleto={nomeCompleto} turma={turma}>
       <main className={styles.main}>
         <Link href="/aluno/atividades" className={styles.voltar}>
           <i className="ti ti-arrow-left" aria-hidden="true" />
@@ -170,6 +176,6 @@ export default function EnviosAlunoPage() {
           </>
         )}
       </main>
-    </div>
+    </AlunoShell>
   );
 }

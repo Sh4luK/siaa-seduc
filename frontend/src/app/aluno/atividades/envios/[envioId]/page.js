@@ -3,6 +3,7 @@
 import { use, useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import AlunoShell from "../../components/AlunoShell";
 import layoutStyles from "../../../page.module.css";
 import styles from "./page.module.css";
 import MarkdownContent from "@/app/components/MarkdownContent";
@@ -41,6 +42,8 @@ export default function DetalheEnvioAlunoPage({ params }) {
   const [envio, setEnvio] = useState(null);
   const [atividade, setAtividade] = useState(null);
   const [erro, setErro] = useState("");
+  const [nomeCompleto, setNomeCompleto] = useState("");
+  const [turma, setTurma] = useState("");
 
   useEffect(() => {
     async function carregarEnvio() {
@@ -51,6 +54,9 @@ export default function DetalheEnvioAlunoPage({ params }) {
           router.push("/aluno/login");
           return;
         }
+
+        setNomeCompleto(authData.student?.nome_completo || "");
+        setTurma(authData.student?.turma || "");
 
         const res = await fetch(`${API_BASE}/api/students/envios/${envioId}`, {
           credentials: "include",
@@ -82,7 +88,7 @@ export default function DetalheEnvioAlunoPage({ params }) {
   const status = envio ? obterStatus(envio) : null;
 
   return (
-    <div className={layoutStyles.page}>
+    <AlunoShell titulo="Detalhes do envio" nomeCompleto={nomeCompleto} turma={turma}>
       <main className={styles.main}>
         <Link href="/aluno/atividades/envios" className={styles.voltar}>
           <i className="ti ti-arrow-left" aria-hidden="true" />
@@ -218,6 +224,6 @@ export default function DetalheEnvioAlunoPage({ params }) {
           </article>
         ) : null}
       </main>
-    </div>
+    </AlunoShell>
   );
 }

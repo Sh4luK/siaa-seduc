@@ -4,6 +4,7 @@ import { use, useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
+import AlunoShell from "../../components/AlunoShell";
 import layoutStyles from "../../page.module.css";
 import styles from "./page.module.css";
 
@@ -53,6 +54,8 @@ export default function AtividadeAlunoPage({ params }) {
   const [enviando, setEnviando] = useState(false);
   const [solicitandoAlteracao, setSolicitandoAlteracao] = useState(false);
   const [erro, setErro] = useState("");
+  const [nomeCompleto, setNomeCompleto] = useState("");
+  const [turma, setTurma] = useState("");
   const [mensagem, setMensagem] = useState("");
   const [verTodasQuestoes, setVerTodasQuestoes] = useState(false);
 
@@ -66,6 +69,9 @@ export default function AtividadeAlunoPage({ params }) {
           router.push(`/aluno/login?next=${encodeURIComponent(destino)}`);
           return;
         }
+
+        setNomeCompleto(authData.student?.nome_completo || "");
+        setTurma(authData.student?.turma || "");
 
         const res = await fetch(`${API_PROXY}/api/students/atividades/${atividadeId}`, {
           credentials: "include",
@@ -394,7 +400,7 @@ export default function AtividadeAlunoPage({ params }) {
   const permiteEscolherResposta = !possuiQuestoes && ["pdf", "imagem"].includes(tipo);
 
   return (
-    <div className={layoutStyles.page}>
+    <AlunoShell titulo="Atividade" nomeCompleto={nomeCompleto} turma={turma}>
       <main className={styles.main}>
         <Link href="/aluno/atividades" className={styles.voltar}>
           <i className="ti ti-arrow-left" aria-hidden="true" />
@@ -871,6 +877,6 @@ export default function AtividadeAlunoPage({ params }) {
           </>
         )}
       </main>
-    </div>
+    </AlunoShell>
   );
 }

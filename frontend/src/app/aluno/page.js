@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import logo from "../../assets/logo.png";
 import styles from "./page.module.css";
+import AlunoShell from "./components/AlunoShell";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -21,7 +22,6 @@ export default function AlunoPage() {
   const [loading, setLoading] = useState(true);
   const [nomeCompleto, setNomeCompleto] = useState("");
   const [turma, setTurma] = useState("");
-  const [menuOpen, setMenuOpen] = useState(false);
 
   const [dashboard, setDashboard] = useState(null);
   const [estudosProgramados, setEstudosProgramados] = useState([]);
@@ -91,62 +91,7 @@ export default function AlunoPage() {
   const firstName = nomeCompleto.split(" ")[0];
 
   return (
-    <div className={styles.page}>
-      <div className={styles.shell}>
-        <aside className={`${styles.sidebar} ${menuOpen ? styles.sidebarOpen : ""}`}>
-          <div className={styles.sidebarHeader}>
-            <Image src={logo} alt="Logo do SIAA" className={styles.sidebarLogo} priority />
-            <span className={styles.sidebarBrand}>SIAA</span>
-          </div>
-
-          <nav className={styles.nav}>
-            <Link href="/aluno" className={styles.navLinkActive}>
-              <i className="ti ti-home" aria-hidden="true" />
-              Início
-            </Link>
-            <Link href="/aluno/conteudos" className={styles.navLink}>
-              <i className="ti ti-book" aria-hidden="true" />
-              Conteúdos
-            </Link>
-            <Link href="/aluno/atividades" className={styles.navLink}>
-              <i className="ti ti-clipboard-list" aria-hidden="true" />
-              Atividades
-            </Link>
-            <Link href="/aluno/boletim" className={styles.navLink}>
-              <i className="ti ti-report" aria-hidden="true" />
-              Boletim
-            </Link>
-            <Link href="/aluno/cronograma" className={styles.navLink}>
-              <i className="ti ti-calendar" aria-hidden="true" />
-              Cronograma
-            </Link>
-            <Link href="/aluno/horarios" className={styles.navLink}>
-              <i className="ti ti-clock" aria-hidden="true" />
-              Horários
-            </Link>
-          </nav>
-
-          <div className={styles.sidebarFooter}>
-            <span className={styles.studentName}>{nomeCompleto}</span>
-            <span className={styles.studentClass}>{turma}</span>
-          </div>
-        </aside>
-
-        {menuOpen && (
-          <button className={styles.overlay} aria-label="Fechar menu" onClick={() => setMenuOpen(false)} />
-        )}
-
-        <div className={styles.content}>
-          <header className={styles.topbar}>
-            <button className={styles.menuButton} aria-label="Abrir menu" onClick={() => setMenuOpen(true)}>
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                <line x1="4" y1="6" x2="20" y2="6" />
-                <line x1="4" y1="12" x2="20" y2="12" />
-                <line x1="4" y1="18" x2="20" y2="18" />
-              </svg>
-            </button>
-            <span className={styles.topbarTitle}>Painel do aluno</span>
-          </header>
+    <AlunoShell titulo="Painel do aluno" nomeCompleto={nomeCompleto} turma={turma}>
 
           <main className={styles.main}>
             <h1 className={styles.greeting}>Olá, {firstName}</h1>
@@ -315,8 +260,6 @@ export default function AlunoPage() {
               </>
             )}
           </main>
-        </div>
-      </div>
-    </div>
+    </AlunoShell>
   );
 }
