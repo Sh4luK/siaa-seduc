@@ -1,0 +1,209 @@
+.footer {
+  margin-top: auto;
+  position: relative;
+  background:
+    radial-gradient(ellipse 80% 120% at 15% 0%, rgba(11, 79, 158, 0.35), transparent 60%),
+    linear-gradient(135deg, #081f3d 0%, #0a2f5c 45%, #0b4f9e 100%);
+  color: rgba(255, 255, 255, 0.82);
+  font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+.accentBar {
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #0b4f9e 0%,
+    #0d8a6e 30%,
+    #b5670a 55%,
+    #6d28d9 75%,
+    #c2416c 100%
+  );
+}
+
+.inner {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 1.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  gap: 2.5rem;
+  padding-bottom: 2.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+@media (max-width: 820px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 520px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.logos {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.logoBrasao {
+  width: 72px;
+  height: 75px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.35));
+}
+
+.logoSeduc {
+  width: 140px;
+  height: auto;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.divisor {
+  width: 1px;
+  height: 56px;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.brandName {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: #ffffff;
+}
+
+.brandText {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.68);
+  max-width: 42ch;
+}
+
+.brandOrg {
+  margin: 0.25rem 0 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: rgba(207, 224, 245, 0.85);
+}
+
+.coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.colunaTitulo {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.colunaLista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.link {
+  position: relative;
+  display: inline-block;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.82);
+  text-decoration: none;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.35);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.link:hover,
+.link:focus-visible {
+  color: #ffffff;
+  transform: translateX(3px);
+}
+
+.link:hover::after,
+.link:focus-visible::after {
+  transform: scaleX(1);
+  background: #7db4ff;
+}
+
+.link:focus-visible {
+  outline: 2px solid #7db4ff;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.bottomBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  padding-top: 1.4rem;
+}
+
+.copyright,
+.selo {
+  margin: 0;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.selo {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  color: rgba(207, 224, 245, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .link,
+  .link::after {
+    transition: none;
+  }
+
+  .link:hover {
+    transform: none;
+  }
+}
