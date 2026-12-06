@@ -9,6 +9,7 @@ const API_BASE = "/backend-api";
 
 const SESSOES = [
   { prefixo: "/aluno", tipo: "ALUNO", login: "/aluno/login" },
+  { prefixo: "/chat", tipo: "ALUNO", login: "/aluno/login" },
   { prefixo: "/professor", tipo: "PROFESSOR", login: "/professor/login" },
   { prefixo: "/coordenacao", tipo: "COORDENADOR", login: "/coordenacao/login" },
   { prefixo: "/corrigir", tipo: "COORDENADOR", login: "/coordenacao/login" },
