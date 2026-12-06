@@ -1,7 +1,7 @@
 .page {
   min-height: 100vh;
-  background: #f5f7fa;
-  color: #1a2942;
+  background: #f9fafb;
+  color: #172e2b;
   padding: 40px 24px;
 }
 
@@ -14,14 +14,14 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-decoration: none;
   font-size: 14px;
   margin-bottom: 24px;
 }
 
 .voltarLink:hover {
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .headerRow {
@@ -36,13 +36,13 @@
 .title {
   font-size: 26px;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 4px 0;
 }
 
 .subtitle {
   font-size: 14px;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
@@ -51,9 +51,9 @@
   font-weight: 600;
   padding: 6px 12px;
   border-radius: 999px;
-  background: rgba(11, 79, 158, 0.08);
-  color: #0b4f9e;
-  border: 1px solid rgba(11, 79, 158, 0.25);
+  background: rgba(21, 128, 61, 0.08);
+  color: #15803d;
+  border: 1px solid rgba(21, 128, 61, 0.25);
   white-space: nowrap;
 }
 
@@ -66,8 +66,8 @@
 .tabelaWrapper {
   overflow-x: auto;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  background: #ffffff;
+  border-radius: 16px;
+  background: #e6f4ea;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
 }
 
@@ -79,7 +79,7 @@
 
 .tabela thead th {
   background: #f8fafc;
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 11.5px;
   font-weight: 700;
   text-transform: uppercase;
@@ -102,7 +102,7 @@
   padding: 10px;
   font-family: "IBM Plex Mono", monospace;
   font-size: 11.5px;
-  color: #5b6b85;
+  color: #5d6f6a;
   white-space: nowrap;
   background: #f8fafc;
 }
@@ -125,20 +125,20 @@
   flex-direction: column;
   gap: 2px;
   padding: 8px 10px;
-  background: #eaf1fb;
-  border: 1px solid rgba(11, 79, 158, 0.15);
-  border-radius: 8px;
+  background: #e8f5ec;
+  border: 1px solid rgba(21, 128, 61, 0.15);
+  border-radius: 16px;
 }
 
 .aulaDisciplina {
   font-size: 12.5px;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .aulaProfessor {
   font-size: 11px;
-  color: #5b6b85;
+  color: #5d6f6a;
 }
 
 .pageLoading {
@@ -146,7 +146,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   padding: 1.5rem;
 }
@@ -156,7 +156,7 @@
   max-width: 400px;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 2.25rem 2rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
 }
@@ -168,7 +168,7 @@
 
 .subtituloLoading {
   font-size: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
@@ -188,7 +188,7 @@
 .editarBotao {
   padding: 8px 16px;
   border-radius: 999px;
-  background: #0b4f9e;
+  background: #15803d;
   color: #fff;
   font-size: 13px;
   font-weight: 600;
@@ -198,7 +198,7 @@
 }
 
 .editarBotao:hover {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .linhaIntervalo {
@@ -210,7 +210,7 @@
   text-align: center;
   font-size: 12px;
   font-weight: 600;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
