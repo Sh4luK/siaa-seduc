@@ -170,6 +170,7 @@ urlpatterns = [
     path('api/students/cronograma/<int:estudo_id>/concluir', app.views.cronograma_alternar_concluido),
     path('api/students/cronograma/<int:estudo_id>', app.views.cronograma_excluir),
     path('api/students/frequencia', app.views.frequencia_aluno),
+    path('api/students/frequencia/registros', app.views.frequencia_registros_aluno),
     path('api/students/solicitacoes', app.views.solicitacoes_responsavel_aluno),
     path('api/students/solicitacoes/<int:vinculo_id>', app.views.solicitacao_responsavel_excluir),
     path('api/responsavel/registrar', app.views.registrar_responsavel),
