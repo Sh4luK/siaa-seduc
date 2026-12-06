@@ -1,8 +1,8 @@
 .page {
   min-height: 100vh;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 
@@ -18,13 +18,13 @@
   gap: 0.35rem;
   font-size: 0.85rem;
   font-weight: 600;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-decoration: none;
   margin-bottom: 1.5rem;
 }
 
 .voltarLink:hover {
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .listaErros {
@@ -33,7 +33,7 @@
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   padding: 0.85rem 1.1rem;
-  border-radius: 10px;
+  border-radius: 14px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
@@ -41,7 +41,7 @@
 .post {
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 14px;
   padding: 2rem;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
 }
@@ -57,9 +57,9 @@
   flex-shrink: 0;
   width: 42px;
   height: 42px;
-  border-radius: 10px;
-  background: rgba(11, 79, 158, 0.1);
-  color: #0b4f9e;
+  border-radius: 14px;
+  background: rgba(21, 128, 61, 0.1);
+  color: #15803d;
   font-weight: 700;
   font-size: 0.95rem;
   display: flex;
@@ -76,7 +76,7 @@
 .autorNome {
   font-size: 0.88rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .postMeta {
@@ -87,7 +87,7 @@
 .postTitulo {
   font-size: 1.7rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 1.25rem;
   line-height: 1.3;
 }
@@ -107,16 +107,16 @@
   gap: 0.35rem;
   font-size: 0.8rem;
   font-weight: 600;
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.08);
-  border: 1px solid rgba(11, 79, 158, 0.25);
-  border-radius: 8px;
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.08);
+  border: 1px solid rgba(21, 128, 61, 0.25);
+  border-radius: 14px;
   padding: 0.45rem 0.85rem;
   text-decoration: none;
 }
 
 .editarBotao:hover {
-  background: rgba(11, 79, 158, 0.14);
+  background: rgba(21, 128, 61, 0.14);
 }
 
 .apagarBotao {
@@ -128,7 +128,7 @@
   color: #b91c1c;
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
-  border-radius: 8px;
+  border-radius: 14px;
   padding: 0.45rem 0.85rem;
   cursor: pointer;
 }
@@ -146,7 +146,7 @@
   font-weight: 600;
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
-  border-radius: 8px;
+  border-radius: 14px;
   padding: 0.4rem 0.7rem;
 }
 
@@ -156,7 +156,7 @@
   color: #ffffff;
   background: #dc2626;
   border: none;
-  border-radius: 6px;
+  border-radius: 14px;
   padding: 0.3rem 0.6rem;
   cursor: pointer;
 }
@@ -168,10 +168,10 @@
 .cancelarBotao {
   font-size: 0.76rem;
   font-weight: 600;
-  color: #5b6b85;
+  color: #5d6f6a;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 6px;
+  border-radius: 14px;
   padding: 0.3rem 0.6rem;
   cursor: pointer;
 }
@@ -179,7 +179,7 @@
 .postConteudo {
   font-size: 1rem;
   line-height: 1.75;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .postConteudo p {
@@ -200,18 +200,18 @@
   gap: 0.4rem;
   background: none;
   border: none;
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
   padding: 0.3rem 0.5rem;
-  border-radius: 6px;
+  border-radius: 14px;
   transition: color 0.15s ease, background 0.15s ease;
 }
 
 button.acaoBotao:hover {
   background: #f1f5f9;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .acaoBotao:disabled {
@@ -228,7 +228,7 @@ button.acaoBotao:hover {
   margin-top: 1.5rem;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 14px;
   padding: 1.75rem 2rem;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
 }
@@ -236,7 +236,7 @@ button.acaoBotao:hover {
 .comentariosTitulo {
   font-size: 1.05rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 1.1rem;
 }
 
@@ -252,25 +252,25 @@ button.acaoBotao:hover {
   min-height: 60px;
   padding: 0.6rem 0.75rem;
   border: 1.5px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 14px;
   font-size: 0.88rem;
   font-family: inherit;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .comentarioInput:focus {
   outline: none;
-  border-color: #0b4f9e;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 .comentarioBotao {
   align-self: flex-end;
   padding: 0.5rem 1.1rem;
-  background: #0b4f9e;
+  background: #15803d;
   color: #fff;
   border: none;
-  border-radius: 8px;
+  border-radius: 14px;
   font-size: 0.84rem;
   font-weight: 600;
   cursor: pointer;
@@ -278,7 +278,7 @@ button.acaoBotao:hover {
 }
 
 .comentarioBotao:hover {
-  background: #0a2f5c;
+  background: #112926;
 }
 
 .comentarioBotao:disabled {
@@ -288,16 +288,16 @@ button.acaoBotao:hover {
 
 .comentarioLoginAviso {
   font-size: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   background: #f8fafc;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 14px;
   padding: 0.75rem 1rem;
   margin-bottom: 1.5rem;
 }
 
 .comentarioLoginAviso a {
-  color: #0b4f9e;
+  color: #15803d;
   font-weight: 600;
   text-decoration: none;
 }
@@ -331,9 +331,9 @@ button.acaoBotao:hover {
   flex-shrink: 0;
   width: 32px;
   height: 32px;
-  border-radius: 8px;
-  background: rgba(11, 79, 158, 0.1);
-  color: #0b4f9e;
+  border-radius: 14px;
+  background: rgba(21, 128, 61, 0.1);
+  color: #15803d;
   font-weight: 700;
   font-size: 0.78rem;
   display: flex;
@@ -345,7 +345,7 @@ button.acaoBotao:hover {
   flex: 1;
   min-width: 0;
   background: #f8fafc;
-  border-radius: 10px;
+  border-radius: 14px;
   padding: 0.6rem 0.85rem;
 }
 
@@ -359,7 +359,7 @@ button.acaoBotao:hover {
 .comentarioAutor {
   font-size: 0.82rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .comentarioData {
@@ -384,14 +384,13 @@ button.acaoBotao:hover {
 
 .comentarioTexto {
   font-size: 0.86rem;
-  color: #1a2942;
+  color: #172e2b;
   line-height: 1.5;
   margin: 0;
 }
 
 .topbar {
-  background: #ffffff;
-  border-bottom: 1px solid #e2e8f0;
+  background: linear-gradient(90deg, #112926 0%, #172e2b 55%, #2b423e 100%);
   position: sticky;
   top: 0;
   z-index: 10;
@@ -421,7 +420,7 @@ button.acaoBotao:hover {
 .brandText {
   font-size: 1rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #ffffff;
 }
 
 .userArea {
@@ -433,7 +432,7 @@ button.acaoBotao:hover {
 .userNome {
   font-size: 0.82rem;
   font-weight: 600;
-  color: #5b6b85;
+  color: rgba(255, 255, 255, 0.8);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -443,9 +442,9 @@ button.acaoBotao:hover {
 .botaoNovoPost,
 .botaoEntrar {
   padding: 0.45rem 0.9rem;
-  background: #0b4f9e;
+  background: #36b766;
   color: #fff;
-  border-radius: 8px;
+  border-radius: 14px;
   font-size: 0.82rem;
   font-weight: 600;
   text-decoration: none;
@@ -455,7 +454,7 @@ button.acaoBotao:hover {
 
 .botaoNovoPost:hover,
 .botaoEntrar:hover {
-  background: #0a2f5c;
+  background: #4abe76;
 }
 
 .postImagem {
@@ -463,25 +462,25 @@ button.acaoBotao:hover {
   width: 100%;
   max-height: 420px;
   object-fit: cover;
-  border-radius: 10px;
+  border-radius: 14px;
   margin-bottom: 1.5rem;
 }
 
 .verCurtidoresBotao {
   background: none;
   border: none;
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
   padding: 0.3rem 0.5rem;
-  border-radius: 6px;
+  border-radius: 14px;
   transition: color 0.15s ease, background 0.15s ease;
 }
 
 .verCurtidoresBotao:hover {
   background: #f1f5f9;
-  color: #0b4f9e;
+  color: #15803d;
   text-decoration: underline;
 }
 
@@ -498,7 +497,7 @@ button.acaoBotao:hover {
 
 .modalCard {
   background: #ffffff;
-  border-radius: 12px;
+  border-radius: 14px;
   width: 100%;
   max-width: 360px;
   max-height: 70vh;
@@ -518,13 +517,13 @@ button.acaoBotao:hover {
   margin: 0;
   font-size: 0.95rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .modalFechar {
   background: none;
   border: none;
-  color: #5b6b85;
+  color: #5d6f6a;
   cursor: pointer;
   padding: 0.2rem;
   display: flex;
@@ -541,7 +540,7 @@ button.acaoBotao:hover {
   align-items: center;
   gap: 0.65rem;
   padding: 0.6rem 0.75rem;
-  border-radius: 8px;
+  border-radius: 14px;
 }
 
 .modalItem:hover {
@@ -552,9 +551,9 @@ button.acaoBotao:hover {
   flex-shrink: 0;
   width: 32px;
   height: 32px;
-  border-radius: 8px;
-  background: rgba(11, 79, 158, 0.1);
-  color: #0b4f9e;
+  border-radius: 14px;
+  background: rgba(21, 128, 61, 0.1);
+  color: #15803d;
   font-weight: 700;
   font-size: 0.78rem;
   display: flex;
@@ -566,7 +565,7 @@ button.acaoBotao:hover {
   display: block;
   font-size: 0.85rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .modalTipo {
