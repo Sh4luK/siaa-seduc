@@ -6,8 +6,8 @@
   align-items: center;
   justify-content: center;
   gap: 1rem;
-  background: #f5f7fa;
-  color: #5b6b85;
+  background: #f9fafb;
+  color: #5d6f6a;
   font-family: "IBM Plex Sans", Inter, "Segoe UI", sans-serif;
 }
 
@@ -15,12 +15,12 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: "IBM Plex Sans", Inter, "Segoe UI", sans-serif;
 }
 
 .topBar {
-  background: #0a2f5c;
+  background: #112926;
   color: #fff;
   font-size: 0.8rem;
   padding: 0.5rem 1.5rem;
@@ -49,14 +49,14 @@
 }
 
 .voltar {
-  color: #5b6b85;
+  color: #5d6f6a;
   display: flex;
   align-items: center;
   text-decoration: none;
 }
 
 .voltar:hover {
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .avatar {
@@ -64,8 +64,8 @@
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: #eaf1fb;
-  color: #0b4f9e;
+  background: #e8f5ec;
+  color: #15803d;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -74,7 +74,7 @@
 }
 
 .professorNome {
-  color: #1a2942;
+  color: #172e2b;
   font-weight: 600;
   font-size: 0.95rem;
 }
@@ -84,7 +84,7 @@
   background: #fef2f2;
   border: 1px solid #fecaca;
   color: #b91c1c;
-  border-radius: 8px;
+  border-radius: 14px;
   padding: 0.7rem 0.9rem;
   font-size: 0.85rem;
   display: flex;
@@ -113,7 +113,7 @@
 }
 
 .estadoVazio {
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 0.88rem;
   text-align: center;
   margin-top: 1rem;
@@ -121,7 +121,7 @@
 
 .separadorData {
   text-align: center;
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 0.75rem;
   margin: 1rem 0 0.5rem;
 }
@@ -130,7 +130,7 @@
 .bolhaRecebida {
   max-width: 72%;
   padding: 0.6rem 0.85rem;
-  border-radius: 12px;
+  border-radius: 14px;
   margin-bottom: 0.5rem;
   display: flex;
   flex-direction: column;
@@ -139,16 +139,16 @@
 
 .bolhaEnviada {
   margin-left: auto;
-  background: #0b4f9e;
+  background: #15803d;
   color: #fff;
   border-bottom-right-radius: 3px;
 }
 
 .bolhaRecebida {
   margin-right: auto;
-  background: #fff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  color: #1a2942;
+  color: #172e2b;
   border-bottom-left-radius: 3px;
 }
 
@@ -181,12 +181,12 @@
   padding: 0.65rem 1.1rem;
   font-size: 0.9rem;
   font-family: inherit;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .input:focus {
   outline: none;
-  border-color: #0b4f9e;
+  border-color: #15803d;
 }
 
 .enviarBtn {
@@ -195,7 +195,7 @@
   height: 40px;
   border-radius: 50%;
   border: none;
-  background: #0b4f9e;
+  background: #15803d;
   color: #fff;
   display: flex;
   align-items: center;
@@ -205,7 +205,7 @@
 }
 
 .enviarBtn:hover:not(:disabled) {
-  background: #0a2f5c;
+  background: #112926;
 }
 
 .enviarBtn:disabled {
