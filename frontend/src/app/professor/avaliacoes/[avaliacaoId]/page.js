@@ -5,6 +5,7 @@ import { useParams, useRouter } from "next/navigation";
 import styles from "./page.module.css";
 import Image from "next/image";
 import logo from "@/assets/logo.png";
+import ProfessorShell from "../../components/ProfessorShell";
 
 const API_BASE = "/backend-api";
 
@@ -110,7 +111,7 @@ export default function VisualizarAvaliacaoPage() {
   }
 
   return (
-    <div className={styles.page}>
+    <ProfessorShell titulo="Avaliação">
       <div className={styles.wrapper}>
         <div className={styles.headerRow}>
           <div>
@@ -286,6 +287,6 @@ export default function VisualizarAvaliacaoPage() {
           </div>
         ))}
       </div>
-    </div>
+    </ProfessorShell>
   );
 }
