@@ -1,8 +1,8 @@
 .page {
   min-height: 100vh;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .pageLoading {
@@ -10,7 +10,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
   padding: 1.5rem;
 }
@@ -20,7 +20,7 @@
   max-width: 400px;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 2.25rem 2rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
 }
@@ -32,7 +32,7 @@
 
 .subtituloLoading {
   font-size: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
@@ -65,23 +65,23 @@
 .title {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 0.3rem;
 }
 
 .subtitle {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
 .voltarBotao {
   font-size: 0.82rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.5rem 1rem;
   cursor: pointer;
   white-space: nowrap;
@@ -97,7 +97,7 @@
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   padding: 0.85rem 1.1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
@@ -107,7 +107,7 @@
   background: rgba(21, 128, 61, 0.06);
   border: 1px solid rgba(21, 128, 61, 0.25);
   padding: 0.7rem 1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.88rem;
   font-weight: 500;
@@ -117,9 +117,9 @@
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 1.75rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
 }
@@ -139,7 +139,7 @@
 .label {
   font-size: 0.82rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .obrigatorio {
@@ -152,9 +152,9 @@
   width: 100%;
   padding: 0.65rem 0.85rem;
   border: 1.5px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   font-size: 0.9rem;
-  color: #1a2942;
+  color: #172e2b;
   background: #ffffff;
   box-sizing: border-box;
   font-family: inherit;
@@ -171,8 +171,8 @@
 .input:focus,
 .select:focus {
   outline: none;
-  border-color: #0b4f9e;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 .inputDesabilitado {
@@ -189,13 +189,13 @@
 .secaoTitulo {
   font-size: 1rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0.75rem 0 0.3rem;
 }
 
 .secaoSubtitulo {
   font-size: 0.82rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
@@ -205,7 +205,7 @@
   gap: 1rem;
   background: #f8fafc;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 1.1rem;
 }
 
@@ -218,7 +218,7 @@
 .vinculoNumero {
   font-size: 0.8rem;
   font-weight: 700;
-  color: #0b4f9e;
+  color: #15803d;
   text-transform: uppercase;
   letter-spacing: 0.03em;
 }
@@ -229,7 +229,7 @@
   color: #b91c1c;
   background: transparent;
   border: 1px solid rgba(220, 38, 38, 0.25);
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.3rem 0.7rem;
   cursor: pointer;
 }
@@ -242,24 +242,24 @@
   align-self: flex-start;
   font-size: 0.82rem;
   font-weight: 600;
-  color: #0b4f9e;
+  color: #15803d;
   background: transparent;
-  border: 1px dashed rgba(11, 79, 158, 0.35);
-  border-radius: 8px;
+  border: 1px dashed rgba(21, 128, 61, 0.35);
+  border-radius: 16px;
   padding: 0.6rem 1.1rem;
   cursor: pointer;
 }
 
 .adicionarVinculoBotao:hover {
-  background: rgba(11, 79, 158, 0.06);
+  background: rgba(21, 128, 61, 0.06);
 }
 
 .botaoSalvar {
   padding: 0.75rem 1.6rem;
-  background: #0b4f9e;
+  background: #15803d;
   color: #ffffff;
   border: none;
-  border-radius: 8px;
+  border-radius: 16px;
   font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
@@ -268,7 +268,7 @@
 }
 
 .botaoSalvar:hover {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .botaoSalvar:disabled {
@@ -279,10 +279,10 @@
 
 .botaoSalvarTopo {
   padding: 0.6rem 1.2rem;
-  background: #0b4f9e;
+  background: #15803d;
   color: #ffffff;
   border: none;
-  border-radius: 8px;
+  border-radius: 16px;
   font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
@@ -290,7 +290,7 @@
 }
 
 .botaoSalvarTopo:hover {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .botaoSalvarTopo:disabled {
@@ -306,9 +306,9 @@
   min-height: 80px;
   padding: 0.65rem 0.85rem;
   border: 1.5px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   font-size: 0.9rem;
-  color: #1a2942;
+  color: #172e2b;
   font-family: inherit;
   resize: vertical;
   box-sizing: border-box;
@@ -316,8 +316,8 @@
 
 .textarea:focus {
   outline: none;
-  border-color: #0b4f9e;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 .tipoToggle {
@@ -330,28 +330,28 @@
 .tipoAtivo {
   font-size: 0.75rem;
   font-weight: 600;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.3rem 0.8rem;
   cursor: pointer;
   border: 1px solid #e2e8f0;
   background: #ffffff;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .tipoAtivo {
-  background: #0b4f9e;
+  background: #15803d;
   color: #ffffff;
-  border-color: #0b4f9e;
+  border-color: #15803d;
 }
 
 .imagemPlaceholder {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1px dashed rgba(11, 79, 158, 0.35);
-  border-radius: 8px;
+  border: 1px dashed rgba(21, 128, 61, 0.35);
+  border-radius: 16px;
   padding: 1.1rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.82rem;
   font-weight: 600;
   cursor: pointer;
@@ -359,7 +359,7 @@
 }
 
 .imagemPlaceholder:hover {
-  background: rgba(11, 79, 158, 0.06);
+  background: rgba(21, 128, 61, 0.06);
 }
 
 .imagemPreviewWrapper {
@@ -370,7 +370,7 @@
 
 .imagemPreview {
   max-width: 220px;
-  border-radius: 8px;
+  border-radius: 16px;
   border: 1px solid #e2e8f0;
 }
 
@@ -384,24 +384,24 @@
 .alternativaLetra {
   font-size: 0.85rem;
   font-weight: 600;
-  color: #5b6b85;
+  color: #5d6f6a;
   min-width: 1.2rem;
 }
 
 .adicionarAlternativaBotao {
   font-size: 0.8rem;
   font-weight: 600;
-  color: #0b4f9e;
+  color: #15803d;
   background: transparent;
-  border: 1px dashed rgba(11, 79, 158, 0.35);
-  border-radius: 6px;
+  border: 1px dashed rgba(21, 128, 61, 0.35);
+  border-radius: 16px;
   padding: 0.5rem 0.9rem;
   cursor: pointer;
   margin-top: 0.4rem;
 }
 
 .adicionarAlternativaBotao:hover {
-  background: rgba(11, 79, 158, 0.06);
+  background: rgba(21, 128, 61, 0.06);
 }
 
 .removerAlternativaBotao {
@@ -417,7 +417,7 @@
 
 .removerAlternativaBotao:hover {
   background: rgba(220, 38, 38, 0.06);
-  border-radius: 4px;
+  border-radius: 16px;
 }
 
 .modoToggle {
@@ -429,28 +429,28 @@
 .modoAtivo {
   font-size: 0.8rem;
   font-weight: 600;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.5rem 1rem;
   cursor: pointer;
   border: 1px solid #e2e8f0;
   background: #ffffff;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .modoAtivo {
-  background: #0b4f9e;
+  background: #15803d;
   color: #ffffff;
-  border-color: #0b4f9e;
+  border-color: #15803d;
 }
 
 .arquivoUpload {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  border: 1px dashed rgba(11, 79, 158, 0.35);
-  border-radius: 8px;
+  border: 1px dashed rgba(21, 128, 61, 0.35);
+  border-radius: 16px;
   padding: 1rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
@@ -458,7 +458,7 @@
 }
 
 .arquivoUpload:hover {
-  background: rgba(11, 79, 158, 0.06);
+  background: rgba(21, 128, 61, 0.06);
 }
 
 .arquivoInput {
@@ -469,16 +469,16 @@
   font-size: 0.85rem;
   font-weight: 600;
   color: #ffffff;
-  background: #0b4f9e;
+  background: #15803d;
   border: none;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.6rem 1.2rem;
   cursor: pointer;
   margin-top: 0.5rem;
 }
 
 .processarArquivoBotao:hover {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .subquestoesHeader {
@@ -491,16 +491,16 @@
 .adicionarSubquestaoBotao {
   font-size: 0.8rem;
   font-weight: 600;
-  color: #0b4f9e;
+  color: #15803d;
   background: transparent;
-  border: 1px dashed rgba(11, 79, 158, 0.35);
-  border-radius: 6px;
+  border: 1px dashed rgba(21, 128, 61, 0.35);
+  border-radius: 16px;
   padding: 0.4rem 0.8rem;
   cursor: pointer;
 }
 
 .adicionarSubquestaoBotao:hover {
-  background: rgba(11, 79, 158, 0.06);
+  background: rgba(21, 128, 61, 0.06);
 }
 
 .subquestoesContainer {
@@ -513,7 +513,7 @@
 .subquestaoCard {
   background: #f1f5f9;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.8rem;
 }
 
@@ -527,7 +527,7 @@
 .subquestaoLetra {
   font-size: 0.85rem;
   font-weight: 700;
-  color: #0b4f9e;
+  color: #15803d;
   min-width: 1.5rem;
 }
 
@@ -545,7 +545,7 @@
 
 .removerSubquestaoBotao:hover {
   background: rgba(220, 38, 38, 0.06);
-  border-radius: 4px;
+  border-radius: 16px;
 }
 
 .alternativasSubquestao {
@@ -560,22 +560,22 @@
 .previewBotao {
   font-size: 0.85rem;
   font-weight: 600;
-  color: #0b4f9e;
+  color: #15803d;
   background: transparent;
-  border: 1px solid #0b4f9e;
-  border-radius: 8px;
+  border: 1px solid #15803d;
+  border-radius: 16px;
   padding: 0.6rem 1.2rem;
   cursor: pointer;
 }
 
 .previewBotao:hover {
-  background: rgba(11, 79, 158, 0.06);
+  background: rgba(21, 128, 61, 0.06);
 }
 
 .previewContainer {
   margin-top: 1.5rem;
   border: 2px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   background: #ffffff;
   padding: 2rem;
 }
@@ -604,7 +604,7 @@
   margin-bottom: 1.5rem;
   padding: 1rem;
   background: #f8fafc;
-  border-radius: 8px;
+  border-radius: 16px;
 }
 
 .previewDados p {
@@ -628,7 +628,7 @@
   margin: 18px 0 24px;
   padding: 12px;
   background: #f8fafc;
-  border-left: 3px solid #0b4f9e;
+  border-left: 3px solid #15803d;
   font-size: 10pt;
   line-height: 1.6;
   white-space: pre-wrap;
@@ -638,10 +638,10 @@
   margin: 20px 0 12px;
   padding: 8px 12px;
   background: #e0e7ff;
-  border-left: 4px solid #0b4f9e;
+  border-left: 4px solid #15803d;
   font-size: 11pt;
   font-weight: bold;
-  color: #0b4f9e;
+  color: #15803d;
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
@@ -722,7 +722,7 @@
   background: rgba(217, 119, 6, 0.08);
   border: 1px solid rgba(217, 119, 6, 0.3);
   padding: 0.7rem 1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin: 0 0 1.25rem;
   font-size: 0.85rem;
 }
@@ -731,7 +731,7 @@
   margin: 0.25rem 0 0;
   padding: 0.65rem 0.75rem;
   border: 1px solid #fde68a;
-  border-radius: 8px;
+  border-radius: 16px;
   background: #fffbeb;
   color: #92400e;
   font-size: 0.8rem;
