@@ -1,8 +1,8 @@
 .page {
   min-height: 100vh;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .pageLoading {
@@ -10,7 +10,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
   padding: 1.5rem;
 }
@@ -20,7 +20,7 @@
   max-width: 400px;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 2.25rem 2rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
 }
@@ -32,7 +32,7 @@
 
 .subtituloLoading {
   font-size: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
@@ -59,23 +59,23 @@
 .title {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 0.3rem;
 }
 
 .subtitle {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
 .voltarBotao {
   font-size: 0.82rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.5rem 1rem;
   cursor: pointer;
   white-space: nowrap;
@@ -91,7 +91,7 @@
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   padding: 0.85rem 1.1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
@@ -107,23 +107,23 @@
   max-width: 280px;
   padding: 0.6rem 0.85rem;
   border: 1.5px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   font-size: 0.88rem;
-  color: #1a2942;
+  color: #172e2b;
   font-family: inherit;
 }
 
 .input:focus {
   outline: none;
-  border-color: #0b4f9e;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 .filtrarBotao {
-  background: #0b4f9e;
+  background: #15803d;
   color: #ffffff;
   border: none;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.6rem 1.1rem;
   font-size: 0.85rem;
   font-weight: 600;
@@ -131,14 +131,14 @@
 }
 
 .filtrarBotao:hover {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .limparBotao {
   background: transparent;
-  color: #5b6b85;
+  color: #5d6f6a;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.6rem 1.1rem;
   font-size: 0.85rem;
   font-weight: 600;
@@ -146,7 +146,7 @@
 }
 
 .vazio {
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 0.9rem;
   text-align: center;
   padding: 2rem 0;
@@ -159,9 +159,9 @@
 }
 
 .card {
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 1.1rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
   display: flex;
@@ -180,25 +180,25 @@
 .cardTitulo {
   font-size: 1rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
 .cardData {
   font-size: 0.75rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   white-space: nowrap;
 }
 
 .cardLinha {
   font-size: 0.85rem;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
 .cardMeta {
   font-size: 0.78rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-weight: 600;
   margin: 0.3rem 0 0;
 }
