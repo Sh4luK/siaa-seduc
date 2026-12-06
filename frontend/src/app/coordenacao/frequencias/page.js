@@ -79,6 +79,19 @@ export default function FrequenciasCoordenacaoPage() {
     return true;
   });
 
+  // Registros separados por turma, na mesma ordem alfabética do filtro.
+  const aulasPorTurma = useMemo(() => {
+    const grupos = new Map();
+    for (const aula of aulasFiltradas) {
+      const chave = String(aula.turma_id);
+      if (!grupos.has(chave)) {
+        grupos.set(chave, { turmaId: aula.turma_id, nomeTurma: aula.nome_turma, aulas: [] });
+      }
+      grupos.get(chave).aulas.push(aula);
+    }
+    return [...grupos.values()].sort((a, b) => a.nomeTurma.localeCompare(b.nomeTurma, "pt-BR"));
+  }, [aulasFiltradas]);
+
   function atualizarAula(aulaAtualizada) {
     setAulas((prev) => prev.map((a) => (a.id === aulaAtualizada.id ? aulaAtualizada : a)));
   }
@@ -186,106 +199,122 @@ export default function FrequenciasCoordenacaoPage() {
 
         {carregando ? (
           <p className={styles.subtitle}>Carregando frequências...</p>
-        ) : aulasFiltradas.length === 0 ? (
+        ) : aulasPorTurma.length === 0 ? (
           <p className={styles.vazio}>Nenhuma frequência encontrada.</p>
         ) : (
-          <ul className={styles.lista}>
-            {aulasFiltradas.map((aula) => (
-              <li key={aula.id} className={styles.card}>
-                <div className={styles.cardTopo}>
-                  <span className={styles.cardData}>{formatarData(aula.data)}</span>
-                  <span className={`${styles.badge} ${aula.confirmada ? styles.badgeConfirmada : styles.badgePendente}`}>
-                    {aula.confirmada ? "Aula confirmada" : "A confirmar"}
-                  </span>
-                </div>
+          aulasPorTurma.map((grupo) => (
+            <section key={grupo.turmaId} className={styles.turmaGrupo}>
+              <div className={styles.turmaGrupoHeader}>
+                <h2 className={styles.turmaGrupoTitulo}>{grupo.nomeTurma}</h2>
+                <span className={styles.turmaGrupoContagem}>
+                  {grupo.aulas.length} registro(s)
+                </span>
+              </div>
 
-                <p className={styles.cardTitulo}>
-                  {aula.nome_turma} · {aula.disciplina}
-                </p>
-                <p className={styles.cardLinha}>Professor: {aula.professor}</p>
-                {aula.conteudo_abordado && (
-                  <p className={styles.cardLinha}>Conteúdo: {aula.conteudo_abordado}</p>
-                )}
-                <p className={styles.cardLinha}>
-                  {aula.total_presentes}/{aula.total_alunos} presentes · {aula.total_faltas} falta(s)
-                </p>
-                <p className={styles.cardMeta}>
-                  {textoEdicao(aula)}
-                  {aula.confirmada && aula.confirmada_por && ` · Confirmada por ${aula.confirmada_por}`}
-                </p>
+              <ul className={styles.lista}>
+                {grupo.aulas.map((aula) => (
+                  <li key={aula.id} className={styles.card}>
+                    <div className={styles.cardTopo}>
+                      <span className={styles.cardData}>{formatarData(aula.data)}</span>
+                      <span className={`${styles.badge} ${aula.confirmada ? styles.badgeConfirmada : styles.badgePendente}`}>
+                        {aula.confirmada ? "Aula confirmada" : "A confirmar"}
+                      </span>
+                    </div>
 
-                <div className={styles.acoes}>
-                  <button
-                    type="button"
-                    className={styles.acaoSecundaria}
-                    onClick={() => alternarAlunos(aula.id)}
-                  >
-                    {aberta === aula.id ? "Ocultar alunos" : "Ver alunos"}
-                  </button>
+                    <p className={styles.cardTitulo}>{aula.disciplina}</p>
+                    <p className={styles.cardLinha}>Professor: {aula.professor}</p>
+                    {aula.conteudo_abordado && (
+                      <p className={styles.cardLinha}>Conteúdo: {aula.conteudo_abordado}</p>
+                    )}
+                    <p className={styles.cardLinha}>
+                      {aula.total_presentes}/{aula.total_alunos} presentes · {aula.total_faltas} falta(s)
+                    </p>
+                    <p className={styles.cardMeta}>
+                      {textoEdicao(aula)}
+                      {aula.confirmada && aula.confirmada_por && ` · Confirmada por ${aula.confirmada_por}`}
+                    </p>
 
-                  <button
-                    type="button"
-                    className={aula.confirmada ? styles.acaoSecundaria : styles.acaoPrimaria}
-                    disabled={salvando === aula.id}
-                    onClick={() => executarAcao(aula.id, "confirmar", { confirmada: !aula.confirmada })}
-                  >
-                    {aula.confirmada ? "Desfazer confirmação" : "Confirmar aula dada"}
-                  </button>
+                    <div className={styles.acoes}>
+                      <Link
+                        href={`/coordenacao/frequencias/${aula.turma_id}/registros/${aula.id}`}
+                        className={styles.acaoSecundaria}
+                      >
+                        Ver registro
+                      </Link>
 
-                  {aula.liberada_ate ? (
-                    <button
-                      type="button"
-                      className={styles.acaoSecundaria}
-                      disabled={salvando === aula.id}
-                      onClick={() => executarAcao(aula.id, "reabrir", { reabrir: false })}
-                    >
-                      Fechar edição
-                    </button>
-                  ) : (
-                    !aula.edicao_professor_aberta && (
                       <button
                         type="button"
                         className={styles.acaoSecundaria}
-                        disabled={salvando === aula.id}
-                        onClick={() => executarAcao(aula.id, "reabrir", { reabrir: true })}
+                        onClick={() => alternarAlunos(aula.id)}
                       >
-                        Reabrir para alteração
+                        {aberta === aula.id ? "Ocultar alunos" : "Ver alunos"}
                       </button>
-                    )
-                  )}
-                </div>
 
-                {aberta === aula.id && (
-                  <div className={styles.alunos}>
-                    {!alunosPorAula[aula.id] ? (
-                      <p className={styles.cardMeta}>Carregando alunos...</p>
-                    ) : alunosPorAula[aula.id].length === 0 ? (
-                      <p className={styles.cardMeta}>Nenhum aluno nesta turma.</p>
-                    ) : (
-                      <ul className={styles.alunosLista}>
-                        {alunosPorAula[aula.id].map((aluno) => (
-                          <li key={aluno.aluno_id} className={styles.alunoLinha}>
-                            <span>{aluno.posicao_ordem ?? "—"}. {aluno.nome_completo}</span>
-                            <span
-                              className={
-                                aluno.presente === false
-                                  ? styles.falta
-                                  : aluno.presente === true
-                                    ? styles.presente
-                                    : styles.semRegistro
-                              }
-                            >
-                              {aluno.presente === false ? "Falta" : aluno.presente === true ? "Presente" : "Sem registro"}
-                            </span>
-                          </li>
-                        ))}
-                      </ul>
+                      <button
+                        type="button"
+                        className={aula.confirmada ? styles.acaoSecundaria : styles.acaoPrimaria}
+                        disabled={salvando === aula.id}
+                        onClick={() => executarAcao(aula.id, "confirmar", { confirmada: !aula.confirmada })}
+                      >
+                        {aula.confirmada ? "Desfazer confirmação" : "Confirmar aula dada"}
+                      </button>
+
+                      {aula.liberada_ate ? (
+                        <button
+                          type="button"
+                          className={styles.acaoSecundaria}
+                          disabled={salvando === aula.id}
+                          onClick={() => executarAcao(aula.id, "reabrir", { reabrir: false })}
+                        >
+                          Fechar edição
+                        </button>
+                      ) : (
+                        !aula.edicao_professor_aberta && (
+                          <button
+                            type="button"
+                            className={styles.acaoSecundaria}
+                            disabled={salvando === aula.id}
+                            onClick={() => executarAcao(aula.id, "reabrir", { reabrir: true })}
+                          >
+                            Reabrir para alteração
+                          </button>
+                        )
+                      )}
+                    </div>
+
+                    {aberta === aula.id && (
+                      <div className={styles.alunos}>
+                        {!alunosPorAula[aula.id] ? (
+                          <p className={styles.cardMeta}>Carregando alunos...</p>
+                        ) : alunosPorAula[aula.id].length === 0 ? (
+                          <p className={styles.cardMeta}>Nenhum aluno nesta turma.</p>
+                        ) : (
+                          <ul className={styles.alunosLista}>
+                            {alunosPorAula[aula.id].map((aluno) => (
+                              <li key={aluno.aluno_id} className={styles.alunoLinha}>
+                                <span>{aluno.posicao_ordem ?? "—"}. {aluno.nome_completo}</span>
+                                <span
+                                  className={
+                                    aluno.presente === false
+                                      ? styles.falta
+                                      : aluno.presente === true
+                                        ? styles.presente
+                                        : styles.semRegistro
+                                  }
+                                >
+                                  {aluno.presente === false ? "Falta" : aluno.presente === true ? "Presente" : "Sem registro"}
+                                </span>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
+                      </div>
                     )}
-                  </div>
-                )}
-              </li>
-            ))}
-          </ul>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))
         )}
       </div>
     </div>
