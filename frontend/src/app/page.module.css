@@ -47,7 +47,7 @@
   }
 }
 .container {
-  max-width: 760px;
+  max-width: 1150px;
   margin: 0 auto;
   padding: 3.5rem 1.5rem 3rem;
 }
@@ -107,16 +107,188 @@
   }
 }
 
-.grid {
+.split {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0.9rem;
+  grid-template-columns: minmax(300px, 380px) 1fr;
+  gap: 2rem;
+  align-items: start;
 }
 
-@media (max-width: 560px) {
-  .grid {
+@media (max-width: 900px) {
+  .split {
     grid-template-columns: 1fr;
   }
+}
+
+.tutorial {
+  background-color: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 1.4rem 1.5rem;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+  position: sticky;
+  top: 1rem;
+}
+
+.tutorialHeader {
+  margin-bottom: 1rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--borda);
+}
+
+.tutorialTitle {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--texto);
+}
+
+.tutorialSub {
+  margin: 0.3rem 0 0;
+  font-size: 0.8rem;
+  color: var(--texto-muted);
+  line-height: 1.5;
+}
+
+.tutSection {
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  margin-bottom: 0.6rem;
+  overflow: hidden;
+}
+
+.tutSection[data-tab="student"] { border-left: 4px solid var(--tab-student); }
+.tutSection[data-tab="guardian"] { border-left: 4px solid var(--tab-guardian); }
+.tutSection[data-tab="teacher"] { border-left: 4px solid var(--tab-teacher); }
+.tutSection[data-tab="staff"] { border-left: 4px solid var(--tab-staff); }
+.tutSection[data-tab="blog"] { border-left: 4px solid var(--tab-blog); }
+
+.tutSummary {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.7rem 0.9rem;
+  padding-right: 2rem;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.tutSummary::-webkit-details-marker {
+  display: none;
+}
+
+.tutSummary::after {
+  content: "▸";
+  position: absolute;
+  right: 0.9rem;
+  top: 0.75rem;
+  color: var(--texto-muted);
+  transition: transform 0.15s ease;
+}
+
+.tutSection[open] .tutSummary::after {
+  transform: rotate(90deg);
+}
+
+.tutModulo {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--texto);
+}
+
+.tutResumo {
+  font-size: 0.76rem;
+  color: var(--texto-muted);
+  line-height: 1.4;
+}
+
+.tutLista {
+  list-style: none;
+  margin: 0;
+  padding: 0.4rem 0.9rem 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  border-top: 1px dashed var(--borda);
+}
+
+.tutLink {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--azul);
+  text-decoration: none;
+  line-height: 1.4;
+}
+
+.tutLink:hover {
+  text-decoration: underline;
+}
+
+.tutLinkStatic {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--texto-muted);
+  line-height: 1.4;
+}
+
+.tutLogin {
+  margin-top: 0.3rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--borda);
+}
+
+.tutLoginLink {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--texto-muted);
+  text-decoration: none;
+}
+
+.tutLoginLink:hover {
+  color: var(--azul);
+  text-decoration: underline;
+}
+
+.tutDocLink {
+  display: inline-block;
+  margin-top: 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--azul);
+  text-decoration: none;
+}
+
+.tutDocLink:hover {
+  text-decoration: underline;
+}
+
+.cardsColumn {
+  min-width: 0;
+}
+
+.cardsHeader {
+  margin-bottom: 1.1rem;
+}
+
+.cardsTitle {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--texto);
+}
+
+.cardsSub {
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  color: var(--texto-muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 0.9rem;
 }
 
 .card {
