@@ -2,8 +2,11 @@
 
 import { useEffect, useState, useRef } from "react";
 import { useParams, useRouter } from "next/navigation";
+import Link from "next/link";
+import Image from "next/image";
 import MarkdownEditor from "@/app/components/MarkdownEditor";
 import styles from "./page.module.css";
+import logo from "@/assets/logo.png";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
@@ -151,6 +154,14 @@ export default function EditarPostPage() {
 
   return (
     <div className={styles.page}>
+      <header className={styles.topbar}>
+        <div className={styles.topbarInner}>
+          <Link href="/blog" className={styles.brand}>
+            <Image src={logo} alt="Logo do SIAA" className={styles.brandLogo} priority />
+            <span className={styles.brandText}>Blog SIAA</span>
+          </Link>
+        </div>
+      </header>
       <div className={styles.wrapper}>
         <div className={styles.headerRow}>
           <div>
