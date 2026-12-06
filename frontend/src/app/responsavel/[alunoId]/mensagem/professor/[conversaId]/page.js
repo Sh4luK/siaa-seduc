@@ -5,6 +5,7 @@ import { useRouter, useParams } from "next/navigation";
 import Link from "next/link";
 import layoutStyles from "../../../page.module.css";
 import styles from "./page.module.css";
+import ResponsavelShell from "../../../components/ResponsavelShell";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
@@ -104,9 +105,8 @@ export default function ConversaProfessorResponsavelPage() {
   let ultimaDataExibida = null;
 
   return (
-    <div className={styles.page}>
-      <div className={styles.topBar}>Governo do Estado do Piauí — Secretaria de Estado da Educação</div>
-      <div className={styles.content}>
+    <ResponsavelShell>
+<div className={styles.content}>
         <div className={styles.cabecalho}>
           <Link href={`/responsavel/${alunoId}/mensagem/professor`} className={styles.voltar}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="19" y1="12" x2="5" y2="12" /><polyline points="12 19 5 12 12 5" /></svg>
@@ -144,6 +144,6 @@ export default function ConversaProfessorResponsavelPage() {
           </button>
         </form>
       </div>
-    </div>
+    </ResponsavelShell>
   );
 }
