@@ -8,10 +8,10 @@
   gap: 0.4rem;
   font-size: 0.85rem;
   font-weight: 600;
-  color: #0b4f9e;
+  color: #15803d;
   background: #ffffff;
   border: 1px solid #c7d7ec;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.5rem 1rem;
   cursor: pointer;
   transition: background 0.15s ease;
@@ -23,15 +23,15 @@
 
 .painel {
   margin-top: 0.75rem;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 1rem 1.1rem;
 }
 
 .texto {
   font-size: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0 0 0.6rem;
   line-height: 1.5;
 }
@@ -39,7 +39,7 @@
 .colunas {
   font-family: "IBM Plex Mono", monospace;
   font-size: 0.78rem;
-  color: #1a2942;
+  color: #172e2b;
   overflow-wrap: anywhere;
 }
 
@@ -55,14 +55,14 @@
   flex: 1;
   min-width: 200px;
   font-size: 0.82rem;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .botaoEnviar,
 .botaoModelo {
   font-size: 0.82rem;
   font-weight: 600;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.5rem 1rem;
   cursor: pointer;
   white-space: nowrap;
@@ -70,13 +70,13 @@
 
 .botaoEnviar {
   color: #ffffff;
-  background: #0b4f9e;
+  background: #15803d;
   border: none;
   transition: background 0.15s ease;
 }
 
 .botaoEnviar:hover {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .botaoEnviar:disabled {
@@ -85,7 +85,7 @@
 }
 
 .botaoModelo {
-  color: #1a2942;
+  color: #172e2b;
   background: transparent;
   border: 1px solid #e2e8f0;
 }
@@ -99,7 +99,7 @@
   color: #b91c1c;
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.7rem 1rem;
   margin: 0.9rem 0 0;
 }
@@ -107,14 +107,14 @@
 .resultado {
   margin-top: 0.9rem;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.7rem 1rem;
 }
 
 .resultadoResumo {
   font-size: 0.85rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
