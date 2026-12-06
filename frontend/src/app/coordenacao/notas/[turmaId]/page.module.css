@@ -1,7 +1,7 @@
 .page {
   min-height: 100vh;
-  background: #f5f7fa;
-  color: #1a2942;
+  background: #f9fafb;
+  color: #172e2b;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
   padding: 40px 24px;
 }
@@ -21,27 +21,27 @@
   gap: 0.35rem;
   font-size: 0.85rem;
   font-weight: 600;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-decoration: none;
   margin-bottom: 1.25rem;
   width: fit-content;
 }
 
 .voltarLink:hover {
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .title {
   font-size: 1.6rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
   letter-spacing: -0.01em;
 }
 
 .subtitle {
   font-size: 0.92rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
@@ -64,8 +64,8 @@
 .heroChip {
   font-size: 0.78rem;
   font-weight: 600;
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.08);
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.08);
   border-radius: 999px;
   padding: 0.35rem 0.9rem;
   white-space: nowrap;
@@ -73,7 +73,7 @@
 
 .professorNome {
   font-size: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
 }
 
 .statsRow {
@@ -89,9 +89,9 @@
   align-items: center;
   justify-content: center;
   min-width: 110px;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 0.85rem 1.25rem;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
 }
@@ -99,7 +99,7 @@
 .statValor {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #0b4f9e;
+  color: #15803d;
   line-height: 1.1;
 }
 
@@ -114,7 +114,7 @@
 .statLabel {
   font-size: 0.72rem;
   font-weight: 600;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-transform: uppercase;
   letter-spacing: 0.03em;
   margin-top: 0.2rem;
@@ -125,10 +125,10 @@
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   margin-bottom: 1.75rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
-  background: #ffffff;
+  background: #e6f4ea;
 }
 
 .tabela {
@@ -154,7 +154,7 @@
 
 .tabela thead th {
   background: #f8fafc;
-  color: #1a2942;
+  color: #172e2b;
   font-weight: 700;
   font-size: 0.66rem;
   text-transform: uppercase;
@@ -164,8 +164,8 @@
 }
 
 .tabela thead tr:first-child th {
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.06);
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.06);
 }
 
 .tabela tbody tr:hover td {
@@ -194,13 +194,13 @@
   overflow: hidden;
   text-overflow: ellipsis;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
   z-index: 1;
 }
 
 thead .stickyColNum,
 thead .stickyCol {
-  background: rgba(11, 79, 158, 0.06);
+  background: rgba(21, 128, 61, 0.06);
   z-index: 2;
 }
 
@@ -211,9 +211,9 @@ thead .stickyCol {
   min-width: 34px;
   font-size: 0.72rem;
   font-weight: 700;
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.08);
-  border-radius: 6px;
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.08);
+  border-radius: 16px;
   padding: 0.3rem 0.4rem;
 }
 
@@ -222,7 +222,7 @@ thead .stickyCol {
 }
 
 .notaAlta {
-  color: #0b4f9e !important;
+  color: #15803d !important;
 }
 
 .listaErros {
@@ -231,7 +231,7 @@ thead .stickyCol {
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   padding: 0.85rem 1.1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
