@@ -1,0 +1,57 @@
+.headerRow {
+  margin-bottom: 20px;
+}
+
+.tituloLinha {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px 20px;
+  margin: 0 0 8px 0;
+}
+
+.infoItem dt {
+  font-size: 12px;
+  font-weight: 600;
+  color: #5d6f6a;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 2px;
+}
+
+.infoItem dd {
+  font-size: 14px;
+  color: #172e2b;
+  margin: 0;
+}
+
+.blocoTexto {
+  margin-top: 16px;
+}
+
+.blocoTitulo {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 4px 0;
+  color: #172e2b;
+}
+
+.blocoTextoConteudo {
+  font-size: 14px;
+  color: #334155;
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.secaoTitulo {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  color: #172e2b;
+}
