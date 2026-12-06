@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import layoutStyles from "../../../../page.module.css";
+import ProfessorShell from "../../../../components/ProfessorShell";
 import styles from "./notas.module.css";
 
 const API_BASE = "/backend-api";
@@ -244,8 +245,7 @@ export default function LancarNotasPage() {
   }
 
   return (
-    <div className={layoutStyles.page}>
-      <div className={layoutStyles.content}>
+    <ProfessorShell titulo="Lançar notas">
         <main className={layoutStyles.main}>
           <div className={styles.wrapper}>
             <h1 className={styles.title}>
@@ -429,7 +429,6 @@ export default function LancarNotasPage() {
             )}
           </div>
         </main>
-      </div>
-    </div>
+    </ProfessorShell>
   );
 }
