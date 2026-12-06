@@ -6,19 +6,19 @@
   align-items: center;
   justify-content: center;
   gap: 1rem;
-  background: #f5f7fa;
-  color: #5b6b85;
+  background: #f9fafb;
+  color: #5d6f6a;
   font-family: "IBM Plex Sans", Inter, "Segoe UI", sans-serif;
 }
 
 .page {
   min-height: 100vh;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: "IBM Plex Sans", Inter, "Segoe UI", sans-serif;
 }
 
 .topBar {
-  background: #0a2f5c;
+  background: #112926;
   color: #fff;
   font-size: 0.8rem;
   padding: 0.5rem 1.5rem;
@@ -41,12 +41,12 @@
 
 .title {
   font-size: 1.5rem;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 0.25rem;
 }
 
 .subtitle {
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 0.9rem;
   margin: 0;
 }
@@ -55,10 +55,10 @@
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  background: #0b4f9e;
+  background: #15803d;
   color: #fff;
   border: none;
-  border-radius: 8px;
+  border-radius: 14px;
   padding: 0.65rem 1.1rem;
   font-size: 0.9rem;
   font-weight: 500;
@@ -68,7 +68,7 @@
 }
 
 .novaMensagemBtn:hover {
-  background: #0a2f5c;
+  background: #112926;
 }
 
 .lista {
@@ -81,9 +81,9 @@
   display: flex;
   align-items: center;
   gap: 1rem;
-  background: #fff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 14px;
   padding: 1.1rem 1.25rem;
   text-decoration: none;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
@@ -91,8 +91,8 @@
 }
 
 .card:hover {
-  border-color: #0b4f9e;
-  box-shadow: 0 2px 8px rgba(11, 79, 158, 0.1);
+  border-color: #15803d;
+  box-shadow: 0 2px 8px rgba(21, 128, 61, 0.1);
 }
 
 .avatar {
@@ -100,8 +100,8 @@
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  background: #eaf1fb;
-  color: #0b4f9e;
+  background: #e8f5ec;
+  color: #15803d;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -122,20 +122,20 @@
 }
 
 .professorNome {
-  color: #1a2942;
+  color: #172e2b;
   font-weight: 600;
   font-size: 0.95rem;
 }
 
 .dataHora {
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 0.78rem;
   flex-shrink: 0;
 }
 
 .previaMensagem {
   margin: 0.2rem 0 0;
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 0.85rem;
   white-space: nowrap;
   overflow: hidden;
@@ -144,7 +144,7 @@
 
 .badge {
   flex-shrink: 0;
-  background: #0b4f9e;
+  background: #15803d;
   color: #fff;
   font-size: 0.72rem;
   font-weight: 600;
@@ -161,7 +161,7 @@
   background: #fef2f2;
   border: 1px solid #fecaca;
   color: #b91c1c;
-  border-radius: 8px;
+  border-radius: 14px;
   padding: 0.9rem 1.1rem;
   font-size: 0.88rem;
   margin-bottom: 1.25rem;
@@ -182,23 +182,23 @@
 }
 
 .estadoVazio {
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 0.9rem;
 }
 
 .estadoVazioCard {
-  background: #fff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 14px;
   padding: 2rem;
   text-align: center;
-  color: #5b6b85;
+  color: #5d6f6a;
 }
 
 .linkSecundario {
   display: inline-block;
   margin-top: 0.5rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-weight: 500;
   text-decoration: none;
 }
