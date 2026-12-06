@@ -1,8 +1,8 @@
 .page {
   min-height: 100vh;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .pageLoading {
@@ -10,7 +10,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
   padding: 1.5rem;
 }
@@ -20,7 +20,7 @@
   max-width: 400px;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 2.25rem 2rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
 }
@@ -32,7 +32,7 @@
 
 .subtituloLoading {
   font-size: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
@@ -59,23 +59,23 @@
 .title {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 0.3rem;
 }
 
 .subtitle {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
 .voltarBotao {
   font-size: 0.82rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.5rem 1rem;
   cursor: pointer;
   white-space: nowrap;
@@ -91,7 +91,7 @@
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   padding: 0.85rem 1.1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
@@ -102,7 +102,7 @@
   background: rgba(22, 163, 74, 0.08);
   border: 1px solid rgba(22, 163, 74, 0.3);
   padding: 0.85rem 1.1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
@@ -116,13 +116,13 @@
 .secaoTitulo {
   font-size: 1rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0.75rem 0 0.3rem;
 }
 
 .secaoSubtitulo {
   font-size: 0.82rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0 0 1rem;
 }
 
@@ -133,9 +133,9 @@
 }
 
 .alunoCard {
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 1rem 1.1rem;
 }
 
@@ -153,8 +153,8 @@
   min-width: 1.6rem;
   height: 1.6rem;
   border-radius: 50%;
-  background: rgba(11, 79, 158, 0.1);
-  color: #0b4f9e;
+  background: rgba(21, 128, 61, 0.1);
+  color: #15803d;
   font-size: 0.78rem;
   font-weight: 700;
   margin-right: 0.5rem;
@@ -165,37 +165,37 @@
   display: inline;
   font-size: 0.98rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
 .alunoResumo {
   font-size: 0.8rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0.25rem 0 0;
 }
 
 .infoBotao {
   font-size: 0.78rem;
   font-weight: 600;
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.08);
-  border: 1px solid rgba(11, 79, 158, 0.22);
-  border-radius: 8px;
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.08);
+  border: 1px solid rgba(21, 128, 61, 0.22);
+  border-radius: 16px;
   padding: 0.45rem 0.85rem;
   cursor: pointer;
   white-space: nowrap;
 }
 
 .infoBotao:hover {
-  background: rgba(11, 79, 158, 0.14);
+  background: rgba(21, 128, 61, 0.14);
 }
 
 .infoDetalhes {
   margin-top: 0.75rem;
   padding: 0.75rem;
   background: #f8fafc;
-  border-radius: 8px;
+  border-radius: 16px;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 0.25rem 1rem;
@@ -221,7 +221,7 @@
 
 .quadroGabarito {
   border: 2px dashed #cbd5e1;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 1rem;
   text-align: center;
   min-height: 140px;
@@ -235,7 +235,7 @@
 .rotuloQuadro {
   margin: 0;
   font-size: 0.78rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -244,9 +244,9 @@
   font-size: 0.85rem;
   font-weight: 600;
   color: #ffffff;
-  background: #0b4f9e;
+  background: #15803d;
   border: none;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.55rem 1.2rem;
   cursor: pointer;
 }
@@ -263,14 +263,14 @@
 .previewImg {
   max-width: 100%;
   max-height: 220px;
-  border-radius: 8px;
+  border-radius: 16px;
   border: 1px solid #e2e8f0;
   object-fit: contain;
 }
 
 .quadroNota {
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 1rem;
   display: flex;
   flex-direction: column;
@@ -282,7 +282,7 @@
 .rotuloNota {
   margin: 0;
   font-size: 0.78rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -293,20 +293,20 @@
   font-weight: 700;
   text-align: center;
   border: 1px solid #cbd5e1;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.35rem;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .notaSalva {
   margin: 0;
   font-size: 0.75rem;
-  color: #5b6b85;
+  color: #5d6f6a;
 }
 
 .vazio {
   text-align: center;
-  color: #5b6b85;
+  color: #5d6f6a;
   padding: 2rem;
   font-size: 0.9rem;
 }
@@ -316,7 +316,7 @@
   bottom: 0;
   margin-top: 1.5rem;
   padding: 1rem 0;
-  background: linear-gradient(transparent, #f5f7fa 30%);
+  background: linear-gradient(transparent, #f9fafb 30%);
   display: flex;
   justify-content: center;
 }
@@ -325,9 +325,9 @@
   font-size: 0.95rem;
   font-weight: 700;
   color: #ffffff;
-  background: #0b4f9e;
+  background: #15803d;
   border: none;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 0.75rem 2.5rem;
   cursor: pointer;
 }
@@ -344,6 +344,6 @@
 .correcaoManualTexto {
   margin: 0;
   font-size: 0.82rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   line-height: 1.4;
 }
