@@ -13,20 +13,20 @@
 }
 
 .voltar {
-  color: #5b6b85;
+  color: #5d6f6a;
   display: flex;
   align-items: center;
   text-decoration: none;
 }
 
 .voltar:hover {
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .titulo {
   font-size: 1.2rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
@@ -35,7 +35,7 @@
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   color: #b91c1c;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.7rem 0.9rem;
   font-size: 0.85rem;
   display: flex;
@@ -64,7 +64,7 @@
 }
 
 .estadoVazio {
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 0.88rem;
   text-align: center;
   margin-top: 1rem;
@@ -72,7 +72,7 @@
 
 .separadorData {
   text-align: center;
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 0.75rem;
   margin: 1rem 0 0.5rem;
 }
@@ -81,7 +81,7 @@
 .bolhaRecebida {
   max-width: 60%;
   padding: 0.6rem 0.85rem;
-  border-radius: 12px;
+  border-radius: 16px;
   margin-bottom: 0.5rem;
   display: flex;
   flex-direction: column;
@@ -90,7 +90,7 @@
 
 .bolhaEnviada {
   margin-left: auto;
-  background: #0b4f9e;
+  background: #15803d;
   color: #fff;
   border-bottom-right-radius: 3px;
 }
@@ -99,7 +99,7 @@
   margin-right: auto;
   background: #fff;
   border: 1px solid #e2e8f0;
-  color: #1a2942;
+  color: #172e2b;
   border-bottom-left-radius: 3px;
 }
 
@@ -132,12 +132,12 @@
   padding: 0.65rem 1.1rem;
   font-size: 0.9rem;
   font-family: inherit;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .input:focus {
   outline: none;
-  border-color: #0b4f9e;
+  border-color: #15803d;
 }
 
 .enviarBtn {
@@ -146,7 +146,7 @@
   height: 40px;
   border-radius: 50%;
   border: none;
-  background: #0b4f9e;
+  background: #15803d;
   color: #fff;
   display: flex;
   align-items: center;
@@ -156,7 +156,7 @@
 }
 
 .enviarBtn:hover:not(:disabled) {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .enviarBtn:disabled {
