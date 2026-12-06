@@ -7,6 +7,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import layoutStyles from "../page.module.css";
 import styles from "./page.module.css";
+import ProfessorShell from "../components/ProfessorShell";
 
 const API_BASE = "/backend-api";
 
@@ -76,94 +77,8 @@ export default function HorariosProfessorPage() {
   }, {});
 
   return (
-    <div className={layoutStyles.page}>
-      <div className={layoutStyles.shell}>
-        <aside className={`${layoutStyles.sidebar} ${menuOpen ? layoutStyles.sidebarOpen : ""}`}>
-          <div className={layoutStyles.sidebarHeader}>
-            <Image src={logo} alt="Logo do SIAA" className={layoutStyles.sidebarLogo} priority />
-            <span className={layoutStyles.sidebarBrand}>SIAA</span>
-          </div>
+    <ProfessorShell titulo="Horários">
 
-          <nav className={layoutStyles.nav}>
-            <Link href="/professor" className={layoutStyles.navLink}>
-              <i className="ti ti-home" aria-hidden="true" />
-              Início
-            </Link>
-            <Link href="/professor/turmas" className={layoutStyles.navLink}>
-              <i className="ti ti-users" aria-hidden="true" />
-              Minhas turmas
-            </Link>
-            <Link href="/professor/calendario" className={layoutStyles.navLink}>
-              <i className="ti ti-users" aria-hidden="true" />
-              Calendario Escolar
-            </Link>
-            <Link href="/professor/frequencia" className={layoutStyles.navLink}>
-              <i className="ti ti-users" aria-hidden="true" />
-              Frequencia
-            </Link>
-            <Link href="/professor/conteudos" className={layoutStyles.navLink}>
-              <i className="ti ti-users" aria-hidden="true" />
-              Conteudos
-            </Link>
-            <Link href="/professor/comunicados" className={layoutStyles.navLink}>
-              <i className="ti ti-message" aria-hidden="true" />
-              Comunicados
-            </Link>
-            <Link href="/professor/atividades" className={layoutStyles.navLink}>
-              <i className="ti ti-users" aria-hidden="true" />
-              Atividades
-            </Link>
-            <Link href="/professor/avaliacoes" className={layoutStyles.navLink}>
-              <i className="ti ti-users" aria-hidden="true" />
-              Avaliações
-            </Link>
-            <Link href="/professor/notas" className={layoutStyles.navLink}>
-              <i className="ti ti-edit" aria-hidden="true" />
-              Lançar notas
-            </Link>
-            <Link href="/professor/horarios" className={layoutStyles.navLinkActive}>
-              <i className="ti ti-clock" aria-hidden="true" />
-              Horários
-            </Link>
-            <Link href="/professor/mensagem" className={layoutStyles.navLink}>
-              <i className="ti ti-clock" aria-hidden="true" />
-              Mensagens
-            </Link>
-          </nav>
-
-          <div className={layoutStyles.sidebarFooter}>
-            <div>
-              <span className={layoutStyles.infoCardHeader}>
-                <span className={layoutStyles.infoCardSeal}>{firstName.charAt(0)}</span>
-                <span className={layoutStyles.studentName}>{nomeCompleto}</span>
-              </span>
-            </div>
-          </div>
-        </aside>
-
-        {menuOpen && (
-          <button
-            className={layoutStyles.overlay}
-            aria-label="Fechar menu"
-            onClick={() => setMenuOpen(false)}
-          />
-        )}
-
-        <div className={layoutStyles.content}>
-          <header className={layoutStyles.topbar}>
-            <button
-              className={layoutStyles.menuButton}
-              aria-label="Abrir menu"
-              onClick={() => setMenuOpen(true)}
-            >
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                <line x1="4" y1="6" x2="20" y2="6" />
-                <line x1="4" y1="12" x2="20" y2="12" />
-                <line x1="4" y1="18" x2="20" y2="18" />
-              </svg>
-            </button>
-            <span className={layoutStyles.topbarTitle}>Horários</span>
-          </header>
 
           <main className={layoutStyles.main}>
             <h1 className={layoutStyles.greeting}>Horários</h1>
@@ -202,8 +117,6 @@ export default function HorariosProfessorPage() {
               </div>
             )}
           </main>
-        </div>
-      </div>
-    </div>
+    </ProfessorShell>
   );
 }
