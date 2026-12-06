@@ -12,9 +12,9 @@
   align-items: center;
   justify-content: center;
   padding: 0.65rem 1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   color: #ffffff;
-  background: #0b4f9e;
+  background: #15803d;
   font-size: 0.85rem;
   font-weight: 600;
   text-decoration: none;
@@ -22,7 +22,7 @@
 }
 
 .novoBotao:hover {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 @media (max-width: 600px) {
@@ -37,23 +37,23 @@
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   padding: 0.85rem 1.1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
 
 .subtitle {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
 }
 
 .vazio {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   padding: 1.5rem;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   text-align: center;
 }
 
@@ -71,9 +71,9 @@
   display: flex;
   align-items: flex-start;
   gap: 0.9rem;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 1rem 1.1rem;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
 }
@@ -84,9 +84,9 @@
   justify-content: center;
   width: 38px;
   height: 38px;
-  border-radius: 8px;
-  background: rgba(11, 79, 158, 0.08);
-  color: #0b4f9e;
+  border-radius: 16px;
+  background: rgba(21, 128, 61, 0.08);
+  color: #15803d;
   flex-shrink: 0;
 }
 
@@ -106,7 +106,7 @@
 .comunicadoTitulo {
   font-size: 0.92rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
@@ -132,8 +132,8 @@
 }
 
 .comunicadoGeralBadge {
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.08);
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.08);
 }
 
 .comunicadoOrigem {
@@ -146,7 +146,7 @@
 
 .comunicadoMensagem {
   font-size: 0.85rem;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
   white-space: pre-wrap;
 }
