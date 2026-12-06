@@ -6,6 +6,7 @@ import { useParams, useRouter } from "next/navigation";
 import Image from "next/image";
 import logo from "../../../../../../assets/logo.png";
 import layoutStyles from "../../../../page.module.css";
+import ProfessorShell from "../../../../components/ProfessorShell";
 import styles from "./page.module.css";
 import MarkdownContent from "@/app/components/MarkdownContent";
 
@@ -189,7 +190,7 @@ export default function CorrigirEnvioPage() {
   const itensCorrecao = obterItensCorrecao(envio);
 
   return (
-    <div className={layoutStyles.page}>
+    <ProfessorShell titulo="Corrigir envio">
       <main className={styles.main}>
         <Link href={`/professor/atividades/${atividadeId}`} className={styles.voltar}>
           <i className="ti ti-arrow-left" aria-hidden="true" />
@@ -484,6 +485,6 @@ export default function CorrigirEnvioPage() {
           </>
         )}
       </main>
-    </div>
+    </ProfessorShell>
   );
 }
