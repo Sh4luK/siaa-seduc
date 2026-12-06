@@ -34,7 +34,7 @@
   display: flex;
   flex-direction: column;
   border: 1px solid #e5e7eb;
-  border-radius: 14px;
+  border-radius: 16px;
   overflow: hidden;
   background: #ffffff;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.04), 0 1px 2px rgba(16, 24, 40, 0.03);
@@ -93,9 +93,9 @@
   justify-content: center;
   font-size: 0.8rem;
   font-weight: 700;
-  color: #1e40af;
+  color: #166534;
   background: #eef2ff;
-  border-radius: 6px;
+  border-radius: 16px;
   padding: 0.4rem 0.3rem;
   font-variant-numeric: tabular-nums;
 }
@@ -105,7 +105,7 @@
   padding: 1.25rem 1.5rem;
   background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 14px;
+  border-radius: 16px;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.04);
   margin-bottom: 1.75rem;
 }
@@ -147,7 +147,7 @@
   padding: 0.45rem 0.3rem;
   text-align: center;
   border: 1.5px solid #e2e8f0;
-  border-radius: 6px;
+  border-radius: 16px;
   font-size: 0.82rem;
   font-weight: 600;
   color: #101828;
@@ -169,7 +169,7 @@
   width: 100%;
   padding: 0.4rem 0.3rem;
   border: 1.5px solid #e2e8f0;
-  border-radius: 6px;
+  border-radius: 16px;
   font-size: 0.75rem;
   font-weight: 600;
   color: #101828;
@@ -197,7 +197,7 @@
   background: #f0fdf4;
   border: 1px solid #bbf7d0;
   padding: 0.7rem 1rem;
-  border-radius: 10px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.88rem;
   font-weight: 500;
@@ -214,7 +214,7 @@
   background: #fef2f2;
   border: 1px solid #fecaca;
   padding: 0.85rem 1.1rem;
-  border-radius: 10px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
   display: flex;
@@ -233,7 +233,7 @@
   background: #2563eb;
   color: #ffffff;
   border: none;
-  border-radius: 10px;
+  border-radius: 16px;
   font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
@@ -327,7 +327,7 @@
 .disciplinaBotao {
   font-size: 0.85rem;
   font-weight: 600;
-  color: #1e40af;
+  color: #166534;
   background: #eef2ff;
   border: 1px solid #c7d2fe;
   border-radius: 999px;
@@ -361,10 +361,10 @@
 .trocarBotao {
   font-size: 0.78rem;
   font-weight: 600;
-  color: #1e40af;
+  color: #166534;
   background: transparent;
   border: 1px solid #c7d2fe;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.4rem 0.8rem;
   cursor: pointer;
   transition: background 0.15s ease;
@@ -387,7 +387,7 @@
 .notaAlta {
   color: #1d4ed8 !important;
   font-weight: 700;
-  border-color: #93c5fd !important;
+  border-color: #86efac !important;
 }
 
 .notaAlta:focus {
