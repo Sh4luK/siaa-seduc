@@ -9,7 +9,7 @@
   align-items: center;
   gap: 0.4rem;
   margin-bottom: 1.4rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.85rem;
   font-weight: 600;
   text-decoration: none;
@@ -25,9 +25,9 @@
   gap: 1rem;
   margin-bottom: 1.6rem;
   padding: 1.35rem 1.5rem;
-  border: 1px solid #dbeafe;
+  border: 1px solid #dcfce7;
   border-radius: 16px;
-  background: linear-gradient(120deg, #eff6ff, #ffffff);
+  background: linear-gradient(120deg, #f0fdf4, #ffffff);
 }
 
 .cabecalhoIcone {
@@ -36,15 +36,15 @@
   height: 52px;
   flex: 0 0 auto;
   place-items: center;
-  border-radius: 14px;
-  background: #dbeafe;
-  color: #0b4f9e;
+  border-radius: 16px;
+  background: #dcfce7;
+  color: #15803d;
   font-size: 1.6rem;
 }
 
 .sobretitulo {
   margin: 0 0 0.25rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -53,7 +53,7 @@
 
 .titulo {
   margin: 0;
-  color: #1a2942;
+  color: #172e2b;
   font-size: clamp(1.5rem, 4vw, 2rem);
   line-height: 1.2;
 }
@@ -80,8 +80,8 @@
   padding: 0 0.35rem;
   place-items: center;
   border-radius: 999px;
-  background: #dbeafe;
-  color: #0b4f9e;
+  background: #dcfce7;
+  color: #15803d;
   font-weight: 700;
 }
 
@@ -101,8 +101,8 @@
   gap: 0.9rem;
   padding: 1.1rem;
   border: 1px solid #e2e8f0;
-  border-radius: 14px;
-  background: #ffffff;
+  border-radius: 16px;
+  background: #e6f4ea;
   box-shadow: 0 3px 10px rgba(16, 24, 40, 0.04);
   transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
@@ -125,9 +125,9 @@
   width: 38px;
   height: 38px;
   place-items: center;
-  border-radius: 10px;
-  background: #eff6ff;
-  color: #0b4f9e;
+  border-radius: 16px;
+  background: #f0fdf4;
+  color: #15803d;
   font-size: 1.25rem;
 }
 
@@ -156,7 +156,7 @@
 }
 
 .statusAprovado {
-  background: #eff6ff;
+  background: #f0fdf4;
   color: #1d4ed8;
 }
 
@@ -166,7 +166,7 @@
 
 .disciplina {
   margin: 0 0 0.25rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.72rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -175,7 +175,7 @@
 
 .cardConteudo h2 {
   margin: 0;
-  color: #1a2942;
+  color: #172e2b;
   font-size: 1rem;
   line-height: 1.35;
   overflow-wrap: anywhere;
@@ -195,13 +195,13 @@
   gap: 0.35rem 0.5rem;
   padding: 0.7rem;
   border: 1px solid #e2e8f0;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #f8fafc;
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .arquivo a {
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.82rem;
   font-weight: 600;
   overflow-wrap: anywhere;
@@ -237,7 +237,7 @@
 .parecer {
   padding: 0.75rem;
   border-left: 3px solid #22c55e;
-  border-radius: 0 8px 8px 0;
+  border-radius: 0 16px 16px 0;
   background: #f0fdf4;
 }
 
@@ -265,10 +265,10 @@
   justify-content: center;
   gap: 0.45rem;
   padding: 0.6rem 0.8rem;
-  border: 1px solid #bfdbfe;
-  border-radius: 8px;
-  background: #eff6ff;
-  color: #1e40af;
+  border: 1px solid #bbf7d0;
+  border-radius: 16px;
+  background: #f0fdf4;
+  color: #166534;
   font-size: 0.8rem;
   font-weight: 700;
   text-decoration: none;
@@ -292,8 +292,8 @@
 
 .botaoDetalhes:hover,
 .botaoPrincipal:hover {
-  border-color: #93c5fd;
-  background: #dbeafe;
+  border-color: #86efac;
+  background: #dcfce7;
 }
 
 .estadoVazio {
@@ -305,8 +305,8 @@
   gap: 0.6rem;
   padding: 2rem;
   border: 1px dashed #cbd5e1;
-  border-radius: 14px;
-  background: #ffffff;
+  border-radius: 16px;
+  background: #e6f4ea;
   color: #64748b;
   text-align: center;
 }
@@ -322,7 +322,7 @@
 }
 
 .estadoVazio h2 {
-  color: #1a2942;
+  color: #172e2b;
   font-size: 1rem;
 }
 
@@ -337,8 +337,8 @@
 .carregando {
   width: 24px;
   height: 24px;
-  border: 3px solid #dbeafe;
-  border-top-color: #0b4f9e;
+  border: 3px solid #dcfce7;
+  border-top-color: #15803d;
   border-radius: 50%;
   animation: girar 0.8s linear infinite;
 }
@@ -346,7 +346,7 @@
 .erro {
   padding: 0.9rem 1rem;
   border: 1px solid #fecaca;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #fef2f2;
   color: #b91c1c;
   font-size: 0.85rem;
@@ -371,7 +371,7 @@
   .cabecalhoIcone {
     width: 42px;
     height: 42px;
-    border-radius: 11px;
+    border-radius: 16px;
     font-size: 1.3rem;
   }
 }
@@ -393,7 +393,7 @@
 .nota {
   margin: 0.4rem 0;
   font-size: 0.9rem;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .nota strong {
