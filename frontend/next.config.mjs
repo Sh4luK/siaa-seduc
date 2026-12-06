@@ -5,7 +5,7 @@ const nextConfig = {
   //   root: __dirname,
   // },
   reactCompiler: true,
-  allowedDevOrigins: ['172.0.0.1'],
+  allowedDevOrigins: ['127.0.0.1', 'localhost', '172.0.0.1'],
 };
 
 
