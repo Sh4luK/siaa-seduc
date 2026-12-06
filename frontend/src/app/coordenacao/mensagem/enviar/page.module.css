@@ -5,19 +5,19 @@
   align-items: center;
   justify-content: center;
   gap: 1rem;
-  background: #f5f7fa;
-  color: #5b6b85;
+  background: #f9fafb;
+  color: #5d6f6a;
   font-family: "IBM Plex Sans", Inter, "Segoe UI", sans-serif;
 }
 
 .page {
   min-height: 100vh;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: "IBM Plex Sans", Inter, "Segoe UI", sans-serif;
 }
 
 .topBar {
-  background: #0a2f5c;
+  background: #14532d;
   color: #fff;
   font-size: 0.8rem;
   padding: 0.5rem 1.5rem;
@@ -34,26 +34,26 @@
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-decoration: none;
   font-size: 0.85rem;
   margin-bottom: 1rem;
 }
 
 .voltar:hover {
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .title {
   font-size: 1.5rem;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 1.25rem;
 }
 
 .card {
-  background: #fff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 1.75rem;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
   display: flex;
@@ -70,17 +70,17 @@
 .label {
   font-size: 0.85rem;
   font-weight: 500;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .select,
 .textarea {
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.65rem 0.8rem;
   font-size: 0.9rem;
   font-family: inherit;
-  color: #1a2942;
+  color: #172e2b;
   background: #fff;
   resize: vertical;
 }
@@ -88,24 +88,24 @@
 .select:focus,
 .textarea:focus {
   outline: none;
-  border-color: #0b4f9e;
+  border-color: #15803d;
 }
 
 .erro {
   background: #fef2f2;
   border: 1px solid #fecaca;
   color: #b91c1c;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.7rem 0.9rem;
   font-size: 0.85rem;
 }
 
 .enviarBtn {
   align-self: flex-start;
-  background: #0b4f9e;
+  background: #15803d;
   color: #fff;
   border: none;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.7rem 1.4rem;
   font-size: 0.9rem;
   font-weight: 500;
@@ -114,7 +114,7 @@
 }
 
 .enviarBtn:hover:not(:disabled) {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .enviarBtn:disabled {
@@ -131,24 +131,24 @@
 .buscaIcone {
   position: absolute;
   left: 0.75rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   pointer-events: none;
 }
 
 .buscaInput {
   width: 100%;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.65rem 2.2rem 0.65rem 2.3rem;
   font-size: 0.9rem;
   font-family: inherit;
-  color: #1a2942;
+  color: #172e2b;
   background: #fff;
 }
 
 .buscaInput:focus {
   outline: none;
-  border-color: #0b4f9e;
+  border-color: #15803d;
 }
 
 .limparBtn {
@@ -156,7 +156,7 @@
   right: 0.65rem;
   background: none;
   border: none;
-  color: #5b6b85;
+  color: #5d6f6a;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -171,7 +171,7 @@
 .dropdown {
   margin-top: 0.5rem;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   max-height: 200px;
   overflow-y: auto;
   background: #f9fafb;
@@ -186,7 +186,7 @@
   border-bottom: 1px solid #e2e8f0;
   padding: 0.6rem 0.85rem;
   font-size: 0.88rem;
-  color: #1a2942;
+  color: #172e2b;
   cursor: pointer;
 }
 
@@ -195,12 +195,12 @@
 }
 
 .dropdownItem:hover {
-  background: #eaf1fb;
-  color: #0b4f9e;
+  background: #e8f5ec;
+  color: #15803d;
 }
 
 .dropdownVazio {
   padding: 0.7rem 0.85rem;
   font-size: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
 }
