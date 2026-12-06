@@ -5,6 +5,7 @@ import { useRouter, useParams } from "next/navigation";
 import Link from "next/link";
 import layoutStyles from "../../../page.module.css";
 import styles from "../../professor/enviar/page.module.css";
+import ResponsavelShell from "../../../components/ResponsavelShell";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
@@ -58,10 +59,8 @@ export default function EnviarMensagemCoordenadorPage() {
   }
 
   return (
-    <div className={layoutStyles.page}>
-      <div className={layoutStyles.topBar}>Governo do Estado do Piauí — Secretaria de Estado da Educação</div>
-      <div className={layoutStyles.wrapper}>
-        <Link href={`/responsavel/${alunoId}/mensagem`} className={layoutStyles.voltarLink}>← Mensagens</Link>
+    <ResponsavelShell>
+
 
         <h1 className={layoutStyles.title}>Nova mensagem — Organização</h1>
 
@@ -77,7 +76,6 @@ export default function EnviarMensagemCoordenadorPage() {
             {enviando ? "Enviando..." : "Enviar mensagem"}
           </button>
         </form>
-      </div>
-    </div>
+      </ResponsavelShell>
   );
 }
