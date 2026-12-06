@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import layoutStyles from "../../page.module.css";
+import ProfessorShell from "../../components/ProfessorShell";
 import styles from "./page.module.css";
 
 const API_BASE = "/backend-api";
@@ -142,8 +143,7 @@ export default function NovoEventoPage() {
   }
 
   return (
-    <div className={`${styles.page} ${styles.pageCentered}`}>
-      <div className={layoutStyles.content}>
+    <ProfessorShell titulo="Novo evento">
         <main className={layoutStyles.main}>
           <div className={styles.wrapper}>
             <div className={styles.headerRow}>
@@ -240,7 +240,6 @@ export default function NovoEventoPage() {
             </form>
           </div>
         </main>
-      </div>
-    </div>
+    </ProfessorShell>
   );
 }
