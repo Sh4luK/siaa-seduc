@@ -58,6 +58,7 @@ from .models import EstudoProgramado
 from django.core.files.storage import default_storage
 from .models import Avaliacao, Questao, Alternativa, AvaliacaoCorrecao
 from .models import MensagemChat
+from .models import MensagemChatAluno
 from .models import Conversa
 from .models import VinculoResponsavel
 from .models import Responsavel
@@ -9142,3 +9143,83 @@ def admin_modulo_item(request, slug, pk):
         return JsonResponse({"detail": "JSON inválido."}, status=400)
     except Exception as e:
         return JsonResponse({"detail": str(e)}, status=400)
+
+
+# ---------------------------------------------------------------------------
+# Chat entre turmas (somente alunos)
+# ---------------------------------------------------------------------------
+
+def _serializar_mensagem_chat(msg):
+    return {
+        "id": msg.id,
+        "texto": msg.texto,
+        "canal": msg.canal,
+        "criado_em": msg.criado_em.isoformat(),
+        "aluno": {
+            "id": msg.aluno_id,
+            "nome_completo": msg.aluno.nome_completo,
+            "turma": msg.aluno.turma,
+        },
+    }
+
+
+@csrf_exempt
+@_exigir_sessao("ALUNO")
+@require_http_methods(["GET"])
+def chat_mensagens(request):
+    """Retorna mensagens do chat. `after_id` traz só as mais novas (polling).
+    canal=GERAL (padrão) ou canal=TURMA (só a turma do aluno logado)."""
+    try:
+        after_id = int(request.GET.get("after_id") or 0)
+    except ValueError:
+        after_id = 0
+    canal = request.GET.get("canal") or "GERAL"
+    limite = 100
+
+    qs = MensagemChatAluno.objects.select_related("aluno").order_by("criado_em", "id")
+    if canal == "TURMA":
+        turma_aluno = (request.usuario_sessao.turma or "").strip()
+        if not turma_aluno:
+            return JsonResponse({"return": True, "mensagens": []})
+        qs = qs.filter(canal="TURMA", turma=turma_aluno)
+    else:
+        qs = qs.filter(canal="GERAL")
+
+    if after_id:
+        qs = qs.filter(id__gt=after_id)
+    else:
+        # primeira carga: últimas `limite` mensagens
+        total = qs.count()
+        if total > limite:
+            primeiro_id = qs.values_list("id", flat=True)[total - limite]
+            qs = qs.filter(id__gte=primeiro_id)
+
+    mensagens = [_serializar_mensagem_chat(m) for m in qs[:limite]]
+    return JsonResponse({"return": True, "mensagens": mensagens})
+
+
+@csrf_exempt
+@_exigir_sessao("ALUNO")
+@require_http_methods(["POST"])
+def chat_enviar(request):
+    body = json.loads(request.body or "{}")
+    texto = (body.get("texto") or "").strip()
+    canal = (body.get("canal") or "GERAL").upper()
+    if canal not in ("GERAL", "TURMA"):
+        canal = "GERAL"
+    if not texto:
+        return JsonResponse({"return": False, "detail": "Mensagem vazia."}, status=400)
+    if len(texto) > 1000:
+        return JsonResponse({"return": False, "detail": "Mensagem muito longa (máx. 1000 caracteres)."}, status=400)
+
+    aluno = request.usuario_sessao
+    turma = None
+    if canal == "TURMA":
+        turma = (aluno.turma or "").strip() or None
+        if not turma:
+            return JsonResponse({"return": False, "detail": "Você não possui turma cadastrada."}, status=400)
+
+    msg = MensagemChatAluno.objects.create(
+        aluno=aluno, texto=texto, canal=canal, turma=turma
+    )
+    return JsonResponse({"return": True, "mensagem": _serializar_mensagem_chat(msg)}, status=201)
