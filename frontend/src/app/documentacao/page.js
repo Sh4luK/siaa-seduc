@@ -24,6 +24,7 @@ const SECOES = [
   { arquivo: "15-deploy.md", titulo: "15. Deploy e Infraestrutura" },
   { arquivo: "16-limitacoes.md", titulo: "16. Limitações Conhecidas" },
   { arquivo: "17-glossario.md", titulo: "17. Glossário" },
+  { arquivo: "18-tutorial-uso.md", titulo: "18. Tutorial de Uso" },
 ];
 
 export default function DocumentacaoPage() {
