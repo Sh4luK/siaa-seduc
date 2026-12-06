@@ -5,6 +5,7 @@ import { useRouter, useParams } from "next/navigation";
 import Link from "next/link";
 import layoutStyles from "../page.module.css";
 import styles from "./page.module.css";
+import ResponsavelShell from "../components/ResponsavelShell";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 const MESES = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
@@ -12,26 +13,6 @@ const MESES = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Ag
 function diasNoMes(ano, mes) { return new Date(ano, mes, 0).getDate(); }
 function diaSemanaDoPrimeiro(ano, mes) { return new Date(ano, mes - 1, 1).getDay(); }
 
-function TabsResponsavel({ alunoId, ativa }) {
-  const abas = [
-    { key: "painel", label: "Painel", href: `/responsavel/${alunoId}` },
-    { key: "boletim", label: "Boletim", href: `/responsavel/${alunoId}/boletim` },
-    { key: "frequencia", label: "Frequência", href: `/responsavel/${alunoId}/frequencia` },
-    { key: "horario", label: "Horário", href: `/responsavel/${alunoId}/horario` },
-    { key: "mensagem", label: "Mensagens", href: `/responsavel/${alunoId}/mensagem` },
-    { key: "comunicados", label: "Comunicados", href: `/responsavel/${alunoId}/comunicados` },
-    { key: "advertencias", label: "Advertências", href: `/responsavel/${alunoId}/advertencias` },
-    { key: "avaliacoes", label: "Avaliações", href: `/responsavel/${alunoId}/avaliacoes` },
-    { key: "calendario", label: "Calendário", href: `/responsavel/${alunoId}/calendario` },
-  ];
-  return (
-    <div className={layoutStyles.tabsRow}>
-      {abas.map((aba) => (
-        <Link key={aba.key} href={aba.href} className={ativa === aba.key ? layoutStyles.tabLinkActive : layoutStyles.tabLink}>{aba.label}</Link>
-      ))}
-    </div>
-  );
-}
 
 export default function FrequenciaAlunoResponsavelPage() {
   const router = useRouter();
@@ -98,11 +79,8 @@ export default function FrequenciaAlunoResponsavelPage() {
   const diaInfoSelecionado = diaSelecionado ? mapaDias[diaSelecionado] : null;
 
   return (
-    <div className={layoutStyles.page}>
-      <div className={layoutStyles.topBar}>Governo do Estado do Piauí — Secretaria de Estado da Educação</div>
-      <div className={layoutStyles.wrapper}>
-        <Link href="/responsavel" className={layoutStyles.voltarLink}>← Painel</Link>
-        <TabsResponsavel alunoId={alunoId} ativa="frequencia" />
+    <ResponsavelShell>
+
 
         <h1 className={layoutStyles.title}>Frequência</h1>
         <p className={layoutStyles.subtitle}>{dados?.aluno?.nome_completo}</p>
@@ -179,7 +157,6 @@ export default function FrequenciaAlunoResponsavelPage() {
             )}
           </>
         )}
-      </div>
-    </div>
+      </ResponsavelShell>
   );
 }
