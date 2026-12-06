@@ -210,6 +210,8 @@ urlpatterns = [
     path("api/blog/posts/<int:post_id>/curtidas", app.views.curtidas_post),
     path('api/blog/perfil/<str:nome_usuario>', app.views.get_perfil_blog),
     path('api/blog/perfil/<str:nome_usuario>/editar', app.views.editar_perfil_blog),
+    path("api/chat/mensagens", app.views.chat_mensagens, name="chat_mensagens"),
+    path("api/chat/enviar", app.views.chat_enviar, name="chat_enviar"),
 
 
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
