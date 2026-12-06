@@ -3,6 +3,8 @@ import Link from "next/link";
 import logo from "../assets/CalistoLogoLogo.png";
 import styles from "./page.module.css";
 
+export const metadata = { title: { absolute: "SIAA SEDUC | Portal de Acesso" } };
+
 const ACCESS_POINTS = [
   {
     href: "/aluno",
