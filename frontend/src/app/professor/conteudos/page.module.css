@@ -32,7 +32,7 @@
   background: #fef2f2;
   border: 1px solid #fecaca;
   padding: 0.85rem 1.1rem;
-  border-radius: 10px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
@@ -57,7 +57,7 @@
   gap: 0.6rem;
   background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 0.6rem 1rem;
   color: #9ca3af;
   flex: 1;
@@ -80,7 +80,7 @@
 .filtroSelect {
   padding: 0.6rem 0.85rem;
   border: 1px solid #e5e7eb;
-  border-radius: 12px;
+  border-radius: 16px;
   font-size: 0.85rem;
   font-weight: 600;
   color: #374151;
@@ -99,7 +99,7 @@
   color: #6b7280;
   padding: 1.5rem;
   background: #f9fafb;
-  border-radius: 12px;
+  border-radius: 16px;
   text-align: center;
 }
 
@@ -116,9 +116,9 @@
   display: flex;
   align-items: flex-start;
   gap: 1rem;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e5e7eb;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 0.9rem 1.1rem;
 }
 
@@ -130,7 +130,7 @@
   min-width: 48px;
   background: #dcfce7;
   color: #15803d;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 0.4rem;
   font-size: 1.05rem;
   font-weight: 700;
@@ -174,10 +174,10 @@
   gap: 0.4rem;
   font-size: 0.78rem;
   font-weight: 600;
-  color: #1e40af;
+  color: #166534;
   background: #eef2ff;
   border: 1px solid #c7d2fe;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.4rem 0.75rem;
   text-decoration: none;
   transition: background 0.15s ease, border-color 0.15s ease;
@@ -195,7 +195,7 @@
   justify-content: center;
   width: 28px;
   height: 28px;
-  border-radius: 8px;
+  border-radius: 16px;
   border: none;
   background: transparent;
   color: #9ca3af;
