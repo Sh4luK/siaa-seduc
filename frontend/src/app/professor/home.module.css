@@ -3,7 +3,7 @@
   display: flex;
   align-items: center;
   gap: 1rem;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e5e7eb;
   border-radius: 16px;
   padding: 1.25rem 1.5rem;
@@ -17,7 +17,7 @@
   justify-content: center;
   width: 52px;
   height: 52px;
-  border-radius: 14px;
+  border-radius: 16px;
   background: linear-gradient(135deg, #2563eb, #1d4ed8);
   color: #ffffff;
   font-weight: 700;
@@ -55,7 +55,7 @@
   color: #6b7280;
   padding: 1.5rem;
   background: #f9fafb;
-  border-radius: 12px;
+  border-radius: 16px;
   text-align: center;
 }
 
@@ -74,7 +74,7 @@
 .chip {
   font-size: 0.75rem;
   font-weight: 600;
-  color: #1e40af;
+  color: #166534;
   background: #eef2ff;
   border-radius: 999px;
   padding: 0.35rem 0.85rem;
@@ -116,7 +116,7 @@
 .turmaCard {
   display: flex;
   flex-direction: column;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e5e7eb;
   border-radius: 16px;
   padding: 1.1rem 1.25rem;
@@ -147,7 +147,7 @@
   justify-content: center;
   width: 42px;
   height: 42px;
-  border-radius: 12px;
+  border-radius: 16px;
   background: linear-gradient(135deg, #2563eb, #1d4ed8);
   color: #ffffff;
   font-weight: 700;
