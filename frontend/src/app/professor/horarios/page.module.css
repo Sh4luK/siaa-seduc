@@ -4,7 +4,7 @@
   background: #fef2f2;
   border: 1px solid #fecaca;
   padding: 0.85rem 1.1rem;
-  border-radius: 10px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
@@ -19,7 +19,7 @@
   color: #6b7280;
   padding: 1.5rem;
   background: #f9fafb;
-  border-radius: 12px;
+  border-radius: 16px;
   text-align: center;
 }
 
@@ -67,9 +67,9 @@
   display: flex;
   flex-direction: column;
   gap: 0.15rem;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e5e7eb;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 0.7rem 0.85rem;
 }
 
