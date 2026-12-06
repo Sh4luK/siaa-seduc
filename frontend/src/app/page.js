@@ -89,6 +89,7 @@ const TUTORIAL = [
       { href: "/aluno/horarios", texto: "Horários: grade de aulas da turma" },
       { href: "/aluno/conteudos", texto: "Conteúdos: materiais publicados" },
       { href: "/aluno/cronograma", texto: "Cronograma: eventos e prazos" },
+      { href: "/chat", texto: "Chat: converse com alunos de outras turmas" },
     ],
   },
   {
