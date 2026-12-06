@@ -3,7 +3,8 @@
 import { Fragment, useEffect, useState, useCallback, useRef } from "react";
 import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
-import layoutStyles from "../../../page.module.css";
+import layoutStyles from "../../page.module.css";
+import ProfessorShell from "../../components/ProfessorShell";
 import styles from "./notasTurma.module.css";
 
 const API_BASE = "/backend-api";
@@ -274,8 +275,7 @@ export default function NotasTurmaPage() {
   const totalAbaixo = alunos.length - totalAprovados;
 
   return (
-    <div className={layoutStyles.page}>
-      <div className={layoutStyles.content}>
+    <ProfessorShell titulo="Lançar notas">
         <main className={layoutStyles.main}>
           <div className={styles.wrapper}>
             <Link href={`/professor/turmas/${turmaId}`} className={styles.voltarLink}>
@@ -516,7 +516,6 @@ export default function NotasTurmaPage() {
             )}
           </div>
         </main>
-      </div >
-    </div >
+    </ProfessorShell>
   );
 }
