@@ -13,8 +13,9 @@ const NAV_ITEMS = [
   {
     href: "/coordenacao",
     label: "Início",
+    exato: true,
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M5 12l-2 0l9 -9l9 9l-2 0" />
         <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
         <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
@@ -25,7 +26,7 @@ const NAV_ITEMS = [
     href: "/coordenacao/professores",
     label: "Professores",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M3 21v-13l9 -4l9 4v13" />
         <path d="M13 13h4v8h-10v-6h6" />
         <path d="M13 21v-9a1 1 0 0 0 -1 -1h-2a1 1 0 0 0 -1 1v3" />
@@ -36,7 +37,7 @@ const NAV_ITEMS = [
     href: "/coordenacao/alunos",
     label: "Alunos",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M22 9l-10 -4l-10 4l10 4l10 -4v6" />
         <path d="M6 10.6v5.4a6 3 0 0 0 12 0v-5.4" />
       </svg>
@@ -46,7 +47,7 @@ const NAV_ITEMS = [
     href: "/coordenacao/calendario",
     label: "Calendário",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z" />
         <path d="M16 3v4" />
         <path d="M8 3v4" />
@@ -60,7 +61,7 @@ const NAV_ITEMS = [
     href: "/coordenacao/horarios",
     label: "Horários",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M12 7v5l3 3" />
         <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
       </svg>
@@ -70,7 +71,7 @@ const NAV_ITEMS = [
     href: "/coordenacao/advertencias",
     label: "Advertências",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M12 9v4" />
         <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z" />
         <path d="M12 16h.01" />
@@ -81,7 +82,7 @@ const NAV_ITEMS = [
     href: "/coordenacao/avaliacoes",
     label: "Avaliações",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M9 12h6" />
         <path d="M9 16h6" />
         <path d="M14 3v4a1 1 0 0 0 1 1h4" />
@@ -93,7 +94,7 @@ const NAV_ITEMS = [
     href: "/coordenacao/comunicados",
     label: "Comunicados",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" />
         <path d="M3 7l9 6l9 -6" />
       </svg>
@@ -103,7 +104,7 @@ const NAV_ITEMS = [
     href: "/coordenacao/mensagem",
     label: "Mensagens",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M8 9h8" />
         <path d="M8 13h6" />
         <path d="M18 4a3 3 0 0 1 3 3v8a3 3 0 0 1 -3 3h-5l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12z" />
@@ -114,7 +115,7 @@ const NAV_ITEMS = [
     href: "/coordenacao/notas",
     label: "Notas",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M9 12h6" /><path d="M9 16h6" />
         <path d="M14 3v4a1 1 0 0 0 1 1h4" />
         <path d="M5 3h9l5 5v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2z" />
@@ -125,7 +126,7 @@ const NAV_ITEMS = [
     href: "/coordenacao/frequencias",
     label: "Frequências",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M9 11l3 3l8 -8" />
         <path d="M20 12v6a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h9" />
       </svg>
@@ -135,7 +136,7 @@ const NAV_ITEMS = [
     href: "/coordenacao/disciplinas",
     label: "Disciplinas",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
         <path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
         <path d="M3 6l0 13" /><path d="M12 6l0 13" /><path d="M21 6l0 13" />
@@ -146,7 +147,7 @@ const NAV_ITEMS = [
     href: "/coordenacao/solicitacoes",
     label: "Solicitações",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M9 6l6 6l-6 6" />
         <circle cx="12" cy="12" r="9" />
       </svg>
@@ -156,7 +157,7 @@ const NAV_ITEMS = [
     href: "/corrigir/turmas",
     label: "Turmas",
     icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M9 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
         <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
         <path d="M16 3.13a4 4 0 0 1 0 7.75" />
@@ -165,6 +166,32 @@ const NAV_ITEMS = [
     ),
   },
 ];
+
+const TITULOS = [
+  ["/coordenacao/professores", "Professores"],
+  ["/coordenacao/alunos", "Alunos"],
+  ["/coordenacao/calendario", "Calendário"],
+  ["/coordenacao/horarios", "Horários"],
+  ["/coordenacao/advertencias", "Advertências"],
+  ["/coordenacao/avaliacoes", "Avaliações"],
+  ["/coordenacao/comunicados", "Comunicados"],
+  ["/coordenacao/mensagem", "Mensagens"],
+  ["/coordenacao/notas", "Notas"],
+  ["/coordenacao/frequencias", "Frequências"],
+  ["/coordenacao/disciplinas", "Disciplinas"],
+  ["/coordenacao/solicitacoes", "Solicitações"],
+  ["/corrigir", "Turmas"],
+];
+
+function iniciaisDe(nome) {
+  if (!nome) return "C";
+  return nome
+    .trim()
+    .split(/\s+/)
+    .slice(0, 2)
+    .map((p) => p[0]?.toUpperCase() ?? "")
+    .join("");
+}
 
 export default function CoordenacaoShell({ children }) {
   const pathname = usePathname();
@@ -178,19 +205,50 @@ export default function CoordenacaoShell({ children }) {
       .catch(() => {});
   }, []);
 
-  function isActive(href) {
-    if (href === "/coordenacao") return pathname === "/coordenacao";
-    if (href === "/corrigir/turmas") return pathname.startsWith("/corrigir/turmas");
-    return pathname === href || pathname.startsWith(href + "/");
+  function isActive(item) {
+    if (item.exato) return pathname === item.href;
+    if (item.href === "/corrigir/turmas") return pathname.startsWith("/corrigir/turmas");
+    return pathname === item.href || pathname.startsWith(item.href + "/");
   }
+
+  const titulo = TITULOS.find(([prefixo]) => pathname.startsWith(prefixo))?.[1] ?? "Painel da Organização";
 
   return (
     <div className={styles.page}>
+      <header className={styles.header}>
+        <button
+          className={styles.menuButton}
+          aria-label="Abrir menu"
+          onClick={() => setMenuOpen(true)}
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+            <line x1="4" y1="6" x2="20" y2="6" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="18" x2="20" y2="18" />
+          </svg>
+        </button>
+
+        <Link href="/coordenacao" className={styles.headerBrand}>
+          <Image src={logo} alt="Logo do SIAA" className={styles.headerLogo} priority />
+          <span className={styles.headerBrandText}>SIAA</span>
+        </Link>
+
+        <span className={styles.headerTitle}>{titulo}</span>
+
+        <div className={styles.headerUser}>
+          <span className={styles.headerUserName}>{coordenador?.nome_completo || "Coordenador"}</span>
+          <span className={styles.headerUserClass}>{coordenador?.escola || "Coordenação"}</span>
+        </div>
+      </header>
+
       <div className={styles.shell}>
         <aside className={`${styles.sidebar} ${menuOpen ? styles.sidebarOpen : ""}`}>
-          <div className={styles.sidebarHeader}>
-            <Image src={logo} alt="Logo do SIAA" className={styles.sidebarLogo} priority />
-            <span className={styles.sidebarBrand}>SIAA</span>
+          <div className={styles.sidebarProfile}>
+            <span className={styles.avatar}>{iniciaisDe(coordenador?.nome_completo)}</span>
+            <div className={styles.sidebarProfileInfo}>
+              <span className={styles.studentName}>{coordenador?.nome_completo || "Coordenador"}</span>
+              <span className={styles.studentClass}>{coordenador?.escola || "Coordenação"}</span>
+            </div>
           </div>
 
           <nav className={styles.nav}>
@@ -198,38 +256,21 @@ export default function CoordenacaoShell({ children }) {
               <Link
                 key={item.href}
                 href={item.href}
-                className={isActive(item.href) ? styles.navLinkActive : styles.navLink}
+                className={isActive(item) ? styles.navLinkActive : styles.navLink}
                 onClick={() => setMenuOpen(false)}
               >
-                {item.icon}
+                <span className={styles.navIcon}>{item.icon}</span>
                 {item.label}
               </Link>
             ))}
           </nav>
-
-          <div className={styles.sidebarFooter}>
-            <span className={styles.coordName}>{coordenador?.nome_completo || "Coordenador"}</span>
-            <span className={styles.coordEscola}>{coordenador?.escola || ""}</span>
-          </div>
         </aside>
 
         {menuOpen && (
           <button className={styles.overlay} aria-label="Fechar menu" onClick={() => setMenuOpen(false)} />
         )}
 
-        <div className={styles.content}>
-          <header className={styles.topbar}>
-            <button className={styles.menuButton} aria-label="Abrir menu" onClick={() => setMenuOpen(true)}>
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                <line x1="4" y1="6" x2="20" y2="6" />
-                <line x1="4" y1="12" x2="20" y2="12" />
-                <line x1="4" y1="18" x2="20" y2="18" />
-              </svg>
-            </button>
-            <span className={styles.topbarTitle}>Painel da Organização</span>
-          </header>
-          {children}
-        </div>
+        <div className={styles.content}>{children}</div>
       </div>
     </div>
   );
