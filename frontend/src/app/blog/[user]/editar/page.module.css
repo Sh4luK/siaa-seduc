@@ -1,8 +1,8 @@
 .page {
   min-height: 100vh;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .pageLoading {
@@ -10,8 +10,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f5f7fa;
-  color: #5b6b85;
+  background: #f9fafb;
+  color: #5d6f6a;
 }
 
 .wrapper {
@@ -30,17 +30,17 @@
 .title {
   font-size: 1.4rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
 .voltarBotao {
   font-size: 0.82rem;
   font-weight: 600;
-  color: #5b6b85;
+  color: #5d6f6a;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 14px;
   padding: 0.5rem 1rem;
   cursor: pointer;
 }
@@ -55,7 +55,7 @@
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   padding: 0.85rem 1.1rem;
-  border-radius: 10px;
+  border-radius: 14px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
@@ -65,7 +65,7 @@
   background: rgba(21, 128, 61, 0.06);
   border: 1px solid rgba(21, 128, 61, 0.25);
   padding: 0.7rem 1rem;
-  border-radius: 10px;
+  border-radius: 14px;
   margin-bottom: 1.25rem;
   font-size: 0.88rem;
 }
@@ -76,7 +76,7 @@
   gap: 1.1rem;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 14px;
   padding: 1.5rem;
 }
 
@@ -99,15 +99,15 @@
 .label {
   font-size: 0.82rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .input, .select, .textarea {
   padding: 0.6rem 0.75rem;
   border: 1.5px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 14px;
   font-size: 0.88rem;
-  color: #1a2942;
+  color: #172e2b;
   background: #fff;
   font-family: inherit;
 }
@@ -118,8 +118,8 @@
 
 .input:focus, .select:focus, .textarea:focus {
   outline: none;
-  border-color: #0b4f9e;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 .usernameInputWrapper {
@@ -128,7 +128,7 @@
   gap: 0.3rem;
   padding: 0 0.75rem;
   border: 1.5px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 14px;
 }
 
 .usernameInputWrapper span {
@@ -162,14 +162,14 @@
   text-align: center;
   padding: 1.25rem;
   border: 1.5px dashed #cbd5e1;
-  border-radius: 10px;
-  color: #5b6b85;
+  border-radius: 14px;
+  color: #5d6f6a;
   font-size: 0.85rem;
   cursor: pointer;
 }
 
 .dropzone:hover {
-  border-color: #0b4f9e;
+  border-color: #15803d;
   background: #f8fafc;
 }
 
@@ -182,7 +182,7 @@
 .previewFoto {
   width: 72px;
   height: 72px;
-  border-radius: 12px;
+  border-radius: 14px;
   object-fit: cover;
   border: 1px solid #e2e8f0;
 }
@@ -199,17 +199,17 @@
 .botaoSalvar {
   margin-top: 0.4rem;
   padding: 0.75rem;
-  background: #0b4f9e;
+  background: #15803d;
   color: #fff;
   border: none;
-  border-radius: 8px;
+  border-radius: 14px;
   font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
 }
 
 .botaoSalvar:hover {
-  background: #0a2f5c;
+  background: #112926;
 }
 
 .botaoSalvar:disabled {
