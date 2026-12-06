@@ -3,7 +3,10 @@ import LogoutButton from "../components/LogoutButton";
 import Footer from "../components/Footer";
 
 export const metadata = {
-  title: "Sistema Integrado de Acompanhamento Acadêmico (FAPEPI/SEDUC)"
+  title: {
+    default: "SIAA SEDUC",
+    template: "SIAA SEDUC | %s",
+  },
 } 
 
 export default function RootLayout({ children }) {
