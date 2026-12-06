@@ -9,7 +9,7 @@
   align-items: center;
   gap: 0.4rem;
   margin-bottom: 1.25rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.85rem;
   font-weight: 600;
   text-decoration: none;
@@ -24,19 +24,19 @@
   margin-bottom: 1rem;
   padding: clamp(1rem, 3vw, 1.5rem);
   border: 1px solid #e2e8f0;
-  border-radius: 14px;
-  background: #ffffff;
+  border-radius: 16px;
+  background: #e6f4ea;
   box-shadow: 0 4px 14px rgba(16, 24, 40, 0.04);
 }
 
 .cabecalho {
-  background: linear-gradient(120deg, #eff6ff, #ffffff);
+  background: linear-gradient(120deg, #f0fdf4, #ffffff);
 }
 
 .sobretitulo {
   display: block;
   margin-bottom: 0.3rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -45,7 +45,7 @@
 
 .titulo {
   margin: 0;
-  color: #1a2942;
+  color: #172e2b;
   font-size: clamp(1.4rem, 4vw, 1.9rem);
   line-height: 1.25;
   overflow-wrap: anywhere;
@@ -70,7 +70,7 @@
   align-items: center;
   gap: 0.75rem;
   margin-bottom: 1rem;
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .secaoTitulo > i {
@@ -97,7 +97,7 @@
   place-items: center;
   overflow: auto;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   background: #f1f5f9;
 }
 
@@ -142,7 +142,7 @@
   align-items: center;
   gap: 0.4rem;
   margin-top: 0.75rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.83rem;
   font-weight: 700;
   text-decoration: none;
@@ -181,9 +181,9 @@
   box-sizing: border-box;
   padding: 0.7rem 0.8rem;
   border: 1px solid #cbd5e1;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #f8fafc;
-  color: #1a2942;
+  color: #172e2b;
   font: inherit;
   font-size: 0.87rem;
   line-height: 1.5;
@@ -194,9 +194,9 @@
 .formulario textarea:focus,
 .respostaLivre textarea:focus {
   outline: none;
-  border-color: #0b4f9e;
+  border-color: #15803d;
   background: #ffffff;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 .formulario input[type="file"] {
@@ -207,9 +207,9 @@
   margin-right: 0.7rem;
   padding: 0.5rem 0.7rem;
   border: 0;
-  border-radius: 7px;
+  border-radius: 16px;
   background: #e8eff8;
-  color: #0b4f9e;
+  color: #15803d;
   font: inherit;
   font-size: 0.8rem;
   font-weight: 600;
@@ -229,9 +229,9 @@
 .botaoVerTodas {
   padding: 0.4rem 0.7rem;
   border: 1px solid #cbd5e1;
-  border-radius: 6px;
+  border-radius: 16px;
   background: #ffffff;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.75rem;
   font-weight: 600;
   cursor: pointer;
@@ -251,7 +251,7 @@
 .questoesOcultas {
   margin: 1rem 0;
   padding: 1rem;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #f8fafc;
   color: #64748b;
   font-size: 0.85rem;
@@ -269,7 +269,7 @@
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: #0b4f9e;
+  background: #15803d;
   transition: width 0.2s ease;
 }
 
@@ -279,7 +279,7 @@
   min-height: 220px;
   padding: 0.85rem;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   background: #f8fafc;
 }
 
@@ -307,7 +307,7 @@
 .alternativa input {
   width: auto;
   margin-top: 0.2rem;
-  accent-color: #0b4f9e;
+  accent-color: #15803d;
 }
 
 .navegacaoQuestoes {
@@ -331,10 +331,10 @@
   justify-content: center;
   gap: 0.4rem;
   padding: 0.6rem 0.85rem;
-  border: 1px solid #bfdbfe;
-  border-radius: 8px;
-  background: #eff6ff;
-  color: #1e40af;
+  border: 1px solid #bbf7d0;
+  border-radius: 16px;
+  background: #f0fdf4;
+  color: #166534;
   font-size: 0.8rem;
   font-weight: 700;
   cursor: pointer;
@@ -353,8 +353,8 @@
 }
 
 .botaoProximo {
-  border-color: #0b4f9e;
-  background: #0b4f9e;
+  border-color: #15803d;
+  background: #15803d;
   color: #ffffff;
 }
 
@@ -391,21 +391,21 @@
   gap: 0.7rem;
   padding: 0.85rem;
   border: 1px solid #cbd5e1;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #f8fafc;
   color: #1e293b;
   cursor: pointer;
 }
 
 .opcaoResposta:has(input:checked) {
-  border-color: #0b4f9e;
-  background: #eff6ff;
+  border-color: #15803d;
+  background: #f0fdf4;
 }
 
 .opcaoResposta input {
   width: auto;
   margin-top: 0.2rem;
-  accent-color: #0b4f9e;
+  accent-color: #15803d;
 }
 
 .opcaoResposta span {
@@ -445,9 +445,9 @@
   display: grid;
   gap: 0.45rem;
   padding: 0.9rem;
-  border: 1px solid #dbeafe;
-  border-radius: 10px;
-  background: #f8fbff;
+  border: 1px solid #dcfce7;
+  border-radius: 16px;
+  background: #f7fef9;
 }
 
 .respostaLivre textarea[readonly] {
@@ -462,10 +462,10 @@
   justify-self: start;
   gap: 0.4rem;
   padding: 0.6rem 0.85rem;
-  border: 1px solid #bfdbfe;
-  border-radius: 8px;
-  background: #eff6ff;
-  color: #1e40af;
+  border: 1px solid #bbf7d0;
+  border-radius: 16px;
+  background: #f0fdf4;
+  color: #166534;
   font-size: 0.8rem;
   font-weight: 700;
   cursor: pointer;
@@ -473,8 +473,8 @@
 
 .botaoConfirmar,
 .botaoEnviar {
-  border-color: #0b4f9e;
-  background: #0b4f9e;
+  border-color: #15803d;
+  background: #15803d;
   color: #ffffff;
 }
 
@@ -511,7 +511,7 @@
   padding: 0.35rem 0.55rem;
   border: 0;
   background: transparent;
-  color: #1e40af;
+  color: #166534;
   font: inherit;
   font-size: 0.78rem;
   font-weight: 700;
@@ -522,7 +522,7 @@
 .respostaRecebida {
   margin-top: 0.8rem;
   padding: 0.8rem;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #f8fafc;
   color: #334155;
   font-size: 0.85rem;
@@ -542,7 +542,7 @@
   margin: 0 0 0.9rem;
   padding: 0.8rem 0.9rem;
   border: 1px solid #fde68a;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #fffbeb;
   color: #854d0e;
   font-size: 0.82rem;
@@ -619,7 +619,7 @@
 .parecerProfessor {
   margin: 1rem 0;
   padding: 0.85rem;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #f8fafc;
 }
 
@@ -649,7 +649,7 @@
   display: block;
   margin-top: 0.3rem;
   padding: 0.5rem 0.6rem;
-  border-radius: 6px;
+  border-radius: 16px;
   background: #f1f5f9;
   color: #475569;
   font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
@@ -663,7 +663,7 @@
   margin-top: 0.75rem;
   padding: 0.6rem 0.85rem;
   border: 1px solid #bbf7d0;
-  border-radius: 8px;
+  border-radius: 16px;
   background: #f0fdf4;
   color: #15803d;
   font-size: 0.8rem;
