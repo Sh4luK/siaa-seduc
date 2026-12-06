@@ -7,6 +7,7 @@ import Image from "next/image";
 import MarkdownContent from "@/app/components/MarkdownContent";
 import logo from "../../../../assets/logo.png";
 import layoutStyles from "../../page.module.css";
+import ProfessorShell from "../../components/ProfessorShell";
 import styles from "./page.module.css";
 
 const API_BASE = "/backend-api";
@@ -140,8 +141,7 @@ export default function EnviosAtividadePage() {
   const corrigidos = envios.filter((e) => e.visto_emitido_em).length;
 
   return (
-    <div className={layoutStyles.page}>
-      <div className={layoutStyles.content}>
+    <ProfessorShell titulo="Envios da atividade">
         <main className={layoutStyles.main}>
           <div className={styles.wrapper}>
             <div className={styles.headerRow}>
@@ -323,7 +323,6 @@ export default function EnviosAtividadePage() {
             )}
           </div>
         </main>
-      </div>
-    </div>
+    </ProfessorShell>
   );
 }
