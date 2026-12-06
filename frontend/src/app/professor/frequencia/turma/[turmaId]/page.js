@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useParams, useRouter, useSearchParams } from "next/navigation";
 import layoutStyles from "../../../page.module.css";
+import ProfessorShell from "../../../components/ProfessorShell";
 import styles from "./frequenciaTurma.module.css";
 
 const API_BASE = "/backend-api";
@@ -205,8 +206,7 @@ export default function FrequenciaTurmaPage() {
   const totalFaltas = alunos.length - totalPresentes;
 
   return (
-    <div className={layoutStyles.page}>
-      <div className={layoutStyles.content}>
+    <ProfessorShell titulo="Frequência">
         <main className={layoutStyles.main}>
           <div className={styles.wrapper}>
             <h1 className={styles.title}>Frequência — {nomeTurma}</h1>
@@ -383,7 +383,6 @@ export default function FrequenciaTurmaPage() {
             )}
           </div>
         </main>
-      </div>
-    </div>
+    </ProfessorShell>
   );
 }
