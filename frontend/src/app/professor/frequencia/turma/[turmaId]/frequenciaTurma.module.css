@@ -26,7 +26,7 @@
 .disciplinaBotao {
   font-size: 0.85rem;
   font-weight: 600;
-  color: #1e40af;
+  color: #166534;
   background: #eef2ff;
   border: 1px solid #c7d2fe;
   border-radius: 999px;
@@ -67,10 +67,10 @@
 .trocarBotao {
   font-size: 0.78rem;
   font-weight: 600;
-  color: #1e40af;
+  color: #166534;
   background: transparent;
   border: 1px solid #c7d2fe;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.4rem 0.8rem;
   cursor: pointer;
   transition: background 0.15s ease;
@@ -92,7 +92,7 @@
 .dataInput {
   padding: 0.4rem 0.6rem;
   border: 1.5px solid #e2e8f0;
-  border-radius: 6px;
+  border-radius: 16px;
   font-size: 0.85rem;
   color: #101828;
 }
@@ -142,7 +142,7 @@
   color: #374151;
   background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.4rem 0.8rem;
   cursor: pointer;
   transition: background 0.15s ease, border-color 0.15s ease;
@@ -169,7 +169,7 @@
   padding: 0.7rem 1rem;
   background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 10px;
+  border-radius: 16px;
 }
 
 .alunoPosicao {
@@ -219,7 +219,7 @@
   background: #f0fdf4;
   border: 1px solid #bbf7d0;
   padding: 0.7rem 1rem;
-  border-radius: 10px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.88rem;
   font-weight: 500;
@@ -231,7 +231,7 @@
   background: #fef2f2;
   border: 1px solid #fecaca;
   padding: 0.85rem 1.1rem;
-  border-radius: 10px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
@@ -242,7 +242,7 @@
   background: #2563eb;
   color: #ffffff;
   border: none;
-  border-radius: 10px;
+  border-radius: 16px;
   font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
@@ -307,7 +307,7 @@
   width: 100%;
   padding: 0.75rem 0.9rem;
   border: 1.5px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   font-size: 0.88rem;
   font-family: inherit;
   color: #101828;
@@ -331,18 +331,18 @@
   background: #fffbeb;
   border: 1px solid #fde68a;
   padding: 0.75rem 1rem;
-  border-radius: 10px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.88rem;
   font-weight: 500;
 }
 
 .avisoInfo {
-  color: #1e40af;
-  background: #eff6ff;
-  border: 1px solid #bfdbfe;
+  color: #166534;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
   padding: 0.75rem 1rem;
-  border-radius: 10px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.88rem;
   font-weight: 500;
