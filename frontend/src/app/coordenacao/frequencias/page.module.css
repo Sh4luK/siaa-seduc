@@ -1,7 +1,7 @@
 .page {
   min-height: 100vh;
-  background: #f5f7fa;
-  color: #1a2942;
+  background: #f9fafb;
+  color: #172e2b;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
   padding: 40px 24px;
 }
@@ -15,14 +15,14 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-decoration: none;
   font-size: 14px;
   margin-bottom: 24px;
 }
 
 .voltarLink:hover {
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .headerRow {
@@ -37,7 +37,7 @@
 
 .subtitle {
   font-size: 14px;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
@@ -60,29 +60,29 @@
   border-radius: 999px;
   border: 1px solid #e2e8f0;
   background: #fff;
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
 }
 
 .filtroBotao:hover {
-  border-color: #0b4f9e;
-  color: #0b4f9e;
+  border-color: #15803d;
+  color: #15803d;
 }
 
 .filtroAtivo {
-  background: rgba(11, 79, 158, 0.08);
-  border-color: #0b4f9e;
-  color: #0b4f9e;
+  background: rgba(21, 128, 61, 0.08);
+  border-color: #15803d;
+  color: #15803d;
 }
 
 .select {
   padding: 8px 12px;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   background: #fff;
-  color: #1a2942;
+  color: #172e2b;
   font-size: 13px;
   font-family: inherit;
   max-width: 100%;
@@ -90,15 +90,15 @@
 
 .select:focus {
   outline: none;
-  border-color: #0b4f9e;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 .listaErros {
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   color: #b91c1c;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 12px 16px;
   margin: 0 0 20px 0;
   font-size: 14px;
@@ -106,10 +106,35 @@
 }
 
 .vazio {
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 14px;
   padding: 40px 0;
   text-align: center;
+}
+
+.turmaGrupo + .turmaGrupo {
+  margin-top: 28px;
+}
+
+.turmaGrupoHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.turmaGrupoTitulo {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0;
+  color: #172e2b;
+}
+
+.turmaGrupoContagem {
+  font-size: 13px;
+  color: #5d6f6a;
+  white-space: nowrap;
 }
 
 .lista {
@@ -122,9 +147,9 @@
 }
 
 .card {
-  background: #fff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 16px 18px;
 }
 
@@ -139,7 +164,7 @@
 .cardData {
   font-size: 13px;
   font-weight: 600;
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .badge {
@@ -173,7 +198,7 @@
 
 .cardMeta {
   font-size: 13px;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 6px 0 0 0;
 }
 
@@ -187,32 +212,35 @@
 .acaoPrimaria,
 .acaoSecundaria {
   padding: 8px 14px;
-  border-radius: 8px;
+  border-radius: 16px;
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
   font-family: inherit;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
 }
 
 .acaoPrimaria {
-  background: #0b4f9e;
-  border: 1px solid #0b4f9e;
+  background: #15803d;
+  border: 1px solid #15803d;
   color: #fff;
 }
 
 .acaoPrimaria:hover {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .acaoSecundaria {
   background: #fff;
   border: 1px solid #e2e8f0;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .acaoSecundaria:hover {
-  border-color: #0b4f9e;
-  color: #0b4f9e;
+  border-color: #15803d;
+  color: #15803d;
 }
 
 .acaoPrimaria:disabled,
