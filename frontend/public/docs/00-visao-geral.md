@@ -25,6 +25,7 @@
 15. [Deploy e Infraestrutura](#15-deploy-e-infraestrutura)
 16. [Limitações Conhecidas](#16-limitações-conhecidas)
 17. [Glossário](#17-glossário)
+18. [Tutorial de Uso](#18-tutorial-de-uso)
 
 ---
 
