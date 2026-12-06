@@ -3,7 +3,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
   padding: 1.5rem;
 }
@@ -11,9 +11,9 @@
 .card {
   width: 100%;
   max-width: 400px;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 2.25rem 2rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06), 0 8px 24px rgba(16, 24, 40, 0.04);
 }
@@ -33,13 +33,13 @@
 .titulo {
   font-size: 1.3rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 0.35rem;
 }
 
 .subtitulo {
   font-size: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
@@ -49,7 +49,7 @@
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   padding: 0.65rem 0.9rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   text-align: center;
 }
@@ -69,16 +69,16 @@
 .label {
   font-size: 0.82rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .input {
   width: 100%;
   padding: 0.7rem 0.9rem;
   border: 1.5px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   font-size: 0.9rem;
-  color: #1a2942;
+  color: #172e2b;
   background: #ffffff;
   box-sizing: border-box;
 }
@@ -89,17 +89,17 @@
 
 .input:focus {
   outline: none;
-  border-color: #0b4f9e;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 .botao {
   margin-top: 0.5rem;
   padding: 0.75rem;
-  background: #0b4f9e;
+  background: #15803d;
   color: #ffffff;
   border: none;
-  border-radius: 8px;
+  border-radius: 16px;
   font-size: 0.92rem;
   font-weight: 600;
   cursor: pointer;
@@ -107,7 +107,7 @@
 }
 
 .botao:hover {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .botao:disabled {
