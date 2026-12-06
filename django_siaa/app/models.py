@@ -730,3 +730,26 @@ class PerfilBlog(models.Model):
 
     def __str__(self):
         return f"@{self.nome_usuario}"
+
+class MensagemChatAluno(models.Model):
+    """Chat entre turmas: canal GERAL (todas as turmas) ou TURMA (só a turma do aluno)."""
+    CANAL_CHOICES = [
+        ("GERAL", "Chat geral"),
+        ("TURMA", "Minha turma"),
+    ]
+
+    aluno = models.ForeignKey(Estudante, on_delete=models.CASCADE, related_name="mensagens_chat_turma")
+    texto = models.TextField()
+    canal = models.CharField(max_length=10, choices=CANAL_CHOICES, default="GERAL")
+    turma = models.CharField(max_length=255, null=True, blank=True)
+    criado_em = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ["criado_em", "id"]
+        indexes = [
+            models.Index(fields=["criado_em"]),
+            models.Index(fields=["canal", "turma", "criado_em"]),
+        ]
+
+    def __str__(self):
+        return f"{self.aluno.nome_completo}: {self.texto[:40]}"
