@@ -2,8 +2,10 @@
 
 import { useEffect, useState, useCallback, useRef } from "react";
 import { useRouter } from "next/navigation";
+import Image from "next/image";
 import styles from "./page.module.css";
 import Link from "next/link";
+import logo from "../../assets/logo.png";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
@@ -180,9 +182,17 @@ export default function ResponsavelPainelPage() {
 
   return (
     <div className={styles.page}>
-      <div className={styles.topBar}>
-        Governo do Estado do Piauí — Secretaria de Estado da Educação
-      </div>
+      <header className={styles.topBar}>
+        <Link href="/responsavel" className={styles.topBarBrand}>
+          <Image src={logo} alt="Logo do SIAA" className={styles.topBarLogo} priority />
+          <span className={styles.topBarBrandText}>SIAA</span>
+        </Link>
+        <span className={styles.topBarTitle}>Meus alunos</span>
+        <div className={styles.topBarUser}>
+          <span className={styles.topBarUserName}>{nomeCompleto || "Responsável"}</span>
+          <span className={styles.topBarUserClass}>Responsável</span>
+        </div>
+      </header>
 
       <div className={styles.wrapper}>
         <div className={styles.headerRow}>
