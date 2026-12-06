@@ -122,4 +122,4 @@ Agradecemos a todos os bolsistas e colaboradores envolvidos no desenvolvimento d
 
 <a href="https://github.com/Sh4luK/siaa-seduc/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=Sh4luK/siaa-seduc" alt="Contribuidores do SIAA-SEDUC" />
-</a>
+</a>teste
