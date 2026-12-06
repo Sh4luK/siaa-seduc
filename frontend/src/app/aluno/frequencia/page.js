@@ -3,6 +3,7 @@
 import { useEffect, useState, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
+import Link from "next/link";
 import logo from "../../../assets/logo.png";
 import layoutStyles from "../page.module.css";
 import AlunoShell from "../components/AlunoShell";
@@ -131,8 +132,16 @@ export default function FrequenciaAlunoPage() {
     <AlunoShell titulo="Frequência" nomeCompleto={nomeCompleto} turma={turma}>
 
           <main className={layoutStyles.main}>
-            <h1 className={layoutStyles.greeting}>Frequência</h1>
-            <p className={layoutStyles.subtitle}>Faltas e presenças registradas pelos professores.</p>
+            <div className={styles.headerRow}>
+              <div>
+                <h1 className={layoutStyles.greeting}>Frequência</h1>
+                <p className={layoutStyles.subtitle}>Faltas e presenças registradas pelos professores.</p>
+              </div>
+              <Link href="/aluno/frequencia/registros" className={styles.historicoBotao}>
+                <i className="ti ti-history" aria-hidden="true" />
+                Ver registros
+              </Link>
+            </div>
 
             {erro && <p className={styles.erro}>{erro}</p>}
 
