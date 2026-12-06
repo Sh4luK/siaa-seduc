@@ -7098,6 +7098,34 @@ def frequencia_aluno(request):
         "dias": dias,
     })
 
+
+@csrf_exempt
+@require_http_methods(["GET"])
+def frequencia_registros_aluno(request):
+    """Histórico completo de presenças/faltas do aluno logado, mais recente primeiro."""
+    aluno = _aluno_logado(request)
+    if not aluno:
+        return JsonResponse({"detail": "Não autenticado."}, status=401)
+
+    registros = Frequencia.objects.filter(aluno=aluno).select_related(
+        "disciplina", "turma", "professor"
+    ).order_by("-data", "disciplina__nome_disciplina")
+
+    return JsonResponse({
+        "total": registros.count(),
+        "registros": [
+            {
+                "data": r.data.isoformat(),
+                "disciplina": r.disciplina.nome_disciplina if r.disciplina else None,
+                "nome_turma": r.turma.turma if r.turma else None,
+                "professor": r.professor.nome_completo if r.professor else None,
+                "presente": r.presente,
+            }
+            for r in registros
+        ],
+    })
+
+
 @csrf_exempt
 @require_http_methods(["GET", "POST"])
 def solicitacoes_responsavel_aluno(request):
