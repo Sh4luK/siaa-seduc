@@ -59,6 +59,7 @@ from django.core.files.storage import default_storage
 from .models import Avaliacao, Questao, Alternativa, AvaliacaoCorrecao
 from .models import MensagemChat
 from .models import MensagemChatAluno
+from .models import PresencaChat
 from .models import Conversa
 from .models import VinculoResponsavel
 from .models import Responsavel
@@ -9163,12 +9164,33 @@ def _serializar_mensagem_chat(msg):
     }
 
 
+LIMITE_ONLINE_CHAT = timedelta(seconds=20)
+
+
+def _registrar_presenca_chat(aluno):
+    """Atualiza o último acesso do aluno e registra evento quando ele
+    fica online (primeiro acesso ou retorno após ficar offline)."""
+    agora = timezone.now()
+    presenca, created = PresencaChat.objects.get_or_create(aluno=aluno)
+    if not created:
+        ultimo = presenca.ultimo_visto
+        presenca.ultimo_visto = agora
+        presenca.save(update_fields=["ultimo_visto"])
+    else:
+        ultimo = None
+    if created or ultimo is None or (agora - ultimo) > LIMITE_ONLINE_CHAT:
+        MensagemChatAluno.objects.create(
+            aluno=aluno, texto="entrou no chat", canal="EVENTO"
+        )
+
+
 @csrf_exempt
 @_exigir_sessao("ALUNO")
 @require_http_methods(["GET"])
 def chat_mensagens(request):
     """Retorna mensagens do chat. `after_id` traz só as mais novas (polling).
     canal=GERAL (padrão) ou canal=TURMA (só a turma do aluno logado)."""
+    _registrar_presenca_chat(request.usuario_sessao)
     try:
         after_id = int(request.GET.get("after_id") or 0)
     except ValueError:
@@ -9181,9 +9203,9 @@ def chat_mensagens(request):
         turma_aluno = (request.usuario_sessao.turma or "").strip()
         if not turma_aluno:
             return JsonResponse({"return": True, "mensagens": []})
-        qs = qs.filter(canal="TURMA", turma=turma_aluno)
+        qs = qs.filter(Q(canal="TURMA", turma=turma_aluno) | Q(canal="EVENTO"))
     else:
-        qs = qs.filter(canal="GERAL")
+        qs = qs.filter(Q(canal="GERAL") | Q(canal="EVENTO"))
 
     if after_id:
         qs = qs.filter(id__gt=after_id)
@@ -9213,6 +9235,7 @@ def chat_enviar(request):
         return JsonResponse({"return": False, "detail": "Mensagem muito longa (máx. 1000 caracteres)."}, status=400)
 
     aluno = request.usuario_sessao
+    _registrar_presenca_chat(aluno)
     turma = None
     if canal == "TURMA":
         turma = (aluno.turma or "").strip() or None
@@ -9223,3 +9246,37 @@ def chat_enviar(request):
         aluno=aluno, texto=texto, canal=canal, turma=turma
     )
     return JsonResponse({"return": True, "mensagem": _serializar_mensagem_chat(msg)}, status=201)
+
+
+@csrf_exempt
+@_exigir_sessao("ALUNO")
+@require_http_methods(["GET"])
+def chat_colegas(request):
+    """Lista os alunos da mesma turma do aluno logado com status de presença."""
+    aluno = request.usuario_sessao
+    turma = (aluno.turma or "").strip()
+    if not turma:
+        return JsonResponse({"return": True, "colegas": []})
+
+    colegas = (
+        Estudante.objects.filter(turma=turma)
+        .order_by("nome_completo")
+        .values("id", "nome_completo")
+    )
+    ids = [c["id"] for c in colegas]
+    presencas = {
+        p.aluno_id: p.ultimo_visto
+        for p in PresencaChat.objects.filter(aluno_id__in=ids)
+    }
+    return JsonResponse({
+        "return": True,
+        "turma": turma,
+        "colegas": [
+            {
+                "id": c["id"],
+                "nome_completo": c["nome_completo"],
+                "ultimo_visto": presencas[c["id"]].isoformat() if c["id"] in presencas else None,
+            }
+            for c in colegas
+        ],
+    })

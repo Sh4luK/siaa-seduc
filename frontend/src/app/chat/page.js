@@ -19,6 +19,26 @@ function formatarHora(iso) {
   }
 }
 
+const LIMITE_ONLINE_MS = 15000; // visto nos últimos 15s = online
+
+function formatarVistoPorUltimo(iso, agora = Date.now()) {
+  if (!iso) return "Nunca acessou";
+  const visto = new Date(iso);
+  const diffMs = agora - visto.getTime();
+  if (diffMs < LIMITE_ONLINE_MS) return "Online";
+  const diffMin = Math.floor(diffMs / 60000);
+  if (diffMin < 1) return "Visto por último agora mesmo";
+  if (diffMin < 60) return `Visto por último há ${diffMin} min`;
+  const diffHoras = Math.floor(diffMin / 60);
+  if (diffHoras < 24) return `Visto por último há ${diffHoras} h`;
+  return `Visto por último em ${visto.toLocaleDateString("pt-BR")}`;
+}
+
+function iniciaisDe(nome) {
+  if (!nome) return "?";
+  return nome.trim().split(/\s+/).slice(0, 2).map((p) => p[0]?.toUpperCase() ?? "").join("");
+}
+
 export default function ChatPage() {
   const router = useRouter();
   const [loading, setLoading] = useState(true);
@@ -32,6 +52,7 @@ export default function ChatPage() {
   const [texto, setTexto] = useState("");
   const [enviando, setEnviando] = useState(false);
   const [erro, setErro] = useState("");
+  const [colegas, setColegas] = useState([]);
 
   const fimRef = useRef(null);
   const containerRef = useRef(null);
@@ -112,6 +133,38 @@ export default function ChatPage() {
     return () => { cancelado = true; clearTimeout(timer); };
   }, [authenticated, canal, buscarMensagens]);
 
+  // status dos colegas da turma: atualiza a cada 10s
+  useEffect(() => {
+    if (!authenticated) return;
+    let cancelado = false;
+    async function buscarColegas() {
+      try {
+        const res = await fetch(`${API_BASE}/api/chat/colegas`, { credentials: "include", cache: "no-store" });
+        const data = await res.json();
+        if (!cancelado && data.return) {
+          const agora = Date.now();
+          const lista = (data.colegas || [])
+            .map((c) => ({
+              ...c,
+              online: !!c.ultimo_visto && agora - new Date(c.ultimo_visto).getTime() < LIMITE_ONLINE_MS,
+              statusTexto: formatarVistoPorUltimo(c.ultimo_visto, agora),
+            }))
+            .sort((a, b) =>
+              a.online === b.online
+                ? a.nome_completo.localeCompare(b.nome_completo, "pt-BR")
+                : a.online ? -1 : 1
+            );
+          setColegas(lista);
+        }
+      } catch {
+        // silencioso
+      }
+    }
+    buscarColegas();
+    const timer = setInterval(buscarColegas, 10000);
+    return () => { cancelado = true; clearInterval(timer); };
+  }, [authenticated]);
+
   // autoscroll só se o usuário estiver perto do fim
   useEffect(() => {
     if (pertoDoFimRef.current) {
@@ -181,6 +234,7 @@ export default function ChatPage() {
           Converse com alunos de todas as turmas. As mensagens chegam em tempo real.
         </p>
 
+        <div className={styles.chatLayout}>
         <div className={styles.chatCard}>
           <div className={styles.filtros}>
             <button
@@ -210,6 +264,14 @@ export default function ChatPage() {
               </p>
             )}
             {mensagens.map((m) => {
+              if (m.canal === "EVENTO") {
+                return (
+                  <div key={m.id} className={styles.msgEvento}>
+                    <strong>{m.aluno?.nome_completo || "Aluno"}</strong> {m.texto}
+                    <span className={styles.msgHora}> · {formatarHora(m.criado_em)}</span>
+                  </div>
+                );
+              }
               const minha = m.aluno?.id === meuId;
               return (
                 <div key={m.id} className={minha ? styles.msgMinha : styles.msgOutra}>
@@ -243,6 +305,40 @@ export default function ChatPage() {
               {enviando ? "Enviando…" : "Enviar"}
             </button>
           </form>
+        </div>
+
+        <aside className={styles.statusPanel}>
+          <h2 className={styles.statusTitulo}>
+            Status da turma{minhaTurma ? ` — ${minhaTurma}` : ""}
+          </h2>
+          {colegas.length === 0 ? (
+            <p className={styles.statusVazio}>Nenhum colega encontrado.</p>
+          ) : (
+            <ul className={styles.statusLista}>
+              {colegas.map((c, i) => (
+                <li key={c.id} className={styles.statusItem}>
+                  {(i === 0 || colegas[i - 1].online !== c.online) && (
+                    <span className={styles.statusGrupo}>
+                      {c.online ? "Online" : "Offline"}
+                    </span>
+                  )}
+                  <span className={styles.statusAvatar}>{iniciaisDe(c.nome_completo)}</span>
+                  <span className={styles.statusInfo}>
+                    <span className={styles.statusNome}>
+                      {c.nome_completo}
+                      {c.id === meuId && <span className={styles.statusVoce}> (você)</span>}
+                    </span>
+                    <span
+                      className={`${styles.statusDot} ${c.online ? styles.dotOnline : styles.dotOffline}`}
+                      title={c.online ? "Online" : c.statusTexto}
+                      aria-label={c.online ? "Online" : c.statusTexto}
+                    />
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </aside>
         </div>
       </main>
     </AlunoShell>

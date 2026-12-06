@@ -736,6 +736,7 @@ class MensagemChatAluno(models.Model):
     CANAL_CHOICES = [
         ("GERAL", "Chat geral"),
         ("TURMA", "Minha turma"),
+        ("EVENTO", "Evento de conexão"),
     ]
 
     aluno = models.ForeignKey(Estudante, on_delete=models.CASCADE, related_name="mensagens_chat_turma")
@@ -753,3 +754,13 @@ class MensagemChatAluno(models.Model):
 
     def __str__(self):
         return f"{self.aluno.nome_completo}: {self.texto[:40]}"
+
+
+class PresencaChat(models.Model):
+    """Última vez que o aluno acessou o chat (atualizado a cada poll)."""
+    aluno = models.OneToOneField(Estudante, on_delete=models.CASCADE, related_name="presenca_chat")
+    ultimo_visto = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        verbose_name = "Presença no chat"
+        verbose_name_plural = "Presenças no chat"

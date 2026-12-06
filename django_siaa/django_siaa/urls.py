@@ -212,6 +212,7 @@ urlpatterns = [
     path('api/blog/perfil/<str:nome_usuario>/editar', app.views.editar_perfil_blog),
     path("api/chat/mensagens", app.views.chat_mensagens, name="chat_mensagens"),
     path("api/chat/enviar", app.views.chat_enviar, name="chat_enviar"),
+    path("api/chat/colegas", app.views.chat_colegas, name="chat_colegas"),
 
 
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
