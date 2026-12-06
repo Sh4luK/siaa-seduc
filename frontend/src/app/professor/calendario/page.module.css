@@ -13,14 +13,14 @@
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   padding: 0.85rem 1.1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
 
 .subtitle {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
 }
 
 /* ===== Navegação de mês ===== */
@@ -38,24 +38,24 @@
   justify-content: center;
   width: 34px;
   height: 34px;
-  border-radius: 8px;
+  border-radius: 16px;
   border: 1px solid #e2e8f0;
   background: #ffffff;
-  color: #5b6b85;
+  color: #5d6f6a;
   cursor: pointer;
   transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .navMesBotao:hover {
-  background: rgba(11, 79, 158, 0.06);
-  border-color: #0b4f9e;
-  color: #0b4f9e;
+  background: rgba(21, 128, 61, 0.06);
+  border-color: #15803d;
+  color: #15803d;
 }
 
 .mesLabel {
   font-size: 1.05rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   min-width: 180px;
   text-align: center;
   text-transform: capitalize;
@@ -73,7 +73,7 @@
   text-align: center;
   font-size: 0.72rem;
   font-weight: 700;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-transform: uppercase;
   padding-bottom: 0.5rem;
 }
@@ -86,7 +86,7 @@
   min-height: 70px;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.4rem;
   display: flex;
   flex-direction: column;
@@ -95,22 +95,22 @@
 }
 
 .diaCelulaHoje {
-  border-color: #0b4f9e;
-  background: #eaf1fb;
+  border-color: #15803d;
+  background: #e8f5ec;
 }
 
 .diaNumero {
   font-size: 0.78rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .eventoTag {
   font-size: 0.62rem;
   font-weight: 600;
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.1);
-  border-radius: 4px;
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.1);
+  border-radius: 16px;
   padding: 0.15rem 0.35rem;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -130,17 +130,17 @@
 .listaEventosTitulo {
   font-size: 1.1rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 1rem;
 }
 
 .vazio {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   padding: 1.5rem;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   text-align: center;
 }
 
@@ -157,9 +157,9 @@
   display: flex;
   align-items: flex-start;
   gap: 1rem;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 0.9rem 1.1rem;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
 }
@@ -174,9 +174,9 @@
   align-items: center;
   justify-content: center;
   min-width: 48px;
-  background: #eaf1fb;
-  color: #0b4f9e;
-  border-radius: 8px;
+  background: #e8f5ec;
+  color: #15803d;
+  border-radius: 16px;
   padding: 0.4rem;
   font-size: 1.05rem;
   font-weight: 700;
@@ -187,7 +187,7 @@
   font-size: 0.62rem;
   font-weight: 700;
   text-transform: uppercase;
-  color: #5b6b85;
+  color: #5d6f6a;
 }
 
 .eventoCardInfo {
@@ -205,7 +205,7 @@
 .eventoCardTitulo {
   font-size: 0.92rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
@@ -234,8 +234,8 @@
 }
 
 .eventoCardBadgeGeral {
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.08);
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.08);
 }
 
 .eventoCardBadgeEspecifico {
@@ -248,13 +248,13 @@
   font-weight: 600;
   padding: 0.15rem 0.55rem;
   border-radius: 999px;
-  color: #5b6b85;
+  color: #5d6f6a;
   background: #f1f5f9;
 }
 
 .eventoCardDescricao {
   font-size: 0.8rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0.3rem 0 0;
 }
 
