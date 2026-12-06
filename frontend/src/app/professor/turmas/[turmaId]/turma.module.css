@@ -60,7 +60,7 @@
   display: inline-block;
   font-size: 0.75rem;
   font-weight: 600;
-  color: #1e40af;
+  color: #166534;
   background: #eef2ff;
   border-radius: 999px;
   padding: 0.3rem 0.85rem;
@@ -76,7 +76,7 @@
 .acaoCard {
   display: flex;
   flex-direction: column;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e5e7eb;
   border-radius: 16px;
   padding: 1.25rem;
@@ -109,11 +109,11 @@
   justify-content: center;
   width: 40px;
   height: 40px;
-  border-radius: 10px;
+  border-radius: 16px;
   margin-bottom: 0.85rem;
 }
 
-.corAzul { background: #dbeafe; color: #1d4ed8; }
+.corAzul { background: #dcfce7; color: #1d4ed8; }
 .corRoxo { background: #f3e8ff; color: #7e22ce; }
 .corVerde { background: #dcfce7; color: #15803d; }
 .corLaranja { background: #ffedd5; color: #c2410c; }
@@ -178,7 +178,7 @@
   padding: 0.75rem 1rem;
   background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 10px;
+  border-radius: 16px;
   text-decoration: none;
   color: inherit;
   transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
@@ -242,7 +242,7 @@
   color: #6b7280;
   padding: 1.5rem;
   background: #f9fafb;
-  border-radius: 12px;
+  border-radius: 16px;
   text-align: center;
 }
 
