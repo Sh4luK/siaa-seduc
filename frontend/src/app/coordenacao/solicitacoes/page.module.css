@@ -1,13 +1,13 @@
 .page {
   min-height: 100vh;
-  background: #f5f7fa;
-  color: #1a2942;
+  background: #f9fafb;
+  color: #172e2b;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
 }
 
 .topBar {
-  background-color: #0a2f5c;
-  color: #cfe0f5;
+  background-color: #14532d;
+  color: #d9efe0;
   font-size: 0.75rem;
   font-weight: 500;
   padding: 0.5rem 1.5rem;
@@ -24,26 +24,26 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-decoration: none;
   font-size: 14px;
   margin-bottom: 20px;
 }
 
 .voltarLink:hover {
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .title {
   font-size: 1.6rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 0.25rem;
 }
 
 .subtitle {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0 0 1.25rem;
 }
 
@@ -60,28 +60,28 @@
   border-radius: 999px;
   border: 1px solid #e2e8f0;
   background: #fff;
-  color: #5b6b85;
+  color: #5d6f6a;
   font-size: 0.8rem;
   font-weight: 600;
   cursor: pointer;
 }
 
 .filtroBotao:hover {
-  border-color: #0b4f9e;
-  color: #0b4f9e;
+  border-color: #15803d;
+  color: #15803d;
 }
 
 .filtroAtivo {
-  background: rgba(11, 79, 158, 0.08);
-  border-color: #0b4f9e;
-  color: #0b4f9e;
+  background: rgba(21, 128, 61, 0.08);
+  border-color: #15803d;
+  color: #15803d;
 }
 
 .erro {
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   color: #b91c1c;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.7rem 0.9rem;
   font-size: 0.85rem;
   margin-bottom: 1.25rem;
@@ -89,11 +89,11 @@
 
 .vazio {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   padding: 1.5rem;
-  background: #fff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   text-align: center;
 }
 
@@ -111,9 +111,9 @@
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  background: #fff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 1rem 1.1rem;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
   flex-wrap: wrap;
@@ -134,13 +134,13 @@
 .aluno {
   font-size: 0.92rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
 .meta {
   font-size: 0.8rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0.1rem 0 0;
 }
 
@@ -179,7 +179,7 @@
   background: #15803d;
   color: #fff;
   border: none;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.4rem 0.85rem;
   font-size: 0.78rem;
   font-weight: 600;
@@ -194,7 +194,7 @@
   background: none;
   border: 1px solid rgba(185, 28, 28, 0.3);
   color: #b91c1c;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.4rem 0.85rem;
   font-size: 0.78rem;
   font-weight: 600;
@@ -210,7 +210,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f5f7fa;
+  background: #f9fafb;
   padding: 1.5rem;
 }
 
@@ -219,7 +219,7 @@
   max-width: 400px;
   background: #fff;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 2.25rem 2rem;
   text-align: center;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
@@ -227,6 +227,6 @@
 
 .subtituloLoading {
   font-size: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
