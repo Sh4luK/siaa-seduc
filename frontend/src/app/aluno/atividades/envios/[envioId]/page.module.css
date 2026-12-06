@@ -9,7 +9,7 @@
   align-items: center;
   gap: 0.4rem;
   margin-bottom: 1.25rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.85rem;
   font-weight: 600;
   text-decoration: none;
@@ -23,7 +23,7 @@
   overflow: hidden;
   border: 1px solid #e2e8f0;
   border-radius: 16px;
-  background: #ffffff;
+  background: #e6f4ea;
   box-shadow: 0 8px 26px rgba(16, 24, 40, 0.06);
 }
 
@@ -34,13 +34,13 @@
   gap: 1rem;
   padding: 1.5rem;
   border-bottom: 1px solid #e8edf4;
-  background: linear-gradient(120deg, #f8fbff, #ffffff);
+  background: linear-gradient(120deg, #f7fef9, #ffffff);
 }
 
 .sobretitulo {
   display: inline-block;
   margin-bottom: 0.45rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -49,7 +49,7 @@
 
 .titulo {
   margin: 0;
-  color: #1a2942;
+  color: #172e2b;
   font-size: clamp(1.35rem, 4vw, 1.8rem);
   line-height: 1.25;
   overflow-wrap: anywhere;
@@ -143,9 +143,9 @@
   align-items: center;
   gap: 0.8rem;
   padding: 0.85rem;
-  border: 1px solid #dbeafe;
-  border-radius: 11px;
-  background: #f8fbff;
+  border: 1px solid #dcfce7;
+  border-radius: 16px;
+  background: #f7fef9;
 }
 
 .arquivoIcone {
@@ -154,9 +154,9 @@
   height: 42px;
   flex: 0 0 auto;
   place-items: center;
-  border-radius: 10px;
-  background: #dbeafe;
-  color: #0b4f9e;
+  border-radius: 16px;
+  background: #dcfce7;
+  color: #15803d;
   font-size: 1.3rem;
 }
 
@@ -185,10 +185,10 @@
   justify-content: center;
   gap: 0.4rem;
   padding: 0.55rem 0.75rem;
-  border: 1px solid #bfdbfe;
-  border-radius: 8px;
-  background: #eff6ff;
-  color: #1e40af;
+  border: 1px solid #bbf7d0;
+  border-radius: 16px;
+  background: #f0fdf4;
+  color: #166534;
   font-size: 0.78rem;
   font-weight: 700;
   text-decoration: none;
@@ -197,8 +197,8 @@
 }
 
 .botaoArquivo:hover {
-  border-color: #93c5fd;
-  background: #dbeafe;
+  border-color: #86efac;
+  background: #dcfce7;
 }
 
 .semComentario {
@@ -235,7 +235,7 @@
   margin: 0.75rem 0;
   padding: 0.8rem;
   border-left: 3px solid #22c55e;
-  border-radius: 0 8px 8px 0;
+  border-radius: 0 16px 16px 0;
   background: #f0fdf4;
   color: #334155;
   font-size: 0.85rem;
@@ -254,7 +254,7 @@
   display: block;
   margin-top: 0.3rem;
   padding: 0.6rem;
-  border-radius: 7px;
+  border-radius: 16px;
   background: #f1f5f9;
   color: #334155;
   overflow-wrap: anywhere;
@@ -266,7 +266,7 @@
   gap: 0.4rem;
   padding: 0.6rem 0.8rem;
   border: 1px solid #22c55e;
-  border-radius: 8px;
+  border-radius: 16px;
   background: #22c55e;
   color: #ffffff;
   font-size: 0.8rem;
@@ -294,7 +294,7 @@
   padding: 0.85rem 1rem;
   border: 1px solid #86efac;
   border-left: 4px solid #22c55e;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #f0fdf4;
   color: #166534;
 }
@@ -327,7 +327,7 @@
   gap: 0.5rem;
   padding: 1rem;
   border: 1px solid #fecaca;
-  border-radius: 10px;
+  border-radius: 16px;
   background: #fef2f2;
   color: #b91c1c;
   font-size: 0.85rem;
@@ -380,7 +380,7 @@
 .nota {
   margin: 0.4rem 0;
   font-size: 0.9rem;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .nota strong {
