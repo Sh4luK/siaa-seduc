@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import layoutStyles from "../../page.module.css";
+import ProfessorShell from "../../components/ProfessorShell";
 import styles from "./page.module.css";
 
 const API_BASE = "/backend-api";
@@ -101,8 +102,7 @@ export default function NovoComunicadoPage() {
   if (!professor) return null;
 
   return (
-    <div className={layoutStyles.page}>
-      <div className={layoutStyles.content}>
+    <ProfessorShell titulo="Novo comunicado">
         <main className={layoutStyles.main}>
           <div className={styles.wrapper}>
             <Link href="/professor/comunicados" className={styles.voltarLink}>
@@ -174,7 +174,6 @@ export default function NovoComunicadoPage() {
             </form>
           </div>
         </main>
-      </div>
-    </div>
+    </ProfessorShell>
   );
 }
