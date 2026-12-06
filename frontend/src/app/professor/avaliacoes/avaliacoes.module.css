@@ -7,10 +7,10 @@
 }
 
 .novoBotao {
-  background: #0b4f9e;
+  background: #15803d;
   color: #ffffff;
   padding: 0.6rem 1.2rem;
-  border-radius: 8px;
+  border-radius: 16px;
   text-decoration: none;
   font-size: 0.85rem;
   font-weight: 600;
@@ -18,7 +18,7 @@
 }
 
 .novoBotao:hover {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .grid {
@@ -28,9 +28,9 @@
 }
 
 .card {
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 1.1rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
   display: flex;
@@ -56,25 +56,25 @@
 .cardTitulo {
   font-size: 1rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
 .cardData {
   font-size: 0.75rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   white-space: nowrap;
 }
 
 .cardLinha {
   font-size: 0.85rem;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
 .cardMeta {
   font-size: 0.78rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-weight: 600;
   margin: 0.2rem 0 0;
 }
@@ -84,10 +84,10 @@
   align-items: center;
   justify-content: center;
   gap: 0.4rem;
-  background: rgba(11, 79, 158, 0.08);
-  color: #0b4f9e;
-  border: 1px solid rgba(11, 79, 158, 0.22);
-  border-radius: 8px;
+  background: rgba(21, 128, 61, 0.08);
+  color: #15803d;
+  border: 1px solid rgba(21, 128, 61, 0.22);
+  border-radius: 16px;
   padding: 0.5rem;
   cursor: pointer;
   font-size: 0.82rem;
@@ -95,5 +95,5 @@
 }
 
 .pdfBotao:hover {
-  background: rgba(11, 79, 158, 0.14);
+  background: rgba(21, 128, 61, 0.14);
 }
