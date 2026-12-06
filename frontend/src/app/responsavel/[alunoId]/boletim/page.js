@@ -5,6 +5,7 @@ import { useRouter, useParams } from "next/navigation";
 import Link from "next/link";
 import layoutStyles from "../page.module.css";
 import styles from "./page.module.css";
+import ResponsavelShell from "../components/ResponsavelShell";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
@@ -15,28 +16,6 @@ function corDaNota(valor) {
   return numero < 6 ? styles.notaBaixa : styles.notaAlta;
 }
 
-function TabsResponsavel({ alunoId, ativa }) {
-  const abas = [
-    { key: "painel", label: "Painel", href: `/responsavel/${alunoId}` },
-    { key: "boletim", label: "Boletim", href: `/responsavel/${alunoId}/boletim` },
-    { key: "frequencia", label: "Frequência", href: `/responsavel/${alunoId}/frequencia` },
-    { key: "horario", label: "Horário", href: `/responsavel/${alunoId}/horario` },
-    { key: "mensagem", label: "Mensagens", href: `/responsavel/${alunoId}/mensagem` },
-    { key: "comunicados", label: "Comunicados", href: `/responsavel/${alunoId}/comunicados` },
-    { key: "advertencias", label: "Advertências", href: `/responsavel/${alunoId}/advertencias` },
-    { key: "avaliacoes", label: "Avaliações", href: `/responsavel/${alunoId}/avaliacoes` },
-    { key: "calendario", label: "Calendário", href: `/responsavel/${alunoId}/calendario` },
-  ];
-  return (
-    <div className={layoutStyles.tabsRow}>
-      {abas.map((aba) => (
-        <Link key={aba.key} href={aba.href} className={ativa === aba.key ? layoutStyles.tabLinkActive : layoutStyles.tabLink}>
-          {aba.label}
-        </Link>
-      ))}
-    </div>
-  );
-}
 
 export default function BoletimAlunoResponsavelPage() {
   const router = useRouter();
@@ -84,11 +63,8 @@ export default function BoletimAlunoResponsavelPage() {
   }
 
   return (
-    <div className={layoutStyles.page}>
-      <div className={layoutStyles.topBar}>Governo do Estado do Piauí — Secretaria de Estado da Educação</div>
-      <div className={layoutStyles.wrapper}>
-        <Link href="/responsavel" className={layoutStyles.voltarLink}>← Painel</Link>
-        <TabsResponsavel alunoId={alunoId} ativa="boletim" />
+    <ResponsavelShell>
+
 
         {erro ? (
           <div className={layoutStyles.erro}>{erro}</div>
@@ -235,7 +211,6 @@ export default function BoletimAlunoResponsavelPage() {
             )} */}
           </>
         )}
-      </div>
-    </div >
+    </ResponsavelShell>
   );
 }
