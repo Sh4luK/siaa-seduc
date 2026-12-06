@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import styles from "./page.module.css";
 import Image from "next/image";
 import logo from "@/assets/logo.png";
+import ProfessorShell from "../../components/ProfessorShell";
 import SeletorTurmas from "../../SeletorTurmas";
 
 const API_BASE = "/backend-api";
@@ -467,7 +468,7 @@ export default function NovaAvaliacaoPage() {
   const vinculosEscolhidos = vinculos.filter((v) => vinculosSelecionados.includes(String(v.id)));
 
   return (
-    <div className={styles.page}>
+    <ProfessorShell titulo="Nova avaliação">
       <div className={styles.wrapper}>
         <div className={styles.headerRow}>
           <div>
@@ -999,6 +1000,6 @@ export default function NovaAvaliacaoPage() {
           </button>
         </form>
       </div>
-    </div>
+    </ProfessorShell>
   );
 }
