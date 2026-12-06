@@ -18,9 +18,9 @@
   align-items: center;
   justify-content: center;
   min-width: 90px;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e5e7eb;
-  border-radius: 14px;
+  border-radius: 16px;
   padding: 0.85rem 1.25rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.04);
 }
@@ -48,7 +48,7 @@
   gap: 0.6rem;
   background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 0.65rem 1rem;
   margin-bottom: 1.5rem;
   color: #9ca3af;
@@ -97,7 +97,7 @@
 .turmaCard {
   display: flex;
   flex-direction: column;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e5e7eb;
   border-radius: 16px;
   padding: 1.25rem;
@@ -127,7 +127,7 @@
   justify-content: center;
   width: 42px;
   height: 42px;
-  border-radius: 12px;
+  border-radius: 16px;
   background: linear-gradient(135deg, #2563eb, #1d4ed8);
   color: #ffffff;
   font-weight: 700;
@@ -174,7 +174,7 @@
 .miniChip {
   font-size: 0.68rem;
   font-weight: 600;
-  color: #1e40af;
+  color: #166534;
   background: #eef2ff;
   border-radius: 999px;
   padding: 0.28rem 0.65rem;
@@ -200,7 +200,7 @@
   font-weight: 600;
   color: #ffffff;
   background: #2563eb;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.5rem 0.75rem;
   text-decoration: none;
   transition: background 0.15s ease;
@@ -216,7 +216,7 @@
   justify-content: center;
   width: 36px;
   height: 36px;
-  border-radius: 8px;
+  border-radius: 16px;
   border: 1px solid #e5e7eb;
   color: #374151;
   background: #ffffff;
@@ -258,7 +258,7 @@
   background: #fef2f2;
   border: 1px solid #fecaca;
   padding: 0.85rem 1.1rem;
-  border-radius: 10px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
