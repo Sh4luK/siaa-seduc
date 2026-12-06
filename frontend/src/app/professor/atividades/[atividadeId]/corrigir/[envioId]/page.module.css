@@ -9,7 +9,7 @@
   align-items: center;
   gap: 0.4rem;
   margin-bottom: 1.25rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.85rem;
   font-weight: 600;
   text-decoration: none;
@@ -25,9 +25,9 @@
   gap: 1rem;
   margin-bottom: 1.25rem;
   padding: 1.25rem 1.5rem;
-  border: 1px solid #dbeafe;
+  border: 1px solid #dcfce7;
   border-radius: 15px;
-  background: linear-gradient(120deg, #eff6ff, #ffffff);
+  background: linear-gradient(120deg, #f0fdf4, #ffffff);
 }
 
 .cabecalhoIcone,
@@ -38,15 +38,15 @@
   flex: 0 0 auto;
   place-items: center;
   border-radius: 13px;
-  background: #dbeafe;
-  color: #0b4f9e;
+  background: #dcfce7;
+  color: #15803d;
   font-size: 1.45rem;
 }
 
 .sobretitulo {
   display: block;
   margin-bottom: 0.3rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -55,7 +55,7 @@
 
 .titulo {
   margin: 0;
-  color: #1a2942;
+  color: #172e2b;
   font-size: clamp(1.35rem, 4vw, 1.8rem);
   line-height: 1.25;
   overflow-wrap: anywhere;
@@ -71,8 +71,8 @@
   margin-bottom: 1rem;
   padding: clamp(1rem, 3vw, 1.5rem);
   border: 1px solid #e2e8f0;
-  border-radius: 14px;
-  background: #ffffff;
+  border-radius: 16px;
+  background: #e6f4ea;
   box-shadow: 0 4px 14px rgba(16, 24, 40, 0.04);
 }
 
@@ -121,7 +121,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.82rem;
   font-weight: 600;
   overflow-wrap: anywhere;
@@ -130,7 +130,7 @@
 .semArquivo {
   margin: 0;
   padding: 1rem;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #f8fafc;
   color: #64748b;
   font-size: 0.84rem;
@@ -152,7 +152,7 @@
   place-items: center;
   overflow: auto;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   background: #f1f5f9;
 }
 
@@ -192,7 +192,7 @@
 }
 
 .semVisualizacao a {
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.85rem;
   font-weight: 700;
 }
@@ -212,7 +212,7 @@
 .respostaLivre {
   padding: 0.8rem 0.9rem;
   border: 1px solid #e2e8f0;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #f8fafc;
   color: #334155;
   font-size: 0.85rem;
@@ -227,7 +227,7 @@
 .comentarioAluno {
   margin-top: 1rem;
   padding: 0.85rem 0.95rem;
-  border-left: 3px solid #93c5fd;
+  border-left: 3px solid #86efac;
   border-radius: 0 9px 9px 0;
   background: #f8fafc;
 }
@@ -252,7 +252,7 @@
 .secaoIcone {
   width: 42px;
   height: 42px;
-  border-radius: 11px;
+  border-radius: 16px;
   font-size: 1.2rem;
 }
 
@@ -278,10 +278,10 @@
   justify-content: center;
   gap: 0.45rem;
   padding: 0.65rem 0.9rem;
-  border: 1px solid #0b4f9e;
-  border-radius: 9px;
+  border: 1px solid #15803d;
+  border-radius: 16px;
   background: #ffffff;
-  color: #0b4f9e;
+  color: #15803d;
   font-size: 0.84rem;
   font-weight: 700;
   cursor: pointer;
@@ -290,7 +290,7 @@
 
 .botaoCorrecaoManual:hover,
 .botaoInserirNota:hover {
-  background: #eff6ff;
+  background: #f0fdf4;
 }
 
 .correcaoManual {
@@ -298,9 +298,9 @@
   gap: 0.85rem;
   margin: 1rem 0;
   padding: 1rem;
-  border: 1px solid #dbeafe;
-  border-radius: 11px;
-  background: #f8fbff;
+  border: 1px solid #dcfce7;
+  border-radius: 16px;
+  background: #f7fef9;
 }
 
 .correcaoManual h3 {
@@ -314,7 +314,7 @@
   gap: 0.55rem;
   padding: 0.9rem;
   border: 1px solid #e2e8f0;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #ffffff;
 }
 
@@ -334,7 +334,7 @@
 
 .respostaCorrecao {
   padding: 0.7rem 0.8rem;
-  border-left: 3px solid #93c5fd;
+  border-left: 3px solid #86efac;
   border-radius: 0 7px 7px 0;
   background: #f8fafc;
 }
@@ -360,7 +360,7 @@
 }
 
 .respostaCorrecao a {
-  color: #0b4f9e;
+  color: #15803d;
   font-weight: 700;
 }
 
@@ -390,7 +390,7 @@
 
 .alternativaCorrecao input {
   margin-top: 0.2rem;
-  accent-color: #0b4f9e;
+  accent-color: #15803d;
 }
 
 .resultadoAlternativa {
@@ -411,9 +411,9 @@
   box-sizing: border-box;
   padding: 0.7rem 0.8rem;
   border: 1px solid #cbd5e1;
-  border-radius: 8px;
+  border-radius: 16px;
   background: #ffffff;
-  color: #1a2942;
+  color: #172e2b;
   font: inherit;
   font-size: 0.86rem;
   line-height: 1.5;
@@ -422,8 +422,8 @@
 
 .itemCorrecao textarea:focus {
   outline: none;
-  border-color: #0b4f9e;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 .formulario {
@@ -442,9 +442,9 @@
   box-sizing: border-box;
   padding: 0.75rem 0.85rem;
   border: 1px solid #cbd5e1;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #f8fafc;
-  color: #1a2942;
+  color: #172e2b;
   font: inherit;
   font-size: 0.88rem;
   line-height: 1.5;
@@ -454,9 +454,9 @@
 
 .formulario textarea:focus {
   outline: none;
-  border-color: #0b4f9e;
+  border-color: #15803d;
   background: #ffffff;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 .avisoAssinatura {
@@ -467,7 +467,7 @@
   padding: 0.8rem 0.9rem;
   border: 1px solid #fde68a;
   border-left: 4px solid #f59e0b;
-  border-radius: 8px;
+  border-radius: 16px;
   background: #fffbeb;
   color: #854d0e;
   font-size: 0.78rem;
@@ -486,14 +486,14 @@
   justify-self: start;
   gap: 0.45rem;
   padding: 0.7rem 1rem;
-  border: 1px solid #0b4f9e;
-  border-radius: 9px;
-  background: #0b4f9e;
+  border: 1px solid #15803d;
+  border-radius: 16px;
+  background: #15803d;
   color: #ffffff;
   font-size: 0.84rem;
   font-weight: 700;
   cursor: pointer;
-  box-shadow: 0 3px 8px rgba(11, 79, 158, 0.18);
+  box-shadow: 0 3px 8px rgba(21, 128, 61, 0.18);
   transition: background 0.15s ease, transform 0.15s ease;
 }
 
@@ -512,7 +512,7 @@
 .erro {
   padding: 0.8rem 1rem;
   border: 1px solid #fecaca;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #fef2f2;
   color: #b91c1c;
   font-size: 0.84rem;
@@ -561,7 +561,7 @@
   display: block;
   margin-top: 0.35rem;
   padding: 0.6rem;
-  border-radius: 7px;
+  border-radius: 16px;
   background: #f1f5f9;
   color: #334155;
   font-size: 0.7rem;
@@ -574,7 +574,7 @@
   gap: 0.45rem;
   padding: 0.65rem 0.85rem;
   border: 1px solid #22c55e;
-  border-radius: 8px;
+  border-radius: 16px;
   background: #22c55e;
   color: #ffffff;
   font-size: 0.82rem;
@@ -599,7 +599,7 @@
   .cabecalhoIcone {
     width: 40px;
     height: 40px;
-    border-radius: 11px;
+    border-radius: 16px;
     font-size: 1.2rem;
   }
 
@@ -645,9 +645,9 @@
   box-sizing: border-box;
   padding: 0.65rem 0.8rem;
   border: 1px solid #cbd5e1;
-  border-radius: 9px;
+  border-radius: 16px;
   background: #f8fafc;
-  color: #1a2942;
+  color: #172e2b;
   font: inherit;
   font-size: 0.95rem;
   text-align: center;
@@ -655,9 +655,9 @@
 
 .notaInput:focus {
   outline: none;
-  border-color: #0b4f9e;
+  border-color: #15803d;
   background: #ffffff;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 .notaSelo {
