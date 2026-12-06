@@ -13,23 +13,23 @@
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   padding: 0.85rem 1.1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
 
 .subtitle {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
 }
 
 .vazio {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   padding: 1.5rem;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   text-align: center;
 }
 
@@ -46,9 +46,9 @@
   display: flex;
   align-items: flex-start;
   gap: 0.9rem;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 1rem 1.1rem;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
   text-decoration: none;
@@ -57,8 +57,8 @@
 }
 
 .conversaCard:hover {
-  border-color: rgba(11, 79, 158, 0.3);
-  box-shadow: 0 4px 14px rgba(11, 79, 158, 0.1);
+  border-color: rgba(21, 128, 61, 0.3);
+  box-shadow: 0 4px 14px rgba(21, 128, 61, 0.1);
 }
 
 .conversaIcone {
@@ -67,9 +67,9 @@
   justify-content: center;
   width: 38px;
   height: 38px;
-  border-radius: 8px;
-  background: rgba(11, 79, 158, 0.08);
-  color: #0b4f9e;
+  border-radius: 16px;
+  background: rgba(21, 128, 61, 0.08);
+  color: #15803d;
   flex-shrink: 0;
 }
 
@@ -89,7 +89,7 @@
 .conversaTitulo {
   font-size: 0.92rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
@@ -101,7 +101,7 @@
 
 .conversaPrevia {
   font-size: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
   white-space: nowrap;
   overflow: hidden;
@@ -111,7 +111,7 @@
 .badge {
   flex-shrink: 0;
   align-self: center;
-  background: #0b4f9e;
+  background: #15803d;
   color: #fff;
   font-size: 0.72rem;
   font-weight: 600;
@@ -141,17 +141,17 @@
   border-bottom: 2px solid transparent;
   font-size: 0.88rem;
   font-weight: 500;
-  color: #5b6b85;
+  color: #5d6f6a;
   cursor: pointer;
 }
 
 .aba:hover {
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .abaAtiva {
-  color: #0b4f9e;
-  border-bottom-color: #0b4f9e;
+  color: #15803d;
+  border-bottom-color: #15803d;
   font-weight: 600;
 }
 
@@ -160,7 +160,7 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #0b4f9e;
+  background: #15803d;
   margin-left: 0.35rem;
   vertical-align: middle;
 }
