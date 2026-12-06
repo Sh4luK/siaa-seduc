@@ -1,8 +1,8 @@
 .page {
   min-height: 100vh;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .pageLoading {
@@ -10,8 +10,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f5f7fa;
-  color: #5b6b85;
+  background: #f9fafb;
+  color: #5d6f6a;
 }
 
 .cardLoading {
@@ -19,7 +19,7 @@
   max-width: 400px;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 2.25rem 2rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
 }
@@ -31,7 +31,7 @@
 
 .subtituloLoading {
   font-size: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
@@ -60,13 +60,13 @@
   gap: 0.35rem;
   font-size: 0.85rem;
   font-weight: 600;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-decoration: none;
   margin-bottom: 1.25rem;
 }
 
 .voltarLink:hover {
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .headerRow {
@@ -81,13 +81,13 @@
 .title {
   font-size: 1.6rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 0.3rem;
 }
 
 .subtitle {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
@@ -98,9 +98,9 @@
   font-size: 0.85rem;
   font-weight: 600;
   color: #ffffff;
-  background: #0b4f9e;
+  background: #15803d;
   border: none;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.55rem 1.1rem;
   cursor: pointer;
   white-space: nowrap;
@@ -109,7 +109,7 @@
 }
 
 .novoBotao:hover {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .listaErros {
@@ -118,7 +118,7 @@
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   padding: 0.85rem 1.1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
@@ -128,7 +128,7 @@
   background: rgba(21, 128, 61, 0.06);
   border: 1px solid rgba(21, 128, 61, 0.25);
   padding: 0.7rem 1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.88rem;
   font-weight: 500;
@@ -139,9 +139,9 @@
   display: flex;
   flex-direction: column;
   gap: 1.1rem;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 1.5rem;
   margin-bottom: 1.75rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
@@ -162,7 +162,7 @@
 .label {
   font-size: 0.82rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .obrigatorio {
@@ -173,9 +173,9 @@
   width: 100%;
   padding: 0.65rem 0.85rem;
   border: 1.5px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   font-size: 0.9rem;
-  color: #1a2942;
+  color: #172e2b;
   background: #ffffff;
   box-sizing: border-box;
 }
@@ -186,17 +186,17 @@
 
 .input:focus {
   outline: none;
-  border-color: #0b4f9e;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 .botaoSalvar {
   align-self: flex-start;
   padding: 0.65rem 1.4rem;
-  background: #0b4f9e;
+  background: #15803d;
   color: #ffffff;
   border: none;
-  border-radius: 8px;
+  border-radius: 16px;
   font-size: 0.88rem;
   font-weight: 600;
   cursor: pointer;
@@ -204,7 +204,7 @@
 }
 
 .botaoSalvar:hover {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .botaoSalvar:disabled {
@@ -220,7 +220,7 @@
   gap: 0.6rem;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.65rem 1rem;
   margin-bottom: 1.5rem;
   color: #94a3b8;
@@ -231,7 +231,7 @@
   border: none;
   outline: none;
   font-size: 0.9rem;
-  color: #1a2942;
+  color: #172e2b;
   background: transparent;
 }
 
@@ -241,11 +241,11 @@
 
 .vazio {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   padding: 1.5rem;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   text-align: center;
 }
 
@@ -260,9 +260,9 @@
 }
 
 .professorCard {
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 1.25rem 1.4rem;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
 }
@@ -282,8 +282,8 @@
   justify-content: center;
   width: 46px;
   height: 46px;
-  border-radius: 10px;
-  background: #0b4f9e;
+  border-radius: 16px;
+  background: #15803d;
   color: #ffffff;
   font-weight: 700;
   font-size: 1rem;
@@ -297,13 +297,13 @@
 .professorNome {
   font-size: 0.98rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
 .professorMeta {
   font-size: 0.78rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0.2rem 0 0;
 }
 
@@ -328,7 +328,7 @@
 .turmaNome {
   font-size: 0.82rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0;
 }
 
@@ -346,9 +346,9 @@
 .chip {
   font-size: 0.7rem;
   font-weight: 600;
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.08);
-  border: 1px solid rgba(11, 79, 158, 0.22);
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.08);
+  border: 1px solid rgba(21, 128, 61, 0.22);
   border-radius: 999px;
   padding: 0.25rem 0.7rem;
 }
@@ -377,10 +377,10 @@
   gap: 0.35rem;
   font-size: 0.78rem;
   font-weight: 600;
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.06);
-  border: 1px solid rgba(11, 79, 158, 0.22);
-  border-radius: 8px;
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.06);
+  border: 1px solid rgba(21, 128, 61, 0.22);
+  border-radius: 16px;
   padding: 0.4rem 0.75rem;
   text-decoration: none;
   white-space: nowrap;
@@ -388,7 +388,7 @@
 }
 
 .editarBotao:hover {
-  background: rgba(11, 79, 158, 0.12);
+  background: rgba(21, 128, 61, 0.12);
 }
 
 .apagarBotao {
@@ -400,7 +400,7 @@
   color: #b91c1c;
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.22);
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.4rem 0.75rem;
   cursor: pointer;
   white-space: nowrap;
@@ -417,7 +417,7 @@
   gap: 0.5rem;
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.22);
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.35rem 0.6rem;
 }
 
@@ -434,7 +434,7 @@
   color: #ffffff;
   background: #dc2626;
   border: none;
-  border-radius: 6px;
+  border-radius: 16px;
   padding: 0.3rem 0.6rem;
   cursor: pointer;
 }
@@ -452,10 +452,10 @@
 .cancelarBotao {
   font-size: 0.75rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
   background: transparent;
   border: 1px solid #e2e8f0;
-  border-radius: 6px;
+  border-radius: 16px;
   padding: 0.3rem 0.6rem;
   cursor: pointer;
 }
