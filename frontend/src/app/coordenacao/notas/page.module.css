@@ -1,7 +1,7 @@
 .page {
   min-height: 100vh;
-  background: #f5f7fa;
-  color: #1a2942;
+  background: #f9fafb;
+  color: #172e2b;
   font-family: "IBM Plex Sans", "Inter", "Segoe UI", system-ui, sans-serif;
   padding: 40px 24px;
 }
@@ -15,7 +15,7 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-decoration: none;
   font-size: 14px;
   margin-bottom: 24px;
@@ -23,19 +23,19 @@
 }
 
 .voltarLink:hover {
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .title {
   font-size: 26px;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 4px 0;
 }
 
 .subtitle {
   font-size: 14px;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0 0 24px 0;
 }
 
@@ -44,7 +44,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f5f7fa;
+  background: #f9fafb;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   padding: 1.5rem;
 }
@@ -54,7 +54,7 @@
   max-width: 400px;
   background: #fff;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 2.25rem 2rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
   text-align: center;
@@ -62,15 +62,15 @@
 
 .subtituloLoading {
   font-size: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0;
 }
 
 
 .turmaCard {
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e5e7eb;
-  border-radius: 14px;
+  border-radius: 16px;
   padding: 1.1rem 1.25rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.04);
 }
@@ -90,7 +90,7 @@
   justify-content: center;
   width: 38px;
   height: 38px;
-  border-radius: 10px;
+  border-radius: 16px;
   background: #eef2ff;
   color: #2563eb;
   font-size: 18px;
@@ -127,7 +127,7 @@
   gap: 0.4rem;
   font-size: 0.78rem;
   font-weight: 600;
-  color: #1e40af;
+  color: #166534;
   background: #eef2ff;
   border: 1px solid #c7d2fe;
   border-radius: 999px;
@@ -159,7 +159,7 @@
   color: #6b7280;
   padding: 1rem;
   background: #f9fafb;
-  border-radius: 10px;
+  border-radius: 16px;
   text-align: center;
 }
 
@@ -169,7 +169,7 @@
   background: #fef2f2;
   border: 1px solid #fecaca;
   padding: 0.85rem 1.1rem;
-  border-radius: 10px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
@@ -196,24 +196,24 @@
 .buscaIcone {
   position: absolute;
   left: 0.85rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   pointer-events: none;
 }
 
 .buscaInput {
   width: 100%;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 0.7rem 2.4rem 0.7rem 2.5rem;
   font-size: 0.9rem;
   font-family: inherit;
-  color: #1a2942;
+  color: #172e2b;
   background: #fff;
 }
 
 .buscaInput:focus {
   outline: none;
-  border-color: #0b4f9e;
+  border-color: #15803d;
 }
 
 .limparBtn {
@@ -221,7 +221,7 @@
   right: 0.75rem;
   background: none;
   border: none;
-  color: #5b6b85;
+  color: #5d6f6a;
   cursor: pointer;
   display: flex;
   align-items: center;
