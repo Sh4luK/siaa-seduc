@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import AlunoShell from "../components/AlunoShell";
+import AlunoShell from "../../components/AlunoShell";
 import layoutStyles from "../../page.module.css";
 import styles from "./page.module.css";
 import MarkdownContent from "@/app/components/MarkdownContent";
