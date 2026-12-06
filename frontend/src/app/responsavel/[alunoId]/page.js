@@ -4,31 +4,10 @@ import { useEffect, useState } from "react";
 import { useRouter, useParams } from "next/navigation";
 import Link from "next/link";
 import styles from "./page.module.css";
+import ResponsavelShell from "./components/ResponsavelShell";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
-function TabsResponsavel({ alunoId, ativa }) {
-  const abas = [
-    { key: "painel", label: "Painel", href: `/responsavel/${alunoId}` },
-    { key: "boletim", label: "Boletim", href: `/responsavel/${alunoId}/boletim` },
-    { key: "frequencia", label: "Frequência", href: `/responsavel/${alunoId}/frequencia` },
-    { key: "horario", label: "Horário", href: `/responsavel/${alunoId}/horario` },
-    { key: "mensagem", label: "Mensagens", href: `/responsavel/${alunoId}/mensagem` },
-    { key: "comunicados", label: "Comunicados", href: `/responsavel/${alunoId}/comunicados` },
-    { key: "advertencias", label: "Advertências", href: `/responsavel/${alunoId}/advertencias` },
-    { key: "avaliacoes", label: "Avaliações", href: `/responsavel/${alunoId}/avaliacoes` },
-    { key: "calendario", label: "Calendário", href: `/responsavel/${alunoId}/calendario` },
-  ];
-  return (
-    <div className={styles.tabsRow}>
-      {abas.map((aba) => (
-        <Link key={aba.key} href={aba.href} className={ativa === aba.key ? styles.tabLinkActive : styles.tabLink}>
-          {aba.label}
-        </Link>
-      ))}
-    </div>
-  );
-}
 
 function formatarData(dataISO) {
   if (!dataISO) return "";
@@ -84,30 +63,17 @@ export default function DashboardAlunoResponsavelPage() {
 
   if (erro) {
     return (
-      <div className={styles.page}>
-        <div className={styles.topBar}>
-          Governo do Estado do Piauí — Secretaria de Estado da Educação
-        </div>
-        <div className={styles.wrapper}>
-          <Link href="/responsavel" className={styles.voltarLink}>← Painel</Link>
-          <div className={styles.erro}>{erro}</div>
-        </div>
-      </div>
+      <ResponsavelShell>
+        <div className={styles.erro}>{erro}</div>
+      </ResponsavelShell>
     );
   }
 
   const firstName = dashboard?.aluno?.nome_completo?.split(" ")[0] || "";
 
   return (
-    <div className={styles.page}>
-      <div className={styles.topBar}>
-        Governo do Estado do Piauí — Secretaria de Estado da Educação
-      </div>
+    <ResponsavelShell>
 
-
-      <div className={styles.wrapper}>
-        <Link href="/responsavel" className={styles.voltarLink}>← Painel</Link>
-        <TabsResponsavel alunoId={alunoId} ativa="painel" />
 
         <h1 className={styles.title}>{dashboard?.aluno?.nome_completo}</h1>
         <p className={styles.subtitle}>
@@ -257,7 +223,6 @@ export default function DashboardAlunoResponsavelPage() {
             </ul>
           )}
         </div>
-      </div>
-    </div>
+      </ResponsavelShell>
   );
 }
