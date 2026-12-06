@@ -1,13 +1,13 @@
 .subtitle {
   font-size: 0.9rem;
-  color: #5b6b85;
+  color: #5d6f6a;
 }
 
 .erro {
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   color: #b91c1c;
-  border-radius: 8px;
+  border-radius: 14px;
   padding: 0.7rem 0.9rem;
   font-size: 0.85rem;
   margin-bottom: 1.25rem;
@@ -28,7 +28,7 @@
   gap: 0.2rem;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 14px;
   padding: 1rem 1.1rem;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
 }
@@ -36,7 +36,7 @@
 .resumoValor {
   font-size: 1.4rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .resumoVerde .resumoValor {
@@ -49,7 +49,7 @@
 
 .resumoLabel {
   font-size: 0.78rem;
-  color: #5b6b85;
+  color: #5d6f6a;
 }
 
 .calendarioHeader {
@@ -63,32 +63,32 @@
 .navBtn {
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 14px;
   width: 34px;
   height: 34px;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #0b4f9e;
+  color: #15803d;
   cursor: pointer;
 }
 
 .navBtn:hover {
-  border-color: #0b4f9e;
+  border-color: #15803d;
 }
 
 .mesAtual {
   font-size: 1rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
   min-width: 160px;
   text-align: center;
 }
 
 .calendarioWrapper {
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 14px;
   padding: 1.25rem;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
   margin-bottom: 1.25rem;
@@ -121,11 +121,11 @@
 .celulaDia {
   aspect-ratio: 1;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 14px;
   background: #fff;
   font-size: 0.82rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
   cursor: default;
   display: flex;
   align-items: center;
@@ -138,7 +138,7 @@
 }
 
 .celulaSelecionada {
-  outline: 2px solid #0b4f9e;
+  outline: 2px solid #15803d;
   outline-offset: 1px;
 }
 
@@ -177,20 +177,20 @@
   align-items: center;
   gap: 0.4rem;
   font-size: 0.78rem;
-  color: #5b6b85;
+  color: #5d6f6a;
 }
 
 .legendaBolinha {
   width: 12px;
   height: 12px;
-  border-radius: 4px;
+  border-radius: 14px;
   display: inline-block;
 }
 
 .detalheDia {
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 14px;
   padding: 1.1rem 1.25rem;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
 }
@@ -198,7 +198,7 @@
 .detalheHeader {
   font-size: 0.88rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
   margin-bottom: 0.75rem;
 }
 
@@ -216,7 +216,7 @@
   align-items: center;
   justify-content: space-between;
   font-size: 0.85rem;
-  color: #1a2942;
+  color: #172e2b;
 }
 
 .badgePresente,
