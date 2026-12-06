@@ -14,27 +14,27 @@
   gap: 0.35rem;
   font-size: 0.85rem;
   font-weight: 600;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-decoration: none;
   margin-bottom: 1.25rem;
   width: fit-content;
 }
 
 .voltarLink:hover {
-  color: #0b4f9e;
+  color: #15803d;
 }
 
 .title {
   font-size: 1.6rem;
   font-weight: 700;
-  color: #1a2942;
+  color: #172e2b;
   margin: 0 0 0.3rem;
   letter-spacing: -0.01em;
 }
 
 .subtitle {
   font-size: 0.92rem;
-  color: #5b6b85;
+  color: #5d6f6a;
   margin: 0 0 1.5rem;
 }
 
@@ -58,8 +58,8 @@
 .heroChip {
   font-size: 0.78rem;
   font-weight: 600;
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.08);
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.08);
   border-radius: 999px;
   padding: 0.35rem 0.9rem;
   white-space: nowrap;
@@ -68,10 +68,10 @@
 .trocarBotao {
   font-size: 0.78rem;
   font-weight: 600;
-  color: #0b4f9e;
+  color: #15803d;
   background: transparent;
-  border: 1px solid rgba(11, 79, 158, 0.3);
-  border-radius: 8px;
+  border: 1px solid rgba(21, 128, 61, 0.3);
+  border-radius: 16px;
   padding: 0.45rem 0.9rem;
   cursor: pointer;
   transition: background 0.15s ease;
@@ -79,7 +79,7 @@
 }
 
 .trocarBotao:hover {
-  background: rgba(11, 79, 158, 0.06);
+  background: rgba(21, 128, 61, 0.06);
 }
 
 /* ===== Escolha de disciplina ===== */
@@ -93,9 +93,9 @@
 .disciplinaBotao {
   font-size: 0.85rem;
   font-weight: 600;
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.08);
-  border: 1px solid rgba(11, 79, 158, 0.25);
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.08);
+  border: 1px solid rgba(21, 128, 61, 0.25);
   border-radius: 999px;
   padding: 0.5rem 1rem;
   cursor: pointer;
@@ -103,8 +103,8 @@
 }
 
 .disciplinaBotao:hover {
-  background: #0b4f9e;
-  border-color: #0b4f9e;
+  background: #15803d;
+  border-color: #15803d;
   color: #ffffff;
 }
 
@@ -122,9 +122,9 @@
   align-items: center;
   justify-content: center;
   min-width: 110px;
-  background: #ffffff;
+  background: #e6f4ea;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 0.85rem 1.25rem;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
 }
@@ -132,7 +132,7 @@
 .statValor {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #0b4f9e;
+  color: #15803d;
   line-height: 1.1;
 }
 
@@ -147,7 +147,7 @@
 .statLabel {
   font-size: 0.72rem;
   font-weight: 600;
-  color: #5b6b85;
+  color: #5d6f6a;
   text-transform: uppercase;
   letter-spacing: 0.03em;
   margin-top: 0.2rem;
@@ -159,10 +159,10 @@
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
+  border-radius: 16px;
   margin-bottom: 1.75rem;
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
-  background: #ffffff;
+  background: #e6f4ea;
 }
 
 .tabela {
@@ -188,7 +188,7 @@
 
 .tabela thead th {
   background: #f8fafc;
-  color: #1a2942;
+  color: #172e2b;
   font-weight: 700;
   font-size: 0.66rem;
   text-transform: uppercase;
@@ -198,8 +198,8 @@
 }
 
 .tabela thead tr:first-child th {
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.06);
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.06);
 }
 
 .tabela tbody tr:hover td {
@@ -228,13 +228,13 @@
   overflow: hidden;
   text-overflow: ellipsis;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
   z-index: 1;
 }
 
 thead .stickyColNum,
 thead .stickyCol {
-  background: rgba(11, 79, 158, 0.06);
+  background: rgba(21, 128, 61, 0.06);
   z-index: 2;
 }
 
@@ -245,9 +245,9 @@ thead .stickyCol {
   min-width: 34px;
   font-size: 0.72rem;
   font-weight: 700;
-  color: #0b4f9e;
-  background: rgba(11, 79, 158, 0.08);
-  border-radius: 6px;
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.08);
+  border-radius: 16px;
   padding: 0.3rem 0.4rem;
 }
 
@@ -257,10 +257,10 @@ thead .stickyCol {
   padding: 0.35rem 0.2rem;
   text-align: center;
   border: 1.5px solid #e2e8f0;
-  border-radius: 6px;
+  border-radius: 16px;
   font-size: 0.72rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
   background: #ffffff;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
@@ -271,25 +271,25 @@ thead .stickyCol {
 
 .input:focus {
   outline: none;
-  border-color: #0b4f9e;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 .select {
   padding: 0.3rem 0.3rem;
   border: 1.5px solid #e2e8f0;
-  border-radius: 6px;
+  border-radius: 16px;
   font-size: 0.66rem;
   font-weight: 600;
-  color: #1a2942;
+  color: #172e2b;
   background: #ffffff;
   cursor: pointer;
 }
 
 .select:focus {
   outline: none;
-  border-color: #0b4f9e;
-  box-shadow: 0 0 0 3px rgba(11, 79, 158, 0.12);
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
 }
 
 /* ===== Cores condicionais ===== */
@@ -300,9 +300,9 @@ thead .stickyCol {
 }
 
 .notaAlta {
-  color: #0b4f9e !important;
-  border-color: rgba(11, 79, 158, 0.35) !important;
-  background: rgba(11, 79, 158, 0.05) !important;
+  color: #15803d !important;
+  border-color: rgba(21, 128, 61, 0.35) !important;
+  background: rgba(21, 128, 61, 0.05) !important;
 }
 
 /* ===== Mensagens ===== */
@@ -314,7 +314,7 @@ thead .stickyCol {
   background: rgba(21, 128, 61, 0.06);
   border: 1px solid rgba(21, 128, 61, 0.25);
   padding: 0.7rem 1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.88rem;
   font-weight: 500;
@@ -326,7 +326,7 @@ thead .stickyCol {
   background: rgba(220, 38, 38, 0.06);
   border: 1px solid rgba(220, 38, 38, 0.25);
   padding: 0.85rem 1.1rem;
-  border-radius: 8px;
+  border-radius: 16px;
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
 }
@@ -335,10 +335,10 @@ thead .stickyCol {
 .botaoSalvar {
   align-self: flex-start;
   padding: 0.75rem 1.6rem;
-  background: #0b4f9e;
+  background: #15803d;
   color: #ffffff;
   border: none;
-  border-radius: 8px;
+  border-radius: 16px;
   font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
@@ -346,7 +346,7 @@ thead .stickyCol {
 }
 
 .botaoSalvar:hover {
-  background: #0a2f5c;
+  background: #14532d;
 }
 
 .botaoSalvar:disabled {
@@ -376,9 +376,9 @@ thead .stickyCol {
   margin-top: 0.75rem;
   padding: 0.7rem 1.4rem;
   background: #fff;
-  color: #0b4f9e;
-  border: 1px solid rgba(11, 79, 158, 0.35);
-  border-radius: 8px;
+  color: #15803d;
+  border: 1px solid rgba(21, 128, 61, 0.35);
+  border-radius: 16px;
   font-size: 0.88rem;
   font-weight: 600;
   text-decoration: none;  
@@ -387,6 +387,6 @@ thead .stickyCol {
 }
 
 .botaoBaixarFicha:hover {
-  background: rgba(11, 79, 158, 0.06);
-  border-color: #0b4f9e;
+  background: rgba(21, 128, 61, 0.06);
+  border-color: #15803d;
 }
