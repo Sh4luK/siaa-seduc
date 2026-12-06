@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import layoutStyles from "../../page.module.css";
+import ProfessorShell from "../../components/ProfessorShell";
 import styles from "./page.module.css";
 import Image from "next/image";
 import logo from "../../../../assets/logo.png";
@@ -158,8 +159,7 @@ export default function NovoConteudoPage() {
   }
 
   return (
-    <div className={styles.page}>
-      <div className={layoutStyles.content}>
+    <ProfessorShell titulo="Novo conteúdo">
         <main className={layoutStyles.main}>
           <div className={styles.wrapper}>
             <div className={styles.headerRow}>
@@ -284,7 +284,6 @@ export default function NovoConteudoPage() {
             </form>
           </div>
         </main>
-      </div>
-    </div>
+    </ProfessorShell>
   );
 }
