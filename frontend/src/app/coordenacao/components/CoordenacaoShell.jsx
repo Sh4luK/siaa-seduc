@@ -197,11 +197,20 @@ export default function CoordenacaoShell({ children }) {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
   const [coordenador, setCoordenador] = useState(null);
+  const [pendentes, setPendentes] = useState(0);
 
   useEffect(() => {
     fetch(`${API_BASE}/api/coordenacao/auth`, { credentials: "include" })
       .then((r) => r.json())
       .then((d) => { if (d.return) setCoordenador(d.coordenador || null); })
+      .catch(() => {});
+
+    fetch(`${API_BASE}/api/coordenacao/solicitacoes`, { credentials: "include" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        const total = (d?.solicitacoes || []).filter((s) => s.status === "PENDENTE").length;
+        setPendentes(total);
+      })
       .catch(() => {});
   }, []);
 
@@ -261,6 +270,9 @@ export default function CoordenacaoShell({ children }) {
               >
                 <span className={styles.navIcon}>{item.icon}</span>
                 {item.label}
+                {item.href === "/coordenacao/solicitacoes" && pendentes > 0 && (
+                  <span className={styles.navBadge}>{pendentes}</span>
+                )}
               </Link>
             ))}
           </nav>

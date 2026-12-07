@@ -3,7 +3,7 @@
 import { usePathname } from "next/navigation";
 import CoordenacaoShell from "./components/CoordenacaoShell";
 
-const ROTAS_SEM_SHELL = ["/coordenacao", "/coordenacao/login"];
+const ROTAS_SEM_SHELL = ["/coordenacao/login"];
 
 export default function CoordenacaoLayout({ children }) {
   const pathname = usePathname();
