@@ -16,24 +16,32 @@ function formatarData(dataISO) {
   return `${dia}/${mes}/${ano}`;
 }
 
-// Situação da frequência para o professor: editável só no dia da aula,
-// depois apenas se a coordenação reabrir.
-function SituacaoRegistro({ registro }) {
-  let texto = "Prazo de alteração encerrado";
-  let classe = styles.situacaoBloqueada;
+const FILTROS_VALIDACAO = [
+  { valor: "TODAS", rotulo: "Todas" },
+  { valor: "AGUARDANDO", rotulo: "Aguardando validação" },
+  { valor: "VALIDADAS", rotulo: "Validadas" },
+];
 
+// Duas informações por aula: se a gestão já validou e se o professor ainda
+// pode alterar a frequência (só no dia da aula, ou se a gestão reabrir).
+function SituacaoRegistro({ registro }) {
+  const validacao = registro.confirmada
+    ? { texto: "Validada pela gestão", classe: styles.situacaoConfirmada }
+    : { texto: "Aguardando validação da gestão", classe: styles.situacaoAguardando };
+
+  let edicao = { texto: "Prazo de alteração encerrado", classe: styles.situacaoBloqueada };
   if (registro.pode_editar && registro.liberada_ate) {
-    texto = "Reaberta pela coordenação";
-    classe = styles.situacaoEditavel;
+    edicao = { texto: "Reaberta pela gestão", classe: styles.situacaoEditavel };
   } else if (registro.pode_editar) {
-    texto = "Pode alterar até o fim do dia";
-    classe = styles.situacaoEditavel;
-  } else if (registro.confirmada) {
-    texto = "Confirmada pela coordenação";
-    classe = styles.situacaoConfirmada;
+    edicao = { texto: "Pode alterar até o fim do dia", classe: styles.situacaoEditavel };
   }
 
-  return <span className={`${styles.registroSituacao} ${classe}`}>{texto}</span>;
+  return (
+    <span className={styles.situacoes}>
+      <span className={`${styles.registroSituacao} ${validacao.classe}`}>{validacao.texto}</span>
+      <span className={`${styles.registroSituacao} ${edicao.classe}`}>{edicao.texto}</span>
+    </span>
+  );
 }
 
 export default function RegistrosFrequenciaPage() {
@@ -43,6 +51,7 @@ export default function RegistrosFrequenciaPage() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [registros, setRegistros] = useState([]);
   const [busca, setBusca] = useState("");
+  const [filtroValidacao, setFiltroValidacao] = useState("TODAS");
   const [erros, setErros] = useState([]);
   const router = useRouter();
 
@@ -80,16 +89,19 @@ export default function RegistrosFrequenciaPage() {
 
   const registrosFiltrados = useMemo(() => {
     const termo = busca.trim().toLowerCase();
-    if (!termo) return registros;
 
     return registros.filter((r) => {
+      if (filtroValidacao === "AGUARDANDO" && r.confirmada) return false;
+      if (filtroValidacao === "VALIDADAS" && !r.confirmada) return false;
+      if (!termo) return true;
+
       const alvo = [r.nome_turma, r.disciplina, r.assunto, r.estrategia_abordada, formatarData(r.data)]
         .filter(Boolean)
         .join(" ")
         .toLowerCase();
       return alvo.includes(termo);
     });
-  }, [registros, busca]);
+  }, [registros, busca, filtroValidacao]);
 
   if (loading) {
     return (
@@ -110,15 +122,15 @@ export default function RegistrosFrequenciaPage() {
   const firstName = nomeCompleto.split(" ")[0];
 
   return (
-    <ProfessorShell titulo="Registros de frequência">
+    <ProfessorShell titulo="Aulas salvas">
 
 
           <main className={layoutStyles.main}>
             <div className={styles.headerRow}>
               <div>
-                <h1 className={layoutStyles.greeting}>Registros de frequência</h1>
+                <h1 className={layoutStyles.greeting}>Aulas salvas</h1>
                 <p className={layoutStyles.subtitle}>
-                  Histórico de aulas registradas por você, {firstName}.
+                  {firstName}, aqui ficam as aulas que você registrou e a validação de cada uma pela gestão.
                 </p>
               </div>
               <Link href="/professor/frequencia" className={styles.novoBotao}>
@@ -140,6 +152,19 @@ export default function RegistrosFrequenciaPage() {
               />
             </div>
 
+            <div className={styles.filtrosValidacao}>
+              {FILTROS_VALIDACAO.map((f) => (
+                <button
+                  key={f.valor}
+                  type="button"
+                  className={`${styles.filtroBotao} ${filtroValidacao === f.valor ? styles.filtroAtivo : ""}`}
+                  onClick={() => setFiltroValidacao(f.valor)}
+                >
+                  {f.rotulo}
+                </button>
+              ))}
+            </div>
+
             {erros.length > 0 && (
               <ul className={styles.listaErros}>
                 {erros.map((e, i) => (
@@ -150,9 +175,9 @@ export default function RegistrosFrequenciaPage() {
 
             {registrosFiltrados.length === 0 ? (
               <p className={styles.vazio}>
-                {busca
-                  ? "Nenhum registro encontrado para essa busca."
-                  : "Nenhum registro de frequência encontrado ainda."}
+                {busca || filtroValidacao !== "TODAS"
+                  ? "Nenhuma aula encontrada com esses filtros."
+                  : "Nenhuma aula salva ainda."}
               </p>
             ) : (
               <ul className={styles.registrosList}>

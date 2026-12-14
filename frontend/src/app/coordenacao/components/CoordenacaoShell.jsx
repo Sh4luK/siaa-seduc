@@ -124,7 +124,7 @@ const NAV_ITEMS = [
   },
   {
     href: "/coordenacao/frequencias",
-    label: "Frequências",
+    label: "Aulas salvas",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M9 11l3 3l8 -8" />
@@ -177,7 +177,7 @@ const TITULOS = [
   ["/coordenacao/comunicados", "Comunicados"],
   ["/coordenacao/mensagem", "Mensagens"],
   ["/coordenacao/notas", "Notas"],
-  ["/coordenacao/frequencias", "Frequências"],
+  ["/coordenacao/frequencias", "Aulas salvas"],
   ["/coordenacao/disciplinas", "Disciplinas"],
   ["/coordenacao/solicitacoes", "Solicitações"],
   ["/corrigir", "Turmas"],

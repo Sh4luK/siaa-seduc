@@ -56,6 +56,16 @@ const ITENS_MENU = [
     ),
   },
   {
+    href: "/professor/frequencia/registros",
+    label: "Aulas salvas",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M9 11l3 3l8 -8" />
+        <path d="M20 12v6a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h9" />
+      </svg>
+    ),
+  },
+  {
     href: "/professor/conteudos",
     label: "Conteúdos",
     icon: (
@@ -147,6 +157,11 @@ export default function ProfessorShell({ titulo = "", children }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [nomeCompleto, setNomeCompleto] = useState("");
   const pathname = usePathname();
+  // Item ativo: o de endereço mais específico que bate com a página atual
+  // (ex.: "Aulas salvas" e não "Frequência" em /professor/frequencia/registros).
+  const hrefAtivo = ITENS_MENU.filter((item) =>
+    item.exato ? pathname === item.href : pathname === item.href || pathname.startsWith(`${item.href}/`)
+  ).reduce((maisLongo, item) => (item.href.length > maisLongo.length ? item.href : maisLongo), "");
   const router = useRouter();
 
   useEffect(() => {
@@ -210,9 +225,7 @@ export default function ProfessorShell({ titulo = "", children }) {
 
           <nav className={layoutStyles.nav}>
             {ITENS_MENU.map((item) => {
-              const ativo = item.exato
-                ? pathname === item.href
-                : pathname.startsWith(item.href);
+              const ativo = item.href === hrefAtivo;
               return (
                 <Link
                   key={item.href}

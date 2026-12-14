@@ -1119,9 +1119,9 @@ def _situacao_edicao_frequencia(aula, data_aula):
     if data_aula > hoje:
         return False, "Não é possível lançar frequência de uma data futura."
     if aula is not None and aula.confirmada:
-        return False, "Esta aula já foi confirmada pela coordenação. Peça à coordenação para reabrir a edição."
+        return False, "Esta aula já foi validada pela gestão. Peça à gestão para reabrir a edição."
     if data_aula < hoje:
-        return False, "O prazo para lançar ou alterar esta frequência terminou (só no dia da aula). Peça à coordenação para reabrir a edição."
+        return False, "O prazo para lançar ou alterar esta frequência terminou (só no dia da aula). Peça à gestão para reabrir a edição."
     return True, ""
 
 

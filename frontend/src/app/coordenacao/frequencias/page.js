@@ -9,8 +9,8 @@ const API_BASE = "/backend-api";
 
 const SITUACOES = [
   { valor: "TODAS", rotulo: "Todas" },
-  { valor: "PENDENTES", rotulo: "A confirmar" },
-  { valor: "CONFIRMADAS", rotulo: "Confirmadas" },
+  { valor: "PENDENTES", rotulo: "Aguardando validação" },
+  { valor: "CONFIRMADAS", rotulo: "Validadas" },
 ];
 
 function formatarData(dataISO) {
@@ -53,7 +53,7 @@ export default function FrequenciasCoordenacaoPage() {
         const data = await res.json();
         setAulas(data.aulas || []);
       } catch (error) {
-        setErros([`Erro ao carregar frequências: ${error.message}`]);
+        setErros([`Erro ao carregar aulas: ${error.message}`]);
       } finally {
         setCarregando(false);
       }
@@ -143,9 +143,9 @@ export default function FrequenciasCoordenacaoPage() {
 
         <div className={styles.headerRow}>
           <div>
-            <h1 className={styles.title}>Frequências</h1>
+            <h1 className={styles.title}>Aulas salvas</h1>
             <p className={styles.subtitle}>
-              Confirme as aulas dadas e reabra a edição para o professor depois do prazo.
+              Valide as aulas registradas pelos professores e reabra a edição da frequência depois do prazo.
             </p>
           </div>
         </div>
@@ -198,9 +198,9 @@ export default function FrequenciasCoordenacaoPage() {
         )}
 
         {carregando ? (
-          <p className={styles.subtitle}>Carregando frequências...</p>
+          <p className={styles.subtitle}>Carregando aulas...</p>
         ) : aulasPorTurma.length === 0 ? (
-          <p className={styles.vazio}>Nenhuma frequência encontrada.</p>
+          <p className={styles.vazio}>Nenhuma aula encontrada.</p>
         ) : (
           aulasPorTurma.map((grupo) => (
             <section key={grupo.turmaId} className={styles.turmaGrupo}>
@@ -217,7 +217,7 @@ export default function FrequenciasCoordenacaoPage() {
                     <div className={styles.cardTopo}>
                       <span className={styles.cardData}>{formatarData(aula.data)}</span>
                       <span className={`${styles.badge} ${aula.confirmada ? styles.badgeConfirmada : styles.badgePendente}`}>
-                        {aula.confirmada ? "Aula confirmada" : "A confirmar"}
+                        {aula.confirmada ? "Aula validada" : "Aguardando validação"}
                       </span>
                     </div>
 
@@ -231,7 +231,7 @@ export default function FrequenciasCoordenacaoPage() {
                     </p>
                     <p className={styles.cardMeta}>
                       {textoEdicao(aula)}
-                      {aula.confirmada && aula.confirmada_por && ` · Confirmada por ${aula.confirmada_por}`}
+                      {aula.confirmada && aula.confirmada_por && ` · Validada por ${aula.confirmada_por}`}
                     </p>
 
                     <div className={styles.acoes}>
@@ -256,7 +256,7 @@ export default function FrequenciasCoordenacaoPage() {
                         disabled={salvando === aula.id}
                         onClick={() => executarAcao(aula.id, "confirmar", { confirmada: !aula.confirmada })}
                       >
-                        {aula.confirmada ? "Desfazer confirmação" : "Confirmar aula dada"}
+                        {aula.confirmada ? "Desfazer validação" : "Validar aula"}
                       </button>
 
                       {aula.liberada_ate ? (

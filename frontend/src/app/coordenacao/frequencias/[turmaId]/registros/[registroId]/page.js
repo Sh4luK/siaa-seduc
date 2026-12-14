@@ -102,7 +102,7 @@ export default function RegistroFrequenciaCoordenacaoPage() {
       <div className={shared.page}>
         <div className={shared.wrapper}>
           <Link href="/coordenacao/frequencias" className={shared.voltarLink}>
-            ‹ Frequências
+            ‹ Aulas salvas
           </Link>
           <p className={shared.vazio}>Registro não encontrado.</p>
         </div>
@@ -114,7 +114,7 @@ export default function RegistroFrequenciaCoordenacaoPage() {
     <div className={shared.page}>
       <div className={shared.wrapper}>
         <Link href="/coordenacao/frequencias" className={shared.voltarLink}>
-          ‹ Frequências
+          ‹ Aulas salvas
         </Link>
 
         <div className={styles.headerRow}>
@@ -122,7 +122,7 @@ export default function RegistroFrequenciaCoordenacaoPage() {
             <div className={styles.tituloLinha}>
               <h1 className={shared.title}>{aula.nome_turma}</h1>
               <span className={`${shared.badge} ${aula.confirmada ? shared.badgeConfirmada : shared.badgePendente}`}>
-                {aula.confirmada ? "Aula confirmada" : "A confirmar"}
+                {aula.confirmada ? "Aula validada" : "Aguardando validação"}
               </span>
             </div>
             <p className={shared.subtitle}>
@@ -169,7 +169,7 @@ export default function RegistroFrequenciaCoordenacaoPage() {
             </div>
             {aula.confirmada && aula.confirmada_por && (
               <div className={styles.infoItem}>
-                <dt>Confirmada por</dt>
+                <dt>Validada por</dt>
                 <dd>
                   {aula.confirmada_por}
                   {aula.confirmada_em ? ` em ${formatarData(aula.confirmada_em.slice(0, 10))}` : ""}
@@ -199,7 +199,7 @@ export default function RegistroFrequenciaCoordenacaoPage() {
               disabled={salvando}
               onClick={() => executarAcao("confirmar", { confirmada: !aula.confirmada })}
             >
-              {aula.confirmada ? "Desfazer confirmação" : "Confirmar aula dada"}
+              {aula.confirmada ? "Desfazer validação" : "Validar aula"}
             </button>
 
             {aula.liberada_ate ? (

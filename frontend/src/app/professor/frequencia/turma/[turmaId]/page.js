@@ -289,11 +289,11 @@ export default function FrequenciaTurmaPage() {
                     )}
                     {controle.pode_editar && controle.liberada_ate && (
                       <p className={styles.avisoInfo}>
-                        A coordenação reabriu a edição desta frequência até o fim do dia.
+                        A gestão reabriu a edição desta frequência até o fim do dia.
                       </p>
                     )}
                     {controle.confirmada && controle.pode_editar && (
-                      <p className={styles.avisoInfo}>Esta aula já foi confirmada pela coordenação.</p>
+                      <p className={styles.avisoInfo}>Esta aula já foi validada pela gestão.</p>
                     )}
 
                     <fieldset disabled={!controle.pode_editar} className={styles.camposFrequencia}>
