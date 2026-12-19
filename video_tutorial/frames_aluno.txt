@@ -1,0 +1,2693 @@
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00000.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00001.jpg'
+duration 5.300
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00002.jpg'
+duration 2.300
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00003.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00004.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00005.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00006.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00007.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00008.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00009.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00010.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00011.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00012.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00013.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00014.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00015.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00016.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00017.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00018.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00019.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00020.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00021.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00022.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00023.jpg'
+duration 0.150
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00024.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00025.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00026.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00027.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00028.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00029.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00030.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00031.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00032.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00033.jpg'
+duration 1.933
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00034.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00035.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00036.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00037.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00038.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00039.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00040.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00041.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00042.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00043.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00044.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00045.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00046.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00047.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00048.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00049.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00050.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00051.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00052.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00053.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00054.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00055.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00056.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00057.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00058.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00059.jpg'
+duration 0.350
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00060.jpg'
+duration 0.150
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00061.jpg'
+duration 0.500
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00062.jpg'
+duration 0.350
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00063.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00064.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00065.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00066.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00067.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00068.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00069.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00070.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00071.jpg'
+duration 0.517
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00072.jpg'
+duration 0.500
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00073.jpg'
+duration 0.500
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00074.jpg'
+duration 0.500
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00075.jpg'
+duration 0.500
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00076.jpg'
+duration 0.517
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00077.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00078.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00079.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00080.jpg'
+duration 0.150
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00081.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00082.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00083.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00084.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00085.jpg'
+duration 0.117
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00086.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00087.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00088.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00089.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00090.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00091.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00092.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00093.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00094.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00095.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00096.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00097.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00098.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00099.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00100.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00101.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00102.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00103.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00104.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00105.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00106.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00107.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00108.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00109.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00110.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00111.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00112.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00113.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00114.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00115.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00116.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00117.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00118.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00119.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00120.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00121.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00122.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00123.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00124.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00125.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00126.jpg'
+duration 4.000
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00127.jpg'
+duration 7.400
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00128.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00129.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00130.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00131.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00132.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00133.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00134.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00135.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00136.jpg'
+duration 0.117
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00137.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00138.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00139.jpg'
+duration 0.133
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00140.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00141.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00142.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00143.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00144.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00145.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00146.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00147.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00148.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00149.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00150.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00151.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00152.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00153.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00154.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00155.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00156.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00157.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00158.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00159.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00160.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00161.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00162.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00163.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00164.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00165.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00166.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00167.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00168.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00169.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00170.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00171.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00172.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00173.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00174.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00175.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00176.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00177.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00178.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00179.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00180.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00181.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00182.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00183.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00184.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00185.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00186.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00187.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00188.jpg'
+duration 0.150
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00189.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00190.jpg'
+duration 0.133
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00191.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00192.jpg'
+duration 0.117
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00193.jpg'
+duration 3.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00194.jpg'
+duration 3.817
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00195.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00196.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00197.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00198.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00199.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00200.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00201.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00202.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00203.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00204.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00205.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00206.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00207.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00208.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00209.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00210.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00211.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00212.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00213.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00214.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00215.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00216.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00217.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00218.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00219.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00220.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00221.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00222.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00223.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00224.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00225.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00226.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00227.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00228.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00229.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00230.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00231.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00232.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00233.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00234.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00235.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00236.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00237.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00238.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00239.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00240.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00241.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00242.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00243.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00244.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00245.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00246.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00247.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00248.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00249.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00250.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00251.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00252.jpg'
+duration 0.117
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00253.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00254.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00255.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00256.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00257.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00258.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00259.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00260.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00261.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00262.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00263.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00264.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00265.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00266.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00267.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00268.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00269.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00270.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00271.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00272.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00273.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00274.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00275.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00276.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00277.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00278.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00279.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00280.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00281.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00282.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00283.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00284.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00285.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00286.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00287.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00288.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00289.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00290.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00291.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00292.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00293.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00294.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00295.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00296.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00297.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00298.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00299.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00300.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00301.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00302.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00303.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00304.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00305.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00306.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00307.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00308.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00309.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00310.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00311.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00312.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00313.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00314.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00315.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00316.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00317.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00318.jpg'
+duration 3.767
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00319.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00320.jpg'
+duration 0.133
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00321.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00322.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00323.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00324.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00325.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00326.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00327.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00328.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00329.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00330.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00331.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00332.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00333.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00334.jpg'
+duration 0.049
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00335.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00336.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00337.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00338.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00339.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00340.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00341.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00342.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00343.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00344.jpg'
+duration 0.133
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00345.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00346.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00347.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00348.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00349.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00350.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00351.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00352.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00353.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00354.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00355.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00356.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00357.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00358.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00359.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00360.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00361.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00362.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00363.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00364.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00365.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00366.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00367.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00368.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00369.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00370.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00371.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00372.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00373.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00374.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00375.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00376.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00377.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00378.jpg'
+duration 0.117
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00379.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00380.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00381.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00382.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00383.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00384.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00385.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00386.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00387.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00388.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00389.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00390.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00391.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00392.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00393.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00394.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00395.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00396.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00397.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00398.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00399.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00400.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00401.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00402.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00403.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00404.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00405.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00406.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00407.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00408.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00409.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00410.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00411.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00412.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00413.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00414.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00415.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00416.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00417.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00418.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00419.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00420.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00421.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00422.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00423.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00424.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00425.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00426.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00427.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00428.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00429.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00430.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00431.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00432.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00433.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00434.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00435.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00436.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00437.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00438.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00439.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00440.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00441.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00442.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00443.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00444.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00445.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00446.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00447.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00448.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00449.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00450.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00451.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00452.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00453.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00454.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00455.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00456.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00457.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00458.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00459.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00460.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00461.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00462.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00463.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00464.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00465.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00466.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00467.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00468.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00469.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00470.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00471.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00472.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00473.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00474.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00475.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00476.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00477.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00478.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00479.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00480.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00481.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00482.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00483.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00484.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00485.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00486.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00487.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00488.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00489.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00490.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00491.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00492.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00493.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00494.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00495.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00496.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00497.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00498.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00499.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00500.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00501.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00502.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00503.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00504.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00505.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00506.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00507.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00508.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00509.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00510.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00511.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00512.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00513.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00514.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00515.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00516.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00517.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00518.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00519.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00520.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00521.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00522.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00523.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00524.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00525.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00526.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00527.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00528.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00529.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00530.jpg'
+duration 0.133
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00531.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00532.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00533.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00534.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00535.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00536.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00537.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00538.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00539.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00540.jpg'
+duration 0.133
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00541.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00542.jpg'
+duration 3.533
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00543.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00544.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00545.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00546.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00547.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00548.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00549.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00550.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00551.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00552.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00553.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00554.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00555.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00556.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00557.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00558.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00559.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00560.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00561.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00562.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00563.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00564.jpg'
+duration 0.183
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00565.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00566.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00567.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00568.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00569.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00570.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00571.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00572.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00573.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00574.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00575.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00576.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00577.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00578.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00579.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00580.jpg'
+duration 0.117
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00581.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00582.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00583.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00584.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00585.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00586.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00587.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00588.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00589.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00590.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00591.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00592.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00593.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00594.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00595.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00596.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00597.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00598.jpg'
+duration 0.167
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00599.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00600.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00601.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00602.jpg'
+duration 0.183
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00603.jpg'
+duration 3.167
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00604.jpg'
+duration 3.683
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00605.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00606.jpg'
+duration 0.117
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00607.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00608.jpg'
+duration 0.117
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00609.jpg'
+duration 0.117
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00610.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00611.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00612.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00613.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00614.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00615.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00616.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00617.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00618.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00619.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00620.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00621.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00622.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00623.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00624.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00625.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00626.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00627.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00628.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00629.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00630.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00631.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00632.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00633.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00634.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00635.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00636.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00637.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00638.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00639.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00640.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00641.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00642.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00643.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00644.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00645.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00646.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00647.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00648.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00649.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00650.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00651.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00652.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00653.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00654.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00655.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00656.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00657.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00658.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00659.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00660.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00661.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00662.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00663.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00664.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00665.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00666.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00667.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00668.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00669.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00670.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00671.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00672.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00673.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00674.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00675.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00676.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00677.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00678.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00679.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00680.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00681.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00682.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00683.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00684.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00685.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00686.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00687.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00688.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00689.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00690.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00691.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00692.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00693.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00694.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00695.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00696.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00697.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00698.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00699.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00700.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00701.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00702.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00703.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00704.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00705.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00706.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00707.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00708.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00709.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00710.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00711.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00712.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00713.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00714.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00715.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00716.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00717.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00718.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00719.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00720.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00721.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00722.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00723.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00724.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00725.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00726.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00727.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00728.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00729.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00730.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00731.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00732.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00733.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00734.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00735.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00736.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00737.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00738.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00739.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00740.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00741.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00742.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00743.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00744.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00745.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00746.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00747.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00748.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00749.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00750.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00751.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00752.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00753.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00754.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00755.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00756.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00757.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00758.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00759.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00760.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00761.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00762.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00763.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00764.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00765.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00766.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00767.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00768.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00769.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00770.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00771.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00772.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00773.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00774.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00775.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00776.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00777.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00778.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00779.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00780.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00781.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00782.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00783.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00784.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00785.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00786.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00787.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00788.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00789.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00790.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00791.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00792.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00793.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00794.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00795.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00796.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00797.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00798.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00799.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00800.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00801.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00802.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00803.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00804.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00805.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00806.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00807.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00808.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00809.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00810.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00811.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00812.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00813.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00814.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00815.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00816.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00817.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00818.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00819.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00820.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00821.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00822.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00823.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00824.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00825.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00826.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00827.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00828.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00829.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00830.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00831.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00832.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00833.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00834.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00835.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00836.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00837.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00838.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00839.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00840.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00841.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00842.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00843.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00844.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00845.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00846.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00847.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00848.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00849.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00850.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00851.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00852.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00853.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00854.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00855.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00856.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00857.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00858.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00859.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00860.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00861.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00862.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00863.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00864.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00865.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00866.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00867.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00868.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00869.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00870.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00871.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00872.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00873.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00874.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00875.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00876.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00877.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00878.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00879.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00880.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00881.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00882.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00883.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00884.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00885.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00886.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00887.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00888.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00889.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00890.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00891.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00892.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00893.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00894.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00895.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00896.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00897.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00898.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00899.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00900.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00901.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00902.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00903.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00904.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00905.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00906.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00907.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00908.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00909.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00910.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00911.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00912.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00913.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00914.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00915.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00916.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00917.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00918.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00919.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00920.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00921.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00922.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00923.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00924.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00925.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00926.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00927.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00928.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00929.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00930.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00931.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00932.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00933.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00934.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00935.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00936.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00937.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00938.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00939.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00940.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00941.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00942.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00943.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00944.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00945.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00946.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00947.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00948.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00949.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00950.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00951.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00952.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00953.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00954.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00955.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00956.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00957.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00958.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00959.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00960.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00961.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00962.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00963.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00964.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00965.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00966.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00967.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00968.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00969.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00970.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00971.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00972.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00973.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00974.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00975.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00976.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00977.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00978.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00979.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00980.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00981.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00982.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00983.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00984.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00985.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00986.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00987.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00988.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00989.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00990.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00991.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00992.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00993.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00994.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00995.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00996.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00997.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00998.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_00999.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01000.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01001.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01002.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01003.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01004.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01005.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01006.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01007.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01008.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01009.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01010.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01011.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01012.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01013.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01014.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01015.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01016.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01017.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01018.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01019.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01020.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01021.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01022.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01023.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01024.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01025.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01026.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01027.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01028.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01029.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01030.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01031.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01032.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01033.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01034.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01035.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01036.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01037.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01038.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01039.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01040.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01041.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01042.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01043.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01044.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01045.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01046.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01047.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01048.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01049.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01050.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01051.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01052.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01053.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01054.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01055.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01056.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01057.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01058.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01059.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01060.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01061.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01062.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01063.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01064.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01065.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01066.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01067.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01068.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01069.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01070.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01071.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01072.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01073.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01074.jpg'
+duration 0.117
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01075.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01076.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01077.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01078.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01079.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01080.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01081.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01082.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01083.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01084.jpg'
+duration 0.150
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01085.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01086.jpg'
+duration 0.117
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01087.jpg'
+duration 3.533
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01088.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01089.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01090.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01091.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01092.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01093.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01094.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01095.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01096.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01097.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01098.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01099.jpg'
+duration 0.133
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01100.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01101.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01102.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01103.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01104.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01105.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01106.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01107.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01108.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01109.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01110.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01111.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01112.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01113.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01114.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01115.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01116.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01117.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01118.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01119.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01120.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01121.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01122.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01123.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01124.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01125.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01126.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01127.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01128.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01129.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01130.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01131.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01132.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01133.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01134.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01135.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01136.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01137.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01138.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01139.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01140.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01141.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01142.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01143.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01144.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01145.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01146.jpg'
+duration 3.667
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01147.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01148.jpg'
+duration 0.183
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01149.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01150.jpg'
+duration 0.150
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01151.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01152.jpg'
+duration 0.167
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01153.jpg'
+duration 0.233
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01154.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01155.jpg'
+duration 0.133
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01156.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01157.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01158.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01159.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01160.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01161.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01162.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01163.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01164.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01165.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01166.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01167.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01168.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01169.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01170.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01171.jpg'
+duration 0.150
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01172.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01173.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01174.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01175.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01176.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01177.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01178.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01179.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01180.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01181.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01182.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01183.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01184.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01185.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01186.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01187.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01188.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01189.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01190.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01191.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01192.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01193.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01194.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01195.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01196.jpg'
+duration 0.133
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01197.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01198.jpg'
+duration 0.183
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01199.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01200.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01201.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01202.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01203.jpg'
+duration 0.150
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01204.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01205.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01206.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01207.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01208.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01209.jpg'
+duration 0.233
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01210.jpg'
+duration 0.150
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01211.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01212.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01213.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01214.jpg'
+duration 0.300
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01215.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01216.jpg'
+duration 0.117
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01217.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01218.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01219.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01220.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01221.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01222.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01223.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01224.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01225.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01226.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01227.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01228.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01229.jpg'
+duration 0.167
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01230.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01231.jpg'
+duration 0.133
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01232.jpg'
+duration 0.233
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01233.jpg'
+duration 3.450
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01234.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01235.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01236.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01237.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01238.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01239.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01240.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01241.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01242.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01243.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01244.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01245.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01246.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01247.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01248.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01249.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01250.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01251.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01252.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01253.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01254.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01255.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01256.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01257.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01258.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01259.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01260.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01261.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01262.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01263.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01264.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01265.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01266.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01267.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01268.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01269.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01270.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01271.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01272.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01273.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01274.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01275.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01276.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01277.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01278.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01279.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01280.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01281.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01282.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01283.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01284.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01285.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01286.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01287.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01288.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01289.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01290.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01291.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01292.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01293.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01294.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01295.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01296.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01297.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01298.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01299.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01300.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01301.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01302.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01303.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01304.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01305.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01306.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01307.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01308.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01309.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01310.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01311.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01312.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01313.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01314.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01315.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01316.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01317.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01318.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01319.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01320.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01321.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01322.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01323.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01324.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01325.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01326.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01327.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01328.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01329.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01330.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01331.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01332.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01333.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01334.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01335.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01336.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01337.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01338.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01339.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01340.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01341.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01342.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01343.jpg'
+duration 2.433
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01344.jpg'
+duration 3.783
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01345.jpg'
+duration 4.800
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_aluno/f_01345.jpg'

@@ -1,0 +1,205 @@
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00000.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00001.jpg'
+duration 5.300
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00002.jpg'
+duration 2.300
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00003.jpg'
+duration 0.683
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00004.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00005.jpg'
+duration 0.433
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00006.jpg'
+duration 1.917
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00007.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00008.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00009.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00010.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00011.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00012.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00013.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00014.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00015.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00016.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00017.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00018.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00019.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00020.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00021.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00022.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00023.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00024.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00025.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00026.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00027.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00028.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00029.jpg'
+duration 0.367
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00030.jpg'
+duration 0.040
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00031.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00032.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00033.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00034.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00035.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00036.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00037.jpg'
+duration 0.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00038.jpg'
+duration 0.483
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00039.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00040.jpg'
+duration 0.050
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00041.jpg'
+duration 1.117
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00042.jpg'
+duration 0.400
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00043.jpg'
+duration 2.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00044.jpg'
+duration 2.433
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00045.jpg'
+duration 5.750
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00046.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00047.jpg'
+duration 0.333
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00048.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00049.jpg'
+duration 1.667
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00050.jpg'
+duration 2.783
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00051.jpg'
+duration 3.700
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00052.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00053.jpg'
+duration 0.383
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00054.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00055.jpg'
+duration 16.283
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00056.jpg'
+duration 2.550
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00057.jpg'
+duration 5.650
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00058.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00059.jpg'
+duration 0.333
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00060.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00061.jpg'
+duration 0.333
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00062.jpg'
+duration 0.883
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00063.jpg'
+duration 2.383
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00064.jpg'
+duration 3.717
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00065.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00066.jpg'
+duration 0.450
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00067.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00068.jpg'
+duration 3.400
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00069.jpg'
+duration 0.933
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00070.jpg'
+duration 4.750
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00071.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00072.jpg'
+duration 0.417
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00073.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00074.jpg'
+duration 4.716
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00075.jpg'
+duration 1.750
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00076.jpg'
+duration 4.750
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00077.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00078.jpg'
+duration 0.433
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00079.jpg'
+duration 0.150
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00080.jpg'
+duration 4.666
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00081.jpg'
+duration 1.533
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00082.jpg'
+duration 4.900
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00083.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00084.jpg'
+duration 0.467
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00085.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00086.jpg'
+duration 2.667
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00087.jpg'
+duration 1.000
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00088.jpg'
+duration 4.650
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00089.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00090.jpg'
+duration 0.567
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00091.jpg'
+duration 0.083
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00092.jpg'
+duration 2.550
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00093.jpg'
+duration 0.967
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00094.jpg'
+duration 4.833
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00095.jpg'
+duration 2.100
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00096.jpg'
+duration 0.550
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00097.jpg'
+duration 0.067
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00098.jpg'
+duration 1.833
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00099.jpg'
+duration 1.950
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00100.jpg'
+duration 5.566
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00101.jpg'
+duration 4.800
+file '/home/iiraildess/Área de trabalho/siaa-seduc/video_tutorial/frames_responsavel/f_00101.jpg'
