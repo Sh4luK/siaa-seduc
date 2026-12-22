@@ -9,6 +9,11 @@ import logo from "@/assets/logo.png";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
+function resolverUrlArquivo(url) {
+  if (!url) return null;
+  return url.startsWith("http") ? url : `${API_BASE}${url}`;
+}
+
 export default function EditarPerfilPage() {
   const { user } = useParams();
   const router = useRouter();
@@ -44,7 +49,7 @@ export default function EditarPerfilPage() {
         setNomeUsuario(data.perfil.nome_usuario);
         setBio(data.perfil.bio || "");
         setDataNascimento(data.perfil.data_nascimento || "");
-        setFotoAtualUrl(data.perfil.foto_perfil_url ? `${API_BASE}${data.perfil.foto_perfil_url}` : null);
+        setFotoAtualUrl(resolverUrlArquivo(data.perfil.foto_perfil_url));
       } catch (error) {
         setErros([error.message]);
       } finally {
