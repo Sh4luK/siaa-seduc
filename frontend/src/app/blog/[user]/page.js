@@ -16,6 +16,11 @@ function formatarData(iso) {
   return `${dia}/${mes}/${ano}`;
 }
 
+function resolverUrlArquivo(url) {
+  if (!url) return null;
+  return url.startsWith("http") ? url : `${API_BASE}${url}`;
+}
+
 export default function PerfilBlogPage() {
   const { user } = useParams();
   const router = useRouter();
@@ -92,7 +97,7 @@ export default function PerfilBlogPage() {
           <div className={styles.perfilTopo}>
             {perfil.foto_perfil_url ? (
               <img
-                src={`${API_BASE}${perfil.foto_perfil_url}`}
+                src={resolverUrlArquivo(perfil.foto_perfil_url)}
                 alt={perfil.nome_completo}
                 className={styles.avatarFoto}
               />
@@ -152,7 +157,7 @@ export default function PerfilBlogPage() {
             {posts.map((post) => (
               <Link key={post.id} href={`/blog/post/${post.id}`} className={styles.postCard}>
                 {post.imagem_url && (
-                  <img src={`${API_BASE}${post.imagem_url}`} alt={post.titulo} className={styles.postImagem} />
+                  <img src={resolverUrlArquivo(post.imagem_url)} alt={post.titulo} className={styles.postImagem} />
                 )}
                 <div className={styles.postCardBody}>
                   <h3 className={styles.postTitulo}>{post.titulo}</h3>
