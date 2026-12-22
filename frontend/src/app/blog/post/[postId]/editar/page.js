@@ -10,6 +10,11 @@ import logo from "@/assets/logo.png";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
+function resolverUrlArquivo(url) {
+  if (!url) return null;
+  return url.startsWith("http") ? url : `${API_BASE}${url}`;
+}
+
 export default function EditarPostPage() {
   const { postId } = useParams();
   const router = useRouter();
@@ -53,7 +58,7 @@ export default function EditarPostPage() {
 
         setTitulo(post.titulo);
         setConteudo(post.conteudo);
-        setImagemAtualUrl(post.imagem_url ? `${API_BASE}${post.imagem_url}` : null);
+        setImagemAtualUrl(resolverUrlArquivo(post.imagem_url));
       } catch (error) {
         setErros([error.message]);
       } finally {
