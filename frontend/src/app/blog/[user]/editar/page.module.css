@@ -5,6 +5,40 @@
   color: #172e2b;
 }
 
+.topbar {
+  background: linear-gradient(90deg, #112926 0%, #172e2b 55%, #2b423e 100%);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.topbarInner {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 0.9rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.brandLogo {
+  width: 28px;
+  height: auto;
+}
+
+.brandText {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
 .pageLoading {
   min-height: 100vh;
   display: flex;
