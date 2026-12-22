@@ -170,6 +170,11 @@ function formatarData(iso) {
   return data.toLocaleDateString("pt-BR", { day: "2-digit", month: "short", year: "numeric" });
 }
 
+function resolverUrlArquivo(url) {
+  if (!url) return null;
+  return url.startsWith("http") ? url : `${API_BASE}${url}`;
+}
+
 export default function BlogPage() {
   const [posts, setPosts] = useState([]);
   const [carregando, setCarregando] = useState(true);
@@ -308,7 +313,7 @@ export default function BlogPage() {
 
                 <Link href={`/blog/post/${post.id}`} className={styles.postLink}>
                   {post.imagem_url && (
-                    <img src={`${API_BASE}${post.imagem_url}`} alt={post.titulo} className={styles.postImagem} />
+                    <img src={resolverUrlArquivo(post.imagem_url)} alt={post.titulo} className={styles.postImagem} />
                   )}
                   <h2 className={styles.postTitulo}>{post.titulo}</h2>
                   <p className={styles.postResumo}>{post.resumo}</p>
