@@ -27,6 +27,12 @@
   color: #15803d;
 }
 
+.subtitle {
+  font-size: 0.9rem;
+  color: #5d6f6a;
+  margin: 0;
+}
+
 .listaErros {
   list-style: none;
   color: #b91c1c;
