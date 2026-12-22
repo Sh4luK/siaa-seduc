@@ -18,6 +18,11 @@ function formatarData(dataISO) {
   return data.toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" });
 }
 
+function resolverUrlArquivo(url) {
+  if (!url) return null;
+  return url.startsWith("http") ? url : `${API_BASE}${url}`;
+}
+
 export default function PostDetalhePage() {
   const { postId } = useParams();
   const router = useRouter();
@@ -253,7 +258,7 @@ export default function PostDetalhePage() {
               )}
 
               {post.imagem_url && (
-                <img src={`${API_BASE}${post.imagem_url}`} alt={post.titulo} className={styles.postImagem} />
+                <img src={resolverUrlArquivo(post.imagem_url)} alt={post.titulo} className={styles.postImagem} />
               )}
 
               <div className={styles.postConteudo}>
