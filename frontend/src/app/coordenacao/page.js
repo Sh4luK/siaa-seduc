@@ -193,7 +193,6 @@ export default function CoordenacaoDashboardPage() {
   const [authenticated, setAuthenticated] = useState(null);
   const [loading, setLoading] = useState(true);
   const [coordenador, setCoordenador] = useState(null);
-  const [menuOpen, setMenuOpen] = useState(false);
   const [stats, setStats] = useState({ professores: null, alunos: null, pendentes: null });
   const router = useRouter();
 
@@ -272,123 +271,74 @@ export default function CoordenacaoDashboardPage() {
   const primeiroNome = coordenador?.nome_completo?.split(" ")[0] || "";
 
   return (
-    <div className={styles.page}>
-      <div className={styles.shell}>
-        <aside className={`${styles.sidebar} ${menuOpen ? styles.sidebarOpen : ""}`}>
-          <div className={styles.sidebarHeader}>
-            <Image src={logo} alt="Logo do SIAA" className={styles.sidebarLogo} priority />
-            <span className={styles.sidebarBrand}>SIAA</span>
+    <main className={styles.main}>
+      <h1 className={styles.greeting}>
+        {getSaudacao()}{primeiroNome ? `, ${primeiroNome}` : ""}
+      </h1>
+      <p className={styles.subtitle}>
+        {coordenador?.escola ? coordenador.escola : "Selecione uma área para gerenciar."}
+      </p>
+
+      <div className={styles.statsRow}>
+        <div className={styles.statCard}>
+          <span className={`${styles.statIcon} ${styles.statIconAzul}`}>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M3 21v-13l9 -4l9 4v13" />
+              <path d="M13 13h4v8h-10v-6h6" />
+            </svg>
+          </span>
+          <div>
+            <span className={styles.statValor}>{stats.professores ?? "…"}</span>
+            <span className={styles.statLabel}>Professores</span>
           </div>
+        </div>
 
-          <nav className={styles.nav}>
-            {NAV_ITEMS.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={item.href === "/coordenacao" ? styles.navLinkActive : styles.navLink}
-              >
-                {item.icon}
-                {item.label}
-                {item.href === "/coordenacao/solicitacoes" && stats.pendentes > 0 && (
-                  <span className={styles.navBadge}>{stats.pendentes}</span>
-                )}
-              </Link>
-            ))}
-          </nav>
-
-          <div className={styles.sidebarFooter}>
-            <span className={styles.coordName}>{coordenador?.nome_completo}</span>
-            <span className={styles.coordEscola}>{coordenador?.escola}</span>
+        <div className={styles.statCard}>
+          <span className={`${styles.statIcon} ${styles.statIconVerde}`}>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M22 9l-10 -4l-10 4l10 4l10 -4v6" />
+              <path d="M6 10.6v5.4a6 3 0 0 0 12 0v-5.4" />
+            </svg>
+          </span>
+          <div>
+            <span className={styles.statValor}>{stats.alunos ?? "…"}</span>
+            <span className={styles.statLabel}>Alunos</span>
           </div>
-        </aside>
+        </div>
 
-        {menuOpen && (
-          <button className={styles.overlay} aria-label="Fechar menu" onClick={() => setMenuOpen(false)} />
-        )}
-
-        <div className={styles.content}>
-          <header className={styles.topbar}>
-            <button className={styles.menuButton} aria-label="Abrir menu" onClick={() => setMenuOpen(true)}>
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                <line x1="4" y1="6" x2="20" y2="6" />
-                <line x1="4" y1="12" x2="20" y2="12" />
-                <line x1="4" y1="18" x2="20" y2="18" />
-              </svg>
-            </button>
-            <span className={styles.topbarTitle}>Painel da Organização</span>
-          </header>
-
-          <main className={styles.main}>
-            <h1 className={styles.greeting}>
-              {getSaudacao()}{primeiroNome ? `, ${primeiroNome}` : ""}
-            </h1>
-            <p className={styles.subtitle}>
-              {coordenador?.escola ? coordenador.escola : "Selecione uma área para gerenciar."}
-            </p>
-
-            <div className={styles.statsRow}>
-              <div className={styles.statCard}>
-                <span className={`${styles.statIcon} ${styles.statIconAzul}`}>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M3 21v-13l9 -4l9 4v13" />
-                    <path d="M13 13h4v8h-10v-6h6" />
-                  </svg>
-                </span>
-                <div>
-                  <span className={styles.statValor}>{stats.professores ?? "…"}</span>
-                  <span className={styles.statLabel}>Professores</span>
-                </div>
-              </div>
-
-              <div className={styles.statCard}>
-                <span className={`${styles.statIcon} ${styles.statIconVerde}`}>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M22 9l-10 -4l-10 4l10 4l10 -4v6" />
-                    <path d="M6 10.6v5.4a6 3 0 0 0 12 0v-5.4" />
-                  </svg>
-                </span>
-                <div>
-                  <span className={styles.statValor}>{stats.alunos ?? "…"}</span>
-                  <span className={styles.statLabel}>Alunos</span>
-                </div>
-              </div>
-
-              <div className={styles.statCard}>
-                <span className={`${styles.statIcon} ${stats.pendentes > 0 ? styles.statIconAmbar : styles.statIconVerde}`}>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M9 6l6 6l-6 6" />
-                    <circle cx="12" cy="12" r="9" />
-                  </svg>
-                </span>
-                <div>
-                  <span className={styles.statValor}>{stats.pendentes ?? "…"}</span>
-                  <span className={styles.statLabel}>Solicitações pendentes</span>
-                </div>
-              </div>
-            </div>
-
-            <div className={styles.grid}>
-              {CARDS.map((card) => (
-                <Link key={card.href} href={card.href} className={styles.card}>
-                  {card.href === "/coordenacao/solicitacoes" && stats.pendentes > 0 && (
-                    <span className={styles.cardBadge}>{stats.pendentes}</span>
-                  )}
-                  <span className={styles.iconCircle}>{card.icon}</span>
-                  <div className={styles.cardBody}>
-                    <span className={styles.cardLabel}>{card.label}</span>
-                    <span className={styles.cardDescription}>{card.description}</span>
-                  </div>
-                  <span className={styles.cardArrow} aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M9 6l6 6l-6 6" />
-                    </svg>
-                  </span>
-                </Link>
-              ))}
-            </div>
-          </main>
+        <div className={styles.statCard}>
+          <span className={`${styles.statIcon} ${stats.pendentes > 0 ? styles.statIconAmbar : styles.statIconVerde}`}>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M9 6l6 6l-6 6" />
+              <circle cx="12" cy="12" r="9" />
+            </svg>
+          </span>
+          <div>
+            <span className={styles.statValor}>{stats.pendentes ?? "…"}</span>
+            <span className={styles.statLabel}>Solicitações pendentes</span>
+          </div>
         </div>
       </div>
-    </div>
+
+      <div className={styles.grid}>
+        {CARDS.map((card) => (
+          <Link key={card.href} href={card.href} className={styles.card}>
+            {card.href === "/coordenacao/solicitacoes" && stats.pendentes > 0 && (
+              <span className={styles.cardBadge}>{stats.pendentes}</span>
+            )}
+            <span className={styles.iconCircle}>{card.icon}</span>
+            <div className={styles.cardBody}>
+              <span className={styles.cardLabel}>{card.label}</span>
+              <span className={styles.cardDescription}>{card.description}</span>
+            </div>
+            <span className={styles.cardArrow} aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M9 6l6 6l-6 6" />
+              </svg>
+            </span>
+          </Link>
+        ))}
+      </div>
+    </main>
   );
 }
