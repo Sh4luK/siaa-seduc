@@ -396,7 +396,8 @@ button.acaoBotao:hover {
 }
 
 .topbar {
-  background: linear-gradient(90deg, #112926 0%, #172e2b 55%, #2b423e 100%);
+  background: #ffffff;
+  border-bottom: 1px solid #d0d7de;
   position: sticky;
   top: 0;
   z-index: 10;
@@ -426,7 +427,8 @@ button.acaoBotao:hover {
 .brandText {
   font-size: 1rem;
   font-weight: 700;
-  color: #ffffff;
+  color: #24292f;
+  letter-spacing: -0.01em;
 }
 
 .userArea {
@@ -438,7 +440,7 @@ button.acaoBotao:hover {
 .userNome {
   font-size: 0.82rem;
   font-weight: 600;
-  color: rgba(255, 255, 255, 0.8);
+  color: #57606a;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -447,11 +449,11 @@ button.acaoBotao:hover {
 
 .botaoNovoPost,
 .botaoEntrar {
-  padding: 0.45rem 0.9rem;
-  background: #36b766;
+  padding: 0.4rem 0.9rem;
+  background: #1f883d;
   color: #fff;
-  border-radius: 14px;
-  font-size: 0.82rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
   font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
@@ -460,7 +462,17 @@ button.acaoBotao:hover {
 
 .botaoNovoPost:hover,
 .botaoEntrar:hover {
-  background: #4abe76;
+  background: #1a7f37;
+}
+
+.botaoEntrar {
+  background: #f6f8fa;
+  color: #24292f;
+  border: 1px solid #d0d7de;
+}
+
+.botaoEntrar:hover {
+  background: #eaeef2;
 }
 
 .postImagem {

@@ -6,7 +6,8 @@
 }
 
 .topbar {
-  background: linear-gradient(90deg, #112926 0%, #172e2b 55%, #2b423e 100%);
+  background: #ffffff;
+  border-bottom: 1px solid #d0d7de;
   position: sticky;
   top: 0;
   z-index: 10;
@@ -36,7 +37,8 @@
 .brandText {
   font-size: 1rem;
   font-weight: 700;
-  color: #ffffff;
+  color: #24292f;
+  letter-spacing: -0.01em;
 }
 
 .pageLoading {
