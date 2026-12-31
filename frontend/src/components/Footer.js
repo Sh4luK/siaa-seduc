@@ -1,5 +1,8 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import styles from "./Footer.module.css";
 
 const COLUNAS = [
@@ -24,7 +27,11 @@ const COLUNAS = [
 ];
 
 export default function Footer() {
+  const pathname = usePathname();
   const ano = new Date().getFullYear();
+
+  if (pathname === "/history") return null;
+
   return (
     <footer className={styles.footer}>
       <div className={styles.accentBar} aria-hidden="true" />

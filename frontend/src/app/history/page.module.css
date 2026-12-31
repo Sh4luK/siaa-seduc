@@ -1,0 +1,129 @@
+.cinema {
+  position: relative;
+  min-height: 100vh;
+  background: #000;
+  overflow: hidden;
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+.voltar {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 10;
+  color: #888;
+  font-size: 0.75rem;
+  font-family: "Inter", system-ui, sans-serif;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+.voltar:hover {
+  opacity: 1;
+  color: #fff;
+}
+
+.espaco {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  mask-image: linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+}
+
+.rolagem {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 90vw;
+  text-align: center;
+  animation: subir 120s linear infinite;
+  will-change: transform;
+}
+
+@keyframes subir {
+  from {
+    transform: translateX(-50%) translateY(100vh);
+  }
+  to {
+    transform: translateX(-50%) translateY(-100%);
+  }
+}
+
+.bloco {
+  margin-bottom: 4rem;
+}
+
+.linha {
+  color: #f5f5f5;
+  text-shadow: 0 0 12px rgba(0, 0, 0, 0.9);
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.titulo .linha {
+  font-size: 4.5rem;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+}
+
+.subtitulo .linha {
+  font-size: 1.9rem;
+  letter-spacing: 0.1em;
+}
+
+.rotulo .linha {
+  font-size: 1.3rem;
+  font-style: italic;
+  letter-spacing: 0.08em;
+}
+
+.secao .linha {
+  font-size: 2.2rem;
+  font-weight: bold;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.paragrafo .linha,
+.lista .linha {
+  font-size: 1.4rem;
+}
+
+.fim .linha {
+  font-size: 1.6rem;
+  font-style: italic;
+  color: #cfcfcf;
+}
+
+.sombra {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.85) 100%);
+}
+
+@media (max-width: 640px) {
+  .titulo .linha {
+    font-size: 2.4rem;
+  }
+  .subtitulo .linha {
+    font-size: 1.2rem;
+  }
+  .secao .linha {
+    font-size: 1.4rem;
+  }
+  .paragrafo .linha,
+  .lista .linha {
+    font-size: 1rem;
+    white-space: normal;
+  }
+  .rolagem {
+    max-width: 95vw;
+  }
+}
